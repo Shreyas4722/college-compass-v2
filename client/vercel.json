@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://college-compass-9qu0.onrender.com/api/$1"
+      "destination": "https://college-compass-api-udnw.onrender.com/api/$1"
     },
     {
       "source": "/(.*)",

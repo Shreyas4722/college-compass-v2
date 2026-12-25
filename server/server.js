@@ -1,9 +1,10 @@
 import mongoose from 'mongoose'
 import { createApp } from './src/app.js'
 import { config } from './src/config.js'
+import { connectOrExit } from './src/lib/connect.js'
 import { seedPlacesIfEmpty, syncUniversityData } from './src/lib/seed.js'
 
-await mongoose.connect(config.mongoUri)
+await connectOrExit(config.mongoUri)
 const places = await seedPlacesIfEmpty()
 if (places) console.log(`Empty database: added ${places} places`)
 const synced = await syncUniversityData()
