@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+*/node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables (CONTAINS YOUR MONGODB PASSWORD!)
+.env
+server/.env
+client/.env
+.env.local
+*.env
+
+# Build files
+dist/
+build/
+.vite/
+client/dist/
+client/.vite/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.backup
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+*.log
+npm-debug.log*
+

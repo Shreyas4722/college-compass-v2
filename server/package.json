@@ -1,0 +1,32 @@
+{
+  "name": "college-compass-server",
+  "version": "2.0.0",
+  "description": "Backend API for College Compass",
+  "main": "server.js",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node scripts/seed.js",
+    "import:osm": "node scripts/import-osm.js",
+    "import:university": "node scripts/import-university.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "compression": "^1.8.2",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "mongoose": "^9.13.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "node-html-parser": "^9.0.23",
+    "supertest": "^7.3.2"
+  }
+}

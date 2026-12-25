@@ -1,0 +1,2073 @@
+[
+ {
+  "slug": "business",
+  "name": "School of Business",
+  "placeSlug": "school-of-business",
+  "about": [
+   "Alliance School of Business has been ranked consistently among the top B-Schools and is the first Indian Business School to be accredited by the International Council for Business Education (IACBE), USA. Alliance School of Business is ranked among the top 100 B-Schools in the country, including IIMs and other government-run business schools, by the Times B-School Rankings 2025. Alliance School of Business offers degree programs at the undergraduate, postgraduate, and doctoral levels that seek to build and nurture graduates equipped with strong academic skills and expertise, enabling them to maximize on new opportunities in the global economy. Its innovatively crafted courses manifest strong emphasis on entrepreneurship, key management skills and techniques, technological impact on commerce and transpiring markets, as well as, lively ethical concern towards managing business in rapidly evolving environments. Programs offered also aim at molding students into socially responsible citizens, in addition to being efficient global business leaders."
+  ],
+  "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2025/12/Rectangle-6674-3.png",
+  "vision": "Our vision is to redefine business education in India by fostering a dynamic and inclusive environment that champions innovation and sustainable development. We strive to cultivate future business leaders and entrepreneurs equipped to spearhead socio-economic progress and enact positive change within our nation and beyond, driving a transformative impact on the landscape of education and business practices. We endeavor to be at the forefront of nurturing a generation of visionary leaders poised to steer India toward a prosperous and sustainable future.",
+  "mission": [
+   "To transform business education by creating an inclusive and innovative ecosystem that prioritizes sustainability.",
+   "To nurture aspiring business leaders and entrepreneurs, empowering them with the tools and mindset necessary to lead transformative change, fostering socio-economic growth within our nation and globally.",
+   "To pioneer a paradigm shift in business education, emphasizing a dynamic, inclusive culture that thrives on innovation and sustainable practices.",
+   "To empower and mentor the next wave of visionary business leaders, equipping them to not only drive positive change within India but also to impact the international landscape, steering towards a future defined by prosperity and sustainability."
+  ],
+  "head": {
+   "name": "Dr. Ray Titus",
+   "title": "Dean",
+   "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/03/423A1149-1-1.png",
+   "message": [
+    "A convergence of innovation and excellence. As the Dean of this prestigious institution, I commend your decision to embark on a journey of knowledge and transformation. Education, the beacon of boundless potential, is our shared pursuit. Our commitment is to provide an empowering environment that fosters holistic growth, equipping you for success in the ever-evolving field of business.",
+    "Guided by an advanced curriculum, distinguished faculty, and exceptional infrastructure, we enable you to thrive amidst constant change.",
+    "As you progress through your academic endeavours within these walls, I encourage you to seize every opportunity that comes your way. Challenge conventions, dare to dream, and let your achievements stand as a testament to the transformative power of education and unwavering determination.",
+    "Together, let us strengthen this closely-knit community where diverse cultures, perspectives, and intellectual pursuits converge seamlessly, facilitating a free exchange of ideas. Here, the principles of scientific reasoning, critical thinking, social responsibility, and global impact come together in perfect harmony.",
+    "With open arms, I welcome you to the Alliance School of Business, where the pursuit of excellence intertwines with a world that needs curious thinkers and leaders to create solutions and drive meaningful change."
+   ]
+  },
+  "departments": [
+   {
+    "slug": "doctoral-studies",
+    "name": "Department of Doctoral Studies",
+    "about": [
+     "The Ph.D. program offered at Alliance University admits candidates with strong academic credentials and a demonstrated inclination toward scholarly research. The program is designed for research scholars who seek to engage in rigorous research across various domains of management. The Faculty fosters an environment of advanced learning and research that enables research scholars to develop a comprehensive understanding of theoretical frameworks and apply research methodologies relevant to their core discipline and specialized area of study. This preparation equips research scholars for both academic careers and research-oriented positions in industry."
+    ],
+    "highlights": [
+     {
+      "title": "Strong Business Foundations",
+      "text": "The curriculum covers core areas such as management, accounting, economics, marketing, finance, and organisational behaviour, giving students a well-rounded understanding of business operations."
+     },
+     {
+      "title": "Industry-Relevant and Contemporary Curriculum",
+      "text": "Course content is regularly updated to reflect current business practices, digital transformation, entrepreneurship, sustainability, and global market dynamics."
+     },
+     {
+      "title": "Experiential and Applied Learning",
+      "text": "Students learn through live projects, case studies, simulations, internships, presentations, and group assignments that mirror real business scenarios and decision-making environments."
+     },
+     {
+      "title": "Skill Development and Career Readiness",
+      "text": "The department focuses on building communication, analytical thinking, teamwork, leadership, and problem-solving skills essential for early-career success."
+     },
+     {
+      "title": "Technology-Enabled Learning",
+      "text": "Digital tools, business software, analytics platforms, and online resources are integrated into learning to prepare students for technology-driven workplaces."
+     },
+     {
+      "title": "Industry and Alumni Engagement",
+      "text": "Regular interactions with industry experts, alumni talks, workshops, and guest lectures provide practical insights, career exposure, and professional networking opportunities."
+     }
+    ],
+    "vision": "Our vision is to redefine business education in India by fostering a dynamic and inclusive environment that champions innovation and sustainable development. We strive to cultivate future business leaders and entrepreneurs equipped to spearhead socio-economic progress and enact positive change within our nation and beyond, driving a transformative impact on the landscape of education and business practices. We endeavor to be at the forefront of nurturing a generation of visionary leaders poised to steer India toward a prosperous and sustainable future.",
+    "mission": [
+     "To transform business education by creating an inclusive and innovative ecosystem that prioritizes sustainability.",
+     "To nurture aspiring business leaders and entrepreneurs, empowering them with the tools and mindset necessary to lead transformative change, fostering socio-economic growth within our nation and globally.",
+     "To pioneer a paradigm shift in business education, emphasizing a dynamic, inclusive culture that thrives on innovation and sustainable practices.",
+     "To empower and mentor the next wave of visionary business leaders, equipping them to not only drive positive change within India but also to impact the international landscape, steering towards a future defined by prosperity and sustainability."
+    ],
+    "programs": [
+     {
+      "name": "Ph. D. in Management",
+      "url": "https://www.alliance.edu.in/program/phd-in-management"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/doctoral-studies/"
+   },
+   {
+    "slug": "ug-business-studies",
+    "name": "Department of UG Business Studies",
+    "about": [
+     "Our Department of Business Studies lays the foundation for a successful career by equipping undergraduate students with a strong understanding of management principles, real-world business practices, and emerging industry trends.",
+     "Designed to nurture curiosity, critical thinking, and professional confidence, the department is guided by experienced faculty and industry practitioners. It offers a holistic view of how organisations function, enabling students to connect theory with practice while building versatile skills that remain relevant across industries and roles."
+    ],
+    "highlights": [
+     {
+      "title": "Strong Business Foundations",
+      "text": "The curriculum covers core areas such as management, accounting, economics, marketing, finance, and organisational behaviour, giving students a well-rounded understanding of business operations."
+     },
+     {
+      "title": "Industry-Relevant and Contemporary Curriculum",
+      "text": "Course content is regularly updated to reflect current business practices, digital transformation, entrepreneurship, sustainability, and global market dynamics."
+     },
+     {
+      "title": "Experiential and Applied Learning",
+      "text": "Students learn through live projects, case studies, simulations, internships, presentations, and group assignments that mirror real business scenarios and decision-making environments."
+     },
+     {
+      "title": "Skill Development and Career Readiness",
+      "text": "The department focuses on building communication, analytical thinking, teamwork, leadership, and problem-solving skills essential for early-career success."
+     },
+     {
+      "title": "Technology-Enabled Learning",
+      "text": "Digital tools, business software, analytics platforms, and online resources are integrated into learning to prepare students for technology-driven workplaces."
+     },
+     {
+      "title": "Industry and Alumni Engagement",
+      "text": "Regular interactions with industry experts, alumni talks, workshops, and guest lectures provide practical insights, career exposure, and professional networking opportunities."
+     }
+    ],
+    "vision": "Our vision is to redefine business education in India by fostering a dynamic and inclusive environment that champions innovation and sustainable development. We strive to cultivate future business leaders and entrepreneurs equipped to spearhead socio-economic progress and enact positive change within our nation and beyond, driving a transformative impact on the landscape of education and business practices. We endeavor to be at the forefront of nurturing a generation of visionary leaders poised to steer India toward a prosperous and sustainable future.",
+    "mission": [
+     "To transform business education by creating an inclusive and innovative ecosystem that prioritizes sustainability.",
+     "To nurture aspiring business leaders and entrepreneurs, empowering them with the tools and mindset necessary to lead transformative change, fostering socio-economic growth within our nation and globally.",
+     "To pioneer a paradigm shift in business education, emphasizing a dynamic, inclusive culture that thrives on innovation and sustainable practices.",
+     "To empower and mentor the next wave of visionary business leaders, equipping them to not only drive positive change within India but also to impact the international landscape, steering towards a future defined by prosperity and sustainability."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Business Administration (Honours) - BBA (Hons.)",
+      "url": "https://www.alliance.edu.in/program/bba-honours"
+     },
+     {
+      "name": "Bachelor of Business Administration (Honours) - BBA (Hons.) - Advantage ACCA",
+      "url": "https://www.alliance.edu.in/program/bba-honours-advantage-acca"
+     },
+     {
+      "name": "Bachelor of Business Administration (Honours) - BBA (Hons.) - Advantage CMA",
+      "url": "https://www.alliance.edu.in/program/bba-honours-advantage-cma"
+     },
+     {
+      "name": "Bachelor of Business Administration in Sports Management",
+      "url": "https://www.alliance.edu.in/program/bba-in-sports-management"
+     },
+     {
+      "name": "Bachelor of Commerce (Honours) – B. Com. (Hons.)",
+      "url": "https://www.alliance.edu.in/program/bcom-honours"
+     },
+     {
+      "name": "Bachelor of Commerce (Honours) - B. Com. (Hons.) - Advantage ACCA",
+      "url": "https://www.alliance.edu.in/program/bcom-honours-advantage-acca"
+     },
+     {
+      "name": "Bachelor of Commerce (Honours) - B. Com. (Hons.) - Advantage CMA",
+      "url": "https://www.alliance.edu.in/program/bcom-honours-advantage-cma"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/ug-business-studies/"
+   },
+   {
+    "slug": "pg-business-studies",
+    "name": "Department of PG Business Studies",
+    "about": [
+     "Our Department of Business Studies lays the foundation for a successful career by equipping undergraduate students with a strong understanding of management principles, real-world business practices, and emerging industry trends.",
+     "Designed to nurture curiosity, critical thinking, and professional confidence, the department is guided by experienced faculty and industry practitioners. It offers a holistic view of how organisations function, enabling students to connect theory with practice while building versatile skills that remain relevant across industries and roles."
+    ],
+    "highlights": [
+     {
+      "title": "Strong Business Foundations",
+      "text": "The curriculum covers core areas such as management, accounting, economics, marketing, finance, and organisational behaviour, giving students a well-rounded understanding of business operations."
+     },
+     {
+      "title": "Industry-Relevant and Contemporary Curriculum",
+      "text": "Course content is regularly updated to reflect current business practices, digital transformation, entrepreneurship, sustainability, and global market dynamics."
+     },
+     {
+      "title": "Experiential and Applied Learning",
+      "text": "Students learn through live projects, case studies, simulations, internships, presentations, and group assignments that mirror real business scenarios and decision-making environments."
+     },
+     {
+      "title": "Skill Development and Career Readiness",
+      "text": "The department focuses on building communication, analytical thinking, teamwork, leadership, and problem-solving skills essential for early-career success."
+     },
+     {
+      "title": "Technology-Enabled Learning",
+      "text": "Digital tools, business software, analytics platforms, and online resources are integrated into learning to prepare students for technology-driven workplaces."
+     },
+     {
+      "title": "Industry and Alumni Engagement",
+      "text": "Regular interactions with industry experts, alumni talks, workshops, and guest lectures provide practical insights, career exposure, and professional networking opportunities."
+     }
+    ],
+    "vision": "Our vision is to redefine business education in India by fostering a dynamic and inclusive environment that champions innovation and sustainable development. We strive to cultivate future business leaders and entrepreneurs equipped to spearhead socio-economic progress and enact positive change within our nation and beyond, driving a transformative impact on the landscape of education and business practices. We endeavor to be at the forefront of nurturing a generation of visionary leaders poised to steer India toward a prosperous and sustainable future.",
+    "mission": [
+     "Transform business education by building an inclusive and innovative ecosystem that prioritises sustainability.",
+     "Nurture aspiring business leaders and entrepreneurs by equipping them with the tools, skills, and mindset required to lead transformative change and foster socio-economic growth, both nationally and globally.",
+     "Pioneer a paradigm shift in business education by cultivating a dynamic and inclusive culture that thrives on innovation and sustainable practices.",
+     "Empower and mentor the next generation of visionary business leaders, enabling them to drive positive change in India and make a meaningful impact on the global stage, shaping a future defined by prosperity and sustainability."
+    ],
+    "programs": [
+     {
+      "name": "Master of Business Administration - MBA",
+      "url": "https://www.alliance.edu.in/program/master-of-business-administration-mba"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/pg-business-studies/"
+   }
+  ],
+  "url": "https://www.alliance.edu.in/school/school-of-business/"
+ },
+ {
+  "slug": "law",
+  "name": "School of Law",
+  "placeSlug": "school-of-law",
+  "about": [
+   "Alliance School of Law is approved by the Bar Council of India and is one of the premier academic units at Alliance University. With a centered emphasis on experiential learning and research, the Alliance School of Law leverages a combination of world-class academicians and legal practitioners, fostering generations of lawyers through cutting-edge legal education. Alliance is committed to imparting unmediated practical legal experience, inculcating problem-solving skills, critical thinking, and applied moot court compliance knowledge amongst students to make them standout in the legal landscape. Through its various research centers and the legal aid clinic, students get hands-on experience with drafting, pleading, client counseling, trial advocacy, and conveyancing."
+  ],
+  "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/01/98217fb03855c5250530f1d0a46838dcc5c9bb7f-scaled.jpg",
+  "vision": "To be a globally recognized leader in legal education, producing ethical, socially responsive, and technologically skilled professionals capable of driving transformative legal and societal change through experiential learning, research, innovation, and global engagement.",
+  "mission": [
+   "To deliver competency-based and interdisciplinary legal education that responds to contemporary challenges and global legal landscapes.",
+   "To promote experiential learning through clinics, simulations, research, and industry immersion, empowering students to solve real-world problems.",
+   "To nurture ethical and socially committed legal professionals proficient in navigating emerging technologies and digital transformations in the legal domain.",
+   "To foster a culture of innovation, critical inquiry, and continuous learning that equips students for lifelong success and leadership in diverse legal careers."
+  ],
+  "head": {
+   "name": "Dr. V. Shyam Kishore",
+   "title": "Dean",
+   "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/05/image-850-2-Photoroom.png",
+   "message": [
+    "Law today sits at the intersection of society, technology, and global change. It is no longer limited to statutes and courtrooms—it shapes how we live, work, and interact. The future belongs to legal minds who can move beyond interpretation to critical thinking, ethical judgement, and real-world application.",
+    "At the Alliance School of Law, we approach legal education as something lived, not just learned. Our focus is on relevance—equipping students to engage with contemporary challenges across areas like technology law, corporate governance, and public policy, while building a strong foundation in legal principles.",
+    "Our classrooms are spaces of inquiry and dialogue. With faculty who are both scholars and practitioners, and through platforms like moot courts, research initiatives, and legal aid, students are encouraged to question, debate, and apply their learning with purpose. We believe the outcome of legal education is not just knowledge, but judgement. Through internships, mentorship, and industry exposure, we ensure our students graduate with both competence and confidence.",
+    "At its core, the Alliance School of Law is a community that nurtures potential in all its forms. I invite you to join us as we engage with the law thoughtfully—and shape its future with intent."
+   ]
+  },
+  "departments": [
+   {
+    "slug": "postgraduate-legal-studies",
+    "name": "Department of Postgraduate Legal Studies",
+    "about": [
+     "The Department of Postgraduate Legal Studies offers the LL.M. program for learners seeking advanced legal knowledge, specialised understanding, and stronger research capability. The program is designed to deepen engagement with law, justice, governance, policy, and contemporary legal developments, while preparing learners for careers in academia, litigation, corporate practice, policy research, consultancy, and public institutions.",
+     "Through research-led learning, seminars, case analysis, academic writing, and critical discussions, the LL.M. program encourages learners to examine complex legal questions with clarity and depth. With a focus on academic rigour and real-world relevance, the department nurtures legal professionals who can contribute meaningfully to legal scholarship, professional practice, and the evolving landscape of justice."
+    ],
+    "highlights": [
+     {
+      "title": "Advanced Specialised Legal Study",
+      "text": "Builds deeper knowledge in focused areas of law, legal theory, policy, and contemporary legal practice, enabling learners to engage with complex legal questions with greater depth and clarity."
+     },
+     {
+      "title": "Research and Analytical Orientation",
+      "text": "Encourages legal research, critical analysis, academic writing, case interpretation, and independent inquiry, helping learners develop the ability to examine law beyond surface-level application."
+     },
+     {
+      "title": "Contemporary Legal and Policy Exposure",
+      "text": "Engages with emerging issues across technology, business, governance, regulation, rights, and global legal systems, ensuring that learning remains relevant to current legal and policy environments."
+     },
+     {
+      "title": "Interdisciplinary Learning Approach",
+      "text": "Connects law with economics, society, public policy, corporate practice, technology, and institutional decision-making, helping learners understand the wider context in which legal systems operate."
+     },
+     {
+      "title": "Professional and Academic Readiness",
+      "text": "Prepares learners for advanced careers in litigation, corporate law, policy, research, academia, consulting, and public service by strengthening legal reasoning, communication, and scholarly competence."
+     }
+    ],
+    "vision": "To be a globally recognized leader in legal education, producing ethical, socially responsive, and technologically skilled professionals capable of driving transformative legal and societal change through experiential learning, research, innovation, and global engagement.",
+    "mission": [
+     "To deliver competency-based and interdisciplinary legal education that responds to contemporary challenges and global legal landscapes.",
+     "To promote experiential learning through clinics, simulations, research, and industry immersion, empowering students to solve real-world problems.",
+     "To nurture ethical and socially committed legal professionals proficient in navigating emerging technologies and digital transformations in the legal domain.",
+     "To foster a culture of innovation, critical inquiry, and continuous learning that equips students for lifelong success and leadership in diverse legal careers."
+    ],
+    "programs": [
+     {
+      "name": "Ph. D. in Law",
+      "url": "https://www.alliance.edu.in/program/phd-in-law"
+     },
+     {
+      "name": "Master of Law (LL. M.)",
+      "url": "https://www.alliance.edu.in/program/llm"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/postgraduate-legal-studies/"
+   },
+   {
+    "slug": "undergraduate-legal-studies",
+    "name": "Department of Undergraduate Legal Studies",
+    "about": [
+     "The Department of Undergraduate Legal Studies offers programs that build a strong foundation in legal knowledge, constitutional values, justice, governance, and professional practice. The department offers B.A. LL.B. (Hons.), B.B.A. LL.B. (Hons.), and LL.B. programs, each designed to prepare learners for diverse pathways in litigation, corporate law, public policy, legal research, civil services, and emerging areas of legal practice.",
+     "The B.A. LL.B. (Hons.) program integrates law with the social sciences, helping learners understand the relationship between law, society, politics, economics, and public life. The B.B.A. LL.B. (Hons.) program brings together legal education and management studies, preparing learners for careers in corporate legal practice, business regulation, compliance, and commercial law. The LL.B. program offers a focused legal education for graduates seeking to enter the legal profession with strong conceptual and practical grounding.",
+     "Through classroom learning, moot court practice, legal research, internships, case analysis, clinical engagement, and experiential learning, the department encourages critical thinking, persuasive communication, ethical reasoning, and problem-solving. With a focus on academic rigour and real-world relevance, it nurtures future legal professionals who can interpret law with clarity, argue with conviction, and understand the larger role of justice in a changing world."
+    ],
+    "highlights": [
+     {
+      "title": "Strong Foundation in Legal Principles",
+      "text": "The department builds a clear understanding of constitutional law, criminal law, contract law, family law, jurisprudence, administrative law, and other core areas that shape legal education."
+     },
+     {
+      "title": "Practice-Oriented Legal Learning",
+      "text": "Through moot courts, legal drafting, case analysis, court visits, client counselling, and simulated legal exercises, learners gain practical exposure to how law works beyond the classroom."
+     },
+     {
+      "title": "Critical Thinking and Legal Reasoning",
+      "text": "The academic approach encourages learners to interpret statutes, analyse judgments, construct arguments, and develop the reasoning skills required for legal practice, research, and public service."
+     },
+     {
+      "title": "Interdisciplinary and Contemporary Exposure",
+      "text": "The department connects law with society, business, technology, governance, policy, and human rights, helping learners understand legal issues in a broader real-world context."
+     },
+     {
+      "title": "Future-Ready Legal Preparation",
+      "text": "With emphasis on ethics, advocacy, research, communication, and professional readiness, the department nurtures graduates who can contribute meaningfully to courts, firms, corporations, policy spaces, and civil society."
+     }
+    ],
+    "vision": "To be a globally recognized leader in legal education, producing ethical, socially responsive, and technologically skilled professionals capable of driving transformative legal and societal change through experiential learning, research, innovation, and global engagement.",
+    "mission": [
+     "To deliver competency-based and interdisciplinary legal education that responds to contemporary challenges and global legal landscapes.",
+     "To promote experiential learning through clinics, simulations, research, and industry immersion, empowering students to solve real-world problems.",
+     "To nurture ethical and socially committed legal professionals proficient in navigating emerging technologies and digital transformations in the legal domain.",
+     "To foster a culture of innovation, critical inquiry, and continuous learning that equips students for lifelong success and leadership in diverse legal careers."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Arts and Bachelor of Laws (Honours) – B.A. LL. B. (Hons.)",
+      "url": "https://www.alliance.edu.in/program/ba-llb-hons"
+     },
+     {
+      "name": "Bachelor of Business Administration Bachelor of Law (Honours) - B.B.A. LL. B. (Hons.)",
+      "url": "https://www.alliance.edu.in/program/bba-llb-hons"
+     },
+     {
+      "name": "Bachelor of Law (LL.B.)",
+      "url": "https://www.alliance.edu.in/program/llb"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/undergraduate-legal-studies/"
+   }
+  ],
+  "url": "https://www.alliance.edu.in/school/school-of-law/"
+ },
+ {
+  "slug": "advanced-computing",
+  "name": "School of Advanced Computing",
+  "placeSlug": "school-of-computing",
+  "about": [
+   "The Alliance School of Advanced Computing (ASAC), a constituent of the Faculty of Engineering and Technology at Alliance University, is dedicated to delivering future-ready education in computing and digital technologies. ASAC offers a comprehensive range of programs, including B.Tech., BCA (Honours), M.Tech., and Ph.D., combining strong computer science foundations with advanced specialization in emerging technology domains."
+  ],
+  "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/04/VR-LAB.png",
+  "vision": "To design the future of humanity through advanced computing ecosystems that empower innovation, intelligence, and societal progress.",
+  "mission": [
+   "1. Deliver learner-centric, outcome-based, and experiential education that builds strong foundations in computing, analytical thinking, problem-solving, and interdisciplinary innovation.",
+   "2. Promote cutting-edge research, innovation, and industry-integrated learning in artificial intelligence, quantum computing, data science, cybersecurity, cloud computing, and emerging digital technologies to address real-world challenges.",
+   "3. Implement holistic, project-driven, and competency-based assessment practices through laboratories, hackathons, capstones, and collaborative learning experiences that foster creativity, technical excellence, and continuous improvement.",
+   "4. Cultivate ethical values, digital responsibility, leadership qualities, and global perspectives to develop intelligent computing solutions that advance sustainability and societal well-being.",
+   "5. Build a dynamic ecosystem integrating academia, industry, entrepreneurship, and emerging technologies to enhance employability, lifelong learning, innovation, and global societal impact."
+  ],
+  "head": {
+   "name": "Dr. Vivek V",
+   "title": "Deputy Director",
+   "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/05/image-850-Photoroom.png",
+   "message": [
+    "A very warm welcome to the Alliance School of Advanced Computing (ASAC), a constituent of the Faculty of Engineering and Technology, Alliance University. It is my pleasure to introduce you to our school, which is steadily evolving as a hub of innovation, research, and high-quality computing education. ASAC offers a range of programs including B.Tech., BCA (Honours), M.Tech., and Ph.D., covering emerging domains such as Artificial Intelligence, Machine Learning, Data Science, Cyber Security, Cloud Computing, Blockchain, IoT, Full Stack Development, AR/VR, Software Product Engineering, Game Development, and Data Analytics.",
+    "At ASAC, we believe that an institution is defined by its people. Our dedicated faculty, drawn for their academic excellence and industry experience, guide and mentor students in building strong conceptual knowledge and practical skills. Our student community, diverse and vibrant, actively participates in real-world projects, industry internships, research initiatives, hackathons, and professional certification programs, ensuring they are well prepared for the challenges of the global technology landscape. Research and innovation are integral to ASAC’s vision. Faculty and students collaborate on interdisciplinary projects, publish in peer-reviewed journals, and present at national and international forums. We maintain strong industry-academia collaborations to provide practical exposure and career-ready skills through workshops, conclaves, and structured internship programs.",
+    "Our state-of-the-art infrastructure, Centres of Excellences (CoEs), cloud platforms, and advanced computing resources support learning, experimentation, and applied research. ASAC is committed to nurturing creative, adaptable, and ethical computing professionals who are equipped to make meaningful contributions to technology, society, and industry. I invite you to explore our school, engage with our programs, and become a part of this dynamic community where learning meets innovation."
+   ]
+  },
+  "departments": [
+   {
+    "slug": "artiificial-intelligence-data-science",
+    "name": "Department of Artificial Intelligence and Data Science",
+    "about": [
+     "The CSE Specialization Department at Alliance University offers an industry-aligned, specialization-focused curriculum supported by an AI-powered learning ecosystem. Through experiential learning, innovative pedagogy, and strong industry mentorship, the department equips students with cutting-edge technical skills and prepares them for successful careers in industry, research, and innovation.",
+     "1. Industry aligned Curriculum",
+     "2. Specialization-Focused Learning Tracks",
+     "3. AI-Powered Learning Ecosystem",
+     "4. Experiential Learning Approach",
+     "5. Flipped learning, mastery learning, and peer learning",
+     "6. Corporate Mentorship",
+     "7. Cutting-edge AI skills with and futuristic technologies"
+    ],
+    "highlights": [
+     {
+      "title": "Computing education with focused depth",
+      "text": "The CSE Specialization Department prepares students to build strong foundations in computer science while developing deeper expertise in high-demand technology domains."
+     },
+     {
+      "title": "Specialised learning for emerging technologies",
+      "text": "Students engage with areas such as artificial intelligence, machine learning, data science, cybersecurity, cloud computing, blockchain, IoT, and full-stack development."
+     },
+     {
+      "title": "AI-Powered Learning Ecosystem",
+      "text": "The department enables students to learn through technology-driven, innovative, and applied academic experiences."
+     },
+     {
+      "title": "Experiential and Applied Learning",
+      "text": "Emphasis is placed on practical learning, projects, flipped classrooms, mastery learning, and peer learning."
+     },
+     {
+      "title": "Career Readiness and Mentorship",
+      "text": "Through corporate mentorship and skill-building, students are prepared for successful careers in research, innovation, and industry."
+     },
+     {
+      "title": "Industry and Alumni Engagement",
+      "text": "Regular interactions with industry experts, alumni talks, workshops, and guest lectures provide practical insights, career exposure, and professional networking opportunities."
+     }
+    ],
+    "vision": "To emerge as a model center in computer science education, research, and innovation, empowering graduates to develop cutting-edge technologies that drive digital transformation, solve real-world problems, and contribute to a sustainable and inclusive future.",
+    "mission": [
+     "To Deliver a future-ready curriculum and hands-on learning experiences that equip students with strong theoretical foundations and practical skills in emerging computing technologies.",
+     "To Foster an ecosystem of research and innovation in emerging areas such as intelligent systems, secure computing, distributed architectures, and next-generation computing paradigms to address industry and societal challenges.",
+     "To Collaborate with industry, academia, and government to provide experiential learning, entrepreneurship opportunities, and lifelong skill development.",
+     "To Promote ethical computing, inclusivity, and sustainable technological solutions for global well-being."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Technology in Artificial Intelligence and Data Science - B. Tech. in AI & DS",
+      "url": "https://www.alliance.edu.in/program/b-tech-in-artificial-intelligence-and-data-science"
+     },
+     {
+      "name": "Bachelor of Technology in Artificial Intelligence and Machine Learning - B. Tech. in AI & ML",
+      "url": "https://www.alliance.edu.in/program/b-tech-in-artificial-intelligence-and-machine-learning"
+     },
+     {
+      "name": "M. Tech. in Artificial Intelligence and Data Science",
+      "url": "https://www.alliance.edu.in/program/m-tech-in-artificial-intelligence-and-data-science"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/artiificial-intelligence-data-science/"
+   },
+   {
+    "slug": "computer-applications",
+    "name": "Department of Computer Applications",
+    "about": [
+     "The department focus on developing in-demand data science skills, such as analyze Large Datasets, Data Processing, Data Engineering and Business Intelligence. Provides an in-depth focus on artificial intelligence and machine learning, covering advanced topics such as Neural Networks, deep learning, natural language processing, computer vision, and reinforcement learning. The program has strong connections with the game development industry, providing students with opportunities for internships, Specializations in Maya, Unreal Engine, Web and Mobile Gaming showcases versatility and ability to apply computational principles across diverse domains. The program equips students with skills that are adaptable to evolving technologies and methodologies in the field of computer application ensuring long-term relevance in their careers."
+    ],
+    "highlights": [
+     {
+      "title": "Corporate-Inspired Classrooms",
+      "text": "Classrooms designed to replicate corporate workspaces, fostering collaboration and a professional approach to learning."
+     },
+     {
+      "title": "Tech-Enabled Practical Learning",
+      "text": "Access to laptops, interactive tech boards, and digital resources ensures hands-on training, bridging the gap between theory and practice"
+     },
+     {
+      "title": "Guidance from Industry Experts",
+      "text": "Benefit from mentorship by experienced professionals, who offer personalized guidance and help build industry connections"
+     },
+     {
+      "title": "In-Demand Certifications",
+      "text": "Gain certifications in domains like Artificial Intelligence and Machine Learning adding significant value to career prospects"
+     }
+    ],
+    "vision": "To emerge as a globally recognized hub for cutting-edge technological education and research, fostering innovation and entrepreneurship, and pioneering transformative solutions to address the evolving needs of society.",
+    "mission": [
+     "1. Facilitate meaningful connections between our students and leading industry partners, empowering them to secure rewarding career opportunities based on the industry's competency requirement that align with their skills, interests, and aspirations, thereby fostering a thriving professional community.",
+     "2. Conduct pioneering research that advances the frontiers of computer applications, exploring novel technologies and methodologies to address complex societal challenges and drive innovation in the digital era."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Computer Applications (Honours) - BCA",
+      "url": "https://www.alliance.edu.in/program/bca-hons"
+     },
+     {
+      "name": "Bachelor of Computer Applications (Honours) - BCA - Artificial Intelligence and Machine Learning",
+      "url": "https://www.alliance.edu.in/program/bca-hons-ai-ml"
+     },
+     {
+      "name": "Bachelor of Computer Applications (Honours) - BCA - Data Science",
+      "url": "https://www.alliance.edu.in/program/bca-hons-data-science"
+     },
+     {
+      "name": "Bachelor of Computer Applications (Honours) - BCA - Cyber Security",
+      "url": "https://www.alliance.edu.in/program/bca-hons-cyber-security"
+     },
+     {
+      "name": "Master of Computer Applications - MCA",
+      "url": "https://www.alliance.edu.in/program/master-of-computer-applications"
+     },
+     {
+      "name": "Master of Computer Applications - MCA - Data Science",
+      "url": "https://www.alliance.edu.in/program/master-of-computer-applications-data-science"
+     },
+     {
+      "name": "Master of Computer Applications - MCA - Game Development",
+      "url": "https://www.alliance.edu.in/program/master-of-computer-applications-game-development"
+     },
+     {
+      "name": "Master of Computer Applications - MCA - Generative AI",
+      "url": "https://www.alliance.edu.in/program/master-of-computer-applications-generative-ai"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/computer-applications/"
+   },
+   {
+    "slug": "computer-science-and-engineering",
+    "name": "Department of Computer Science and Engineering",
+    "about": [
+     "The B.Tech. in Computer Science and Engineering (CSE) at Alliance University is designed to prepare the next generation of computing professionals, innovators, and technology leaders for an increasingly digital and intelligent world. The program combines rigorous academic foundations with experiential learning to develop graduates who can design, develop, and deploy technology solutions that address real-world challenges across industries and society.",
+     "Built on an Outcome-Based Competency-Focused Curriculum (OBCFC) framework, the program offers a balanced blend of theoretical knowledge, practical application, interdisciplinary learning, and industry engagement. Students build strong competencies in programming, algorithms, data structures, software engineering, computer architecture, operating systems, computer networks, database systems, and system design before progressing to advanced domains such as Artificial Intelligence, Machine Learning, Data Science, Cybersecurity, Cloud Computing, Internet of Things (IoT), Embedded Systems, Blockchain, and other emerging technologies.",
+     "Learning extends beyond the classroom through modern laboratories, design and capstone projects, research initiatives, hackathons, innovation challenges, industry internships, and collaborative learning experiences. The curriculum encourages students to explore, experiment, innovate, and apply computing principles to solve complex engineering problems while developing analytical thinking, creativity, ethical responsibility, teamwork, communication, and leadership skills.",
+     "The program provides multiple opportunities for specialization through elective courses, minor pathways, industry-integrated modules, professional certifications, and research-driven learning, enabling students to tailor their academic journey according to their interests and career aspirations. Strong partnerships with industry and exposure to contemporary technologies ensure that graduates remain adaptable and professionally relevant in a rapidly evolving technological landscape.",
+     "Graduates of the program are equipped to pursue rewarding careers as Software Engineers, AI and Machine Learning Engineers, Data Scientists, Cloud Engineers, Cybersecurity Professionals, Systems Architects, Product Developers, Technology Consultants, and entrepreneurs. The program also provides a robust foundation for higher education, interdisciplinary research, innovation, and lifelong learning, empowering graduates to contribute meaningfully to technological advancement and digital transformation on a global scale."
+    ],
+    "highlights": [
+     {
+      "title": "Specialisation-Focused Learning Tracks",
+      "text": "Students can pursue focused learning tracks that allow them to build depth in emerging areas of computer science, helping them align their education with specific career interests and industry pathways."
+     },
+     {
+      "title": "Industry-Aligned Curriculum",
+      "text": "The curriculum is designed to reflect the evolving needs of the technology industry, combining strong academic foundations with practical exposure to current tools, platforms, and professional expectations."
+     },
+     {
+      "title": "Experiential Learning Approach",
+      "text": "Learning moves beyond the classroom through projects, labs, simulations, case-based tasks, and real-world problem solving, enabling students to apply concepts with confidence and clarity."
+     },
+     {
+      "title": "AI-Powered Learning Ecosystem",
+      "text": "The department integrates AI-enabled learning tools and platforms to support personalised learning, intelligent practice, and deeper engagement with concepts, making learning more adaptive and future-ready."
+     },
+     {
+      "title": "Corporate Mentorship",
+      "text": "Through interaction with industry mentors, students gain insight into workplace expectations, professional skills, technology trends, and career possibilities, helping them make informed academic and professional choices."
+     },
+     {
+      "title": "Cutting-Edge AI Skills and Futuristic Technologies",
+      "text": "Students are introduced to advanced AI skills and emerging technologies that prepare them to engage with the next wave of innovation across intelligent systems, automation, data-driven platforms, and digital transformation."
+     },
+     {
+      "title": "Flipped Learning, Mastery Learning, and Peer Learning",
+      "text": "The teaching approach encourages students to prepare, practise, collaborate, and reflect, ensuring that learning is active, participative, and focused on genuine understanding rather than passive instruction."
+     }
+    ],
+    "vision": "To design the future of humanity through advanced computing ecosystems that empower innovation, intelligence, and societal progress.",
+    "mission": [
+     "Deliver learner-centric, outcome-based, and experiential education that builds strong foundations in computing, analytical thinking, problem-solving, and interdisciplinary innovation.",
+     "Promote cutting-edge research, innovation, and industry-integrated learning in artificial intelligence, quantum computing, data science, cybersecurity, cloud computing, and emerging digital technologies to address real-world challenges.",
+     "Implement holistic, project-driven, and competency-based assessment practices through laboratories, hackathons, capstones, and collaborative learning experiences that foster creativity, technical excellence, and continuous improvement.",
+     "Cultivate ethical values, digital responsibility, leadership qualities, and global perspectives to develop intelligent computing solutions that advance sustainability and societal well-being.",
+     "Build a dynamic ecosystem integrating academia, industry, entrepreneurship, and emerging technologies to enhance employability, lifelong learning, innovation, and global societal impact."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Technology in Computer Science and Engineering – B. Tech. CSE",
+      "url": "https://www.alliance.edu.in/program/b-tech-in-computer-science-engineering"
+     },
+     {
+      "name": "Bachelor of Technology in Computer Science and Engineering (AI and Future Technologies) – B. Tech. CSE (AI & FT)",
+      "url": "https://www.alliance.edu.in/program/btech-computer-science-engineering-ai-and-future-techologies"
+     },
+     {
+      "name": "Bachelor of Technology in Computer Science and Engineering (Blockchain Technologies) – B. Tech. CSE (Blockchain Technologies)",
+      "url": "https://www.alliance.edu.in/program/btech-computer-science-engineering-block-chain-technologies"
+     },
+     {
+      "name": "Bachelor of Technology in Computer Science & Engineering (Cloud Computing) - B. Tech. in CSE (Cloud Computing)",
+      "url": "https://www.alliance.edu.in/program/btech-computer-science-engineering-cloud-computing"
+     },
+     {
+      "name": "Bachelor of Technology in Computer Science & Engineering (Cyber Security) - B. Tech. in CSE (Cyber Security)",
+      "url": "https://www.alliance.edu.in/program/btech-computer-science-engineering-cyber-security"
+     },
+     {
+      "name": "Bachelor of Technology in Computer Science & Engineering (DevOps) - B. Tech. in CSE (DevOps)",
+      "url": "https://www.alliance.edu.in/program/btech-computer-science-engineering-devops"
+     },
+     {
+      "name": "Bachelor of Technology in Computer Science & Engineering (Full Stack Development) - B. Tech. in CSE (Full Stack Development)",
+      "url": "https://www.alliance.edu.in/program/btech-computer-science-engineering-full-stack-development"
+     },
+     {
+      "name": "Bachelor of Technology in Computer Science & Engineering (Internet of Things) - B. Tech. in CSE (IoT)",
+      "url": "https://www.alliance.edu.in/program/btech-computer-science-engineering-internet-of-things"
+     },
+     {
+      "name": "Bachelor of Technology in Computer Science & Engineering (Software Product Engineering) - B. Tech. in CSE (SPE)",
+      "url": "https://www.alliance.edu.in/program/btech-computer-science-engineering-software-product-engineering"
+     },
+     {
+      "name": "M. Tech. in Computer Science and Engineering",
+      "url": "https://www.alliance.edu.in/program/m-tech-in-computer-science-and-engineering"
+     },
+     {
+      "name": "Master of Science – M. Sc. in Data Science",
+      "url": "https://www.alliance.edu.in/program/msc-in-data-science"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/computer-science-and-engineering/"
+   },
+   {
+    "slug": "information-technology",
+    "name": "Department of Information Technology",
+    "about": [
+     "The Department of Information Technology offers cutting-edge undergraduate programs, including B.Tech. in Information Technology, B.Tech. in IT – Augmented Reality & Virtual Reality (ARVR), and B.Tech. in IT – Data Analytics, designed to develop strong technical, analytical, and problem-solving skills. Students benefit from hands-on learning in modern labs, industry projects, and internships, as well as opportunities for global certifications, research collaborations, and start-up support. Key USPs include flexible and hybrid learning, a tech-focused campus environment, specialized placement training, mentorship for entrepreneurial ventures, and exposure to emerging technologies such as ARVR and Data Analytics, preparing graduates for successful careers in IT, innovation, and emerging technology sectors."
+    ],
+    "highlights": [
+     {
+      "title": "Focus on emerging technologies",
+      "text": "The department offers industry-aligned Minor Tracks that enable students to specialize in emerging domains. The Data Engineering track includes Foundations of Data Engineering, Data Modelling with NoSQL Databases, Big Data Systems, Stream Processing, Business Analytics, and Data Visualization and Storytelling, providing students with the knowledge and practical skills required to develop scalable data-driven solutions."
+     },
+     {
+      "title": "Application-oriented learning",
+      "text": "Through lab work, projects, coding exercises, case studies, and internships, students learn to solve real-world technology problems with practical and scalable solutions."
+     },
+     {
+      "title": "Skill Development and Career Readiness",
+      "text": "The department focuses on building communication, analytical thinking, teamwork, leadership, and problem-solving skills essential for early-career success."
+     },
+     {
+      "title": "Career pathways across technology sectors",
+      "text": "Graduates can explore career opportunities as software developers, system analysts, network administrators, database administrators, cloud engineers, cybersecurity professionals, data analysts, data engineers, big data engineers, business intelligence analysts, and IT consultants, contributing to digital transformation and data-driven decision-making across diverse industries."
+     },
+     {
+      "title": "Industry and Alumni Engagement",
+      "text": "Regular interactions with industry experts, alumni talks, workshops, and guest lectures provide practical insights, career exposure, and professional networking opportunities."
+     }
+    ],
+    "vision": "To advance information technology by developing globally competent, innovative, and ethical professionals who design intelligent, secure, and scalable digital solutions to address complex challenges and drive sustainable technological transformation.",
+    "mission": [
+     "Deliver outcome-based and experiential learning that builds strong foundations in information technology, programming, and problem-solving.",
+     "Foster innovation and research culture to develop secure, scalable, and efficient IT solutions addressing real-world challenges.",
+     "Cultivate ethical values, leadership qualities, and global perspectives to prepare responsible and socially conscious IT professionals.",
+     "Promote lifelong learning, adaptability, and interdisciplinary collaboration to keep pace with rapidly evolving technologies and industry demands.",
+     "Engage with industry, academia, and society to enhance practical exposure, employability, and impactful digital transformation."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Technology in Information Technology – B. Tech. IT",
+      "url": "https://www.alliance.edu.in/program/btech-information-technology"
+     },
+     {
+      "name": "Bachelor of Technology in Information Technology (Augmented Reality and Virtual Reality) - B. Tech. in IT (AR / VR)",
+      "url": "https://www.alliance.edu.in/program/btech-information-technology-augmented-reality-and-virtual-reality"
+     },
+     {
+      "name": "Bachelor of Technology in Information Technology (Data Analytics) - B. Tech. in IT (DA)",
+      "url": "https://www.alliance.edu.in/program/btech-information-technology-data-analytics"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/information-technology/"
+   }
+  ],
+  "url": "https://www.alliance.edu.in/school/alliance-school-of-advanced-computing/"
+ },
+ {
+  "slug": "applied-engineering",
+  "name": "School of Applied Engineering",
+  "placeSlug": "school-of-engineering",
+  "about": [
+   "The School of Applied Engineering brings together sustainability, research, innovation, and industry relevance to create a future-focused engineering learning environment. With a strong focus on sustainability and nature-based solutions, industry-oriented research, collaborations, and a growing innovation ecosystem, the school encourages learners to engage with engineering as a discipline that responds to real-world needs. Its outcome-based, competency-focused education and industry-aligned curriculum are supported by experiential and community-driven learning, multidisciplinary exposure, faculty expertise, and continuous learning. With alumni working in global technology companies and R&D organisations, the school reflects a strong commitment to preparing capable, responsible, and future-ready engineering professionals."
+  ],
+  "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/05/Rectangle-6686.png",
+  "vision": "To cultivate a community of ethical innovators and technically proficient leaders who leverage the power of applied engineering to create sustainable solutions for society and drive economic growth.",
+  "mission": [
+   "Mission 1: Academic & Ethical Excellence",
+   "To provide a transformative education that blends rigorous technical training with strong ethical foundations, ensuring graduates possess not only the skills to engineer complex systems but the conscience to deploy them responsibly for the betterment of society.",
+   "Mission 2: Applied Research for Impact",
+   "To foster a culture of inquiry where faculty and students collaborate on socially relevant research and sustainable technologies, translating theoretical knowledge into tangible solutions that address critical global and local challenges.",
+   "Mission 3: Industry Integration & Economic Contribution",
+   "To bridge the gap between academia and the economy by integrating corporate mentorship, global immersion, and entrepreneurship into the curriculum, producing \"job-ready\" professionals and startup founders who drive industrial growth.",
+   "Mission 4: Inclusive Community Building",
+   "To build an inclusive and supportive learning ecosystem that nurtures diverse talent through personalized remedial support and holistic development programs, empowering every individual to reach their full potential as a global citizen and leader."
+  ],
+  "head": {
+   "name": "Dr. Reeba Korah",
+   "title": "Dean",
+   "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/05/image-850-1-Photoroom.png",
+   "message": [
+    "We stand at a unique juncture in the history of technology. The lines between physical hardware and digital intelligence are blurring, and the solutions to tomorrow’s challenges—from sustainable energy to quantum computing—will not come from textbooks alone. They will come from minds that can bridge the gap between abstract theory and tangible application. At the Alliance School of Applied Engineering (ASAE), we do not just teach engineering; we live it. Our identity is rooted in the word \"Applied.\" We believe that the true measure of an engineer is not just what they know, but what they can build and solve. We have curated an academic ecosystem that is unapologetically future-focused. By integrating emerging frontiers such as Quantum Technology, Smart materials, Intelligent systems, directly into our curriculum, we ensure our students are not just catching up to industry standards but are staying ahead of the curve. Our goal is to produce graduates who are comfortable navigating the complexities of Industry 4.0 and beyond.",
+    "A great engineering school is defined by its intellectual curiosity. At ASAE, we champion a culture of rigorous inquiry. Our faculty are not just educators but active researchers, publishing in top-tier Q1/Q2 journals and striving for excellence in global research forums. This research-led teaching model ensures that the knowledge shared in our classrooms is fresh, relevant, and cutting-edge. Through platforms like Alliance Nova and Protonova, we encourage our students to follow suit—transforming their classroom projects into prototypes, patents, and startups.",
+    "We recognize that employability is the ultimate outcome of education. Through our unique Corporate Mentorship Program, we dismantle the silo between the classroom and the corporate world. By pairing our students with industry leaders well before graduation, we ensure they possess not just the technical acumen, but the professional agility required to thrive in top-tier organizations. Above all, ASAE is a community dedicated to holistic growth. Whether you are a high-achiever aiming for a patent or a student finding your footing through our remedial support systems, you have a place here. We are committed to nurturing every student’s potential, ensuring that no talent is left behind.",
+    "I invite you to join us at Alliance School of Applied Engineering. Let us innovate, build, and engineer a better future, together."
+   ]
+  },
+  "departments": [
+   {
+    "slug": "doctoral-studies-applied-engineering",
+    "name": "Doctoral Studies programs",
+    "about": [
+     "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum."
+    ],
+    "highlights": [
+     {
+      "title": "Lorem Ipsum is simply dummy text of the printing",
+      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+     },
+     {
+      "title": "Lorem Ipsum is simply dummy text of the printing",
+      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+     },
+     {
+      "title": "Lorem Ipsum is simply dummy text of the printing",
+      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+     },
+     {
+      "title": "Lorem Ipsum is simply dummy text of the printing",
+      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+     }
+    ],
+    "vision": "Lorem Ipsum is simply dummy text Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
+    "mission": [
+     "Lorem Ipsum is simply dummy text",
+     "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum."
+    ],
+    "programs": [
+     {
+      "name": "Ph. D. in Engineering and Technology",
+      "url": "https://www.alliance.edu.in/program/phd-engineering-and-technology"
+     },
+     {
+      "name": "Ph. D. in Biotechnology",
+      "url": "https://www.alliance.edu.in/program/phd-in-biotechnology"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/doctoral-studies-applied-engineering/"
+   },
+   {
+    "slug": "department-of-biotechnology",
+    "name": "Department of Biotechnology",
+    "about": [
+     "The Department of Biotechnology at Alliance University is committed to nurturing the next generation of biotechnologists equipped to address global challenges in health, agriculture, environment, and industrial sustainability. It offers both undergraduate (B.Tech.) and Ph.D. academic programmes. The department enhances students’ knowledge through cutting-edge technological integration by combining biotechnology and life sciences with artificial intelligence, data analytics, and engineering. This interdisciplinary approach prepares students to address modern scientific challenges and contribute meaningfully to innovation and research.",
+     "Our department is supported by a team of highly qualified faculty members with strong research backgrounds, international exposure, and expertise across diverse domains of biotechnology like Enzyme and Microbial Technology, Tissue Engineering, Plant Biotechnology, Nanobiotechnology, Computational Biology, Cancer Biology, Infectious Diseases and Proteomics etc. The department has initiated efforts to establish advanced research laboratories in all the thrust areas. Apart from fundamental research, the department aims to meet the targeted demands to cater the requirements of biotechnology-based industries."
+    ],
+    "highlights": [
+     {
+      "title": "Strong Foundation in Biotechnology",
+      "text": "Builds understanding of molecular biology, genetics, microbiology, biochemistry, cell biology, immunology, and core principles of biotechnology."
+     },
+     {
+      "title": "Hands-On Laboratory Exposure",
+      "text": "Emphasises practical learning through experiments, laboratory techniques, research projects, data interpretation, and scientific documentation."
+     },
+     {
+      "title": "Research and Innovation Orientation",
+      "text": "Encourages inquiry, experimentation, and problem-solving across healthcare, agriculture, environment, food science, and bio-based industries."
+     },
+     {
+      "title": "Industry-Relevant Learning",
+      "text": "Connects classroom learning with applications in pharmaceuticals, diagnostics, bioinformatics, genetic engineering, industrial biotechnology, and sustainable solutions."
+     },
+     {
+      "title": "Career and Higher Study Readiness",
+      "text": "Prepares learners for opportunities in research, healthcare, biotech industries, diagnostics, environmental sciences, entrepreneurship, and advanced academic pathways."
+     }
+    ],
+    "vision": "To emerge as a center of excellence in biotechnology education, research, and innovation, empowering students to become globally competent professionals and contributing to sustainable solutions for the advancement of society.",
+    "mission": [
+     "Provide a strong foundation in life sciences, engineering, and computational tools through an industry-aligned curriculum combining theory, hands-on labs, and project-based learning.",
+     "Build a research-driven environment that integrates experimental and computational biotechnology to create innovative solutions in healthcare, bioprocessing, energy, and environmental sustainability.",
+     "Foster impactful collaborations with academia, research bodies, and industry to enable joint projects, internships, and real-world problem-solving opportunities."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Technology in Biotechnology - B. Tech. in Biotechnology",
+      "url": "https://www.alliance.edu.in/program/btech-biotechnology"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/department-of-biotechnology/"
+   },
+   {
+    "slug": "civil-engineering",
+    "name": "Department of Civil Engineering",
+    "about": [
+     "The Department of Civil Engineering at Alliance University prepares learners to understand, design, and shape the built environment with responsibility, precision, and purpose. Rooted in strong engineering fundamentals, the department focuses on areas such as structural engineering, transportation systems, geotechnical engineering, construction technology, water resources, environmental engineering, surveying, and sustainable infrastructure.",
+     "With a strong emphasis on practical learning, students engage with laboratories, fieldwork, design projects, simulations, industry interactions, and real-world problem-solving. The department encourages them to look beyond buildings and bridges, and to understand civil engineering as a discipline that directly influences communities, cities, mobility, safety, resilience, and quality of life.",
+     "Through an industry-aligned curriculum, experiential learning, research exposure, and multidisciplinary engagement, the Department of Civil Engineering nurtures professionals who can respond to the infrastructure needs of a rapidly changing world. At Alliance University, civil engineering is not only about constructing spaces; it is about building systems that are safe, sustainable, inclusive, and future-ready."
+    ],
+    "highlights": [
+     {
+      "title": "Strong Focus on Sustainability and Nature-Based Solutions",
+      "text": "The department encourages technology-led thinking that is mindful of the environment, with a focus on sustainable systems, responsible innovation, and solutions inspired by real-world ecological needs."
+     },
+     {
+      "title": "Industry-Oriented Research and Collaborations",
+      "text": "Research is shaped through active engagement with industry, enabling practical problem-solving, applied innovation, and meaningful exposure to current technological and organisational challenges."
+     },
+     {
+      "title": "Research and Innovation Ecosystem",
+      "text": "A culture of inquiry, experimentation, and innovation supports learners in exploring new ideas, developing prototypes, and engaging with emerging areas of technology and interdisciplinary research."
+     },
+     {
+      "title": "Outcome-Based, Competency-Focused Education and Industry-Aligned Curriculum",
+      "text": "The curriculum is designed around clear learning outcomes and practical competencies, ensuring that academic learning remains relevant to industry expectations and future career pathways."
+     },
+     {
+      "title": "Student-Centric Approach and Multi-Disciplinary Exposure",
+      "text": "The learning environment supports individual growth while encouraging exposure across disciplines, helping learners build adaptability, perspective, and the confidence to solve complex problems."
+     },
+     {
+      "title": "Alumni in Global Tech Companies and R&D Organisations",
+      "text": "The department’s alumni presence in leading technology companies and research-driven organisations reflects the strength of its academic foundation, applied learning, and career-oriented preparation."
+     },
+     {
+      "title": "Experiential and Community-Driven Learning",
+      "text": "Learning extends beyond classrooms through projects, field engagement, community-focused initiatives, and real-world applications that help connect technical knowledge with social relevance."
+     },
+     {
+      "title": "Faculty Expertise and Continuous Learning",
+      "text": "Experienced faculty bring together academic depth, research insight, and industry awareness, while continuously updating their knowledge to keep teaching relevant, current, and future-facing."
+     }
+    ],
+    "vision": "Develop into an academic department of excellence dedicated to the creation of cutting-edge research and technologies in all branches of Civil Engineering, build sustainable innovative solutions to solve social problems, and thus contribute to Nation Building.",
+    "mission": [
+     "1. Cultivate the next generation of skilled and ethical professionals by providing a high-quality Civil Engineering curriculum to prepare students for meeting the next generation Industry Needs.",
+     "2. To Prepare Students for Pursuing Higher Education and ensure they succeed in Competitive Exams."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Technology in Civil Engineering – B. Tech. CE",
+      "url": "https://www.alliance.edu.in/program/b-tech-in-civil-engineering"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/civil-engineering/"
+   },
+   {
+    "slug": "mechanical-engineering",
+    "name": "Department of Mechanical Engineering",
+    "about": [
+     "The Department of Mechanical Engineering at Alliance University prepares learners to understand, design, and improve the systems that power industries, infrastructure, mobility, manufacturing, and everyday life. Rooted in core engineering principles, the department builds a strong foundation in areas such as thermodynamics, fluid mechanics, manufacturing processes, machine design, materials science, robotics, automation, CAD/CAM, and industrial systems.",
+     "With a focus on practical and application-oriented learning, the department encourages learners to engage with laboratories, workshops, simulations, design projects, prototyping, industry interactions, and real-world engineering challenges. This helps them move beyond theory and develop the ability to analyse problems, create solutions, and understand how mechanical systems perform in actual environments.",
+     "The department also responds to the changing needs of modern industry by introducing learners to emerging areas such as electric mobility, advanced manufacturing, mechatronics, sustainable engineering, smart materials, industrial automation, and computational design. Through an industry-aligned curriculum, experiential learning, research exposure, and multidisciplinary engagement, the Department of Mechanical Engineering nurtures professionals who are technically capable, adaptable, and ready to contribute to the future of engineering."
+    ],
+    "highlights": [
+     {
+      "title": "Strong Foundation in Core Mechanical Engineering",
+      "text": "The department builds depth in essential areas such as thermodynamics, fluid mechanics, machine design, manufacturing processes, materials science, CAD/CAM, and industrial engineering."
+     },
+     {
+      "title": "Hands-On and Application-Based Learning",
+      "text": "Learning is supported through laboratories, workshops, simulations, design projects, and prototyping, helping learners connect engineering concepts with real-world applications."
+     },
+     {
+      "title": "Focus on Modern Manufacturing and Automation",
+      "text": "The department introduces learners to evolving areas such as robotics, mechatronics, smart manufacturing, industrial automation, and computer-aided design for future-ready engineering careers."
+     },
+     {
+      "title": "Sustainable and Industry-Relevant Engineering Approach",
+      "text": "With emphasis on efficiency, responsible design, energy systems, and sustainable technologies, the curriculum aligns technical learning with the needs of modern industry and society."
+     },
+     {
+      "title": "Research, Innovation, and Problem-Solving Orientation",
+      "text": "Through projects, interdisciplinary exposure, and research-led learning, the department encourages analytical thinking, innovation, and the ability to design practical solutions for complex engineering challenges."
+     }
+    ],
+    "vision": "To be the best engineering department in emerging knowledge domains of Mechanical Engineering with ever-expanding global reach through effective engagement with industry and other relevant stakeholders.",
+    "mission": [
+     "1) The department supports the foundational and life-long learning needs of all the stakeholders in both functional and leadership roles.",
+     "2) The department proactively participates in strategic initiatives leading to new venture creation, performance excellence, and global engagement.",
+     "3) The department nurtures entrepreneurial thinking with environmental empathy and social responsibility."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Technology in Mechanical Engineering - B. Tech. ME",
+      "url": "https://www.alliance.edu.in/program/btech-mechanical-engineering"
+     },
+     {
+      "name": "Bachelor of Technology in Production Engineering - B. Tech. PE",
+      "url": "https://www.alliance.edu.in/program/btech-production-engineering"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/mechanical-engineering/"
+   },
+   {
+    "slug": "electrical-and-electronics-engineering",
+    "name": "Department of Electrical & Electronics Engineering",
+    "about": [
+     "The department is dedicated to fostering a future-ready curriculum aligned with industry standards and emerging technologies, placing a strong emphasis on real-time solutions in renewable energy, electric vehicles, and smart grids. By delivering an outcome-based, competency-focused education that maintains strict industry alignment, the program cultivates a robust research, innovation, and technology development atmosphere. Learning is deeply rooted in experiential methods, driving student-centric multidisciplinary, community, and societal engagement. This comprehensive ecosystem is supported by a highly qualified faculty with a steadfast commitment to continuous professional development, ultimately producing distinguished alumni who excel in global tech firms, thrive as dynamic entrepreneurs, and succeed in international higher education."
+    ],
+    "highlights": [
+     {
+      "title": "Industry-Relevant and Contemporary Curriculum",
+      "text": "Course content is regularly updated to reflect current business practices, digital transformation, entrepreneurship, sustainability, and global market dynamics."
+     },
+     {
+      "title": "Experiential and Applied Learning",
+      "text": "Students learn through live projects, case studies, simulations, internships, presentations, and group assignments that mirror real business scenarios and decision-making environments."
+     },
+     {
+      "title": "Skill Development and Career Readiness",
+      "text": "The department focuses on building communication, analytical thinking, teamwork, leadership, and problem-solving skills essential for early-career success."
+     },
+     {
+      "title": "Technology-Enabled Learning",
+      "text": "Digital tools, business software, analytics platforms, and online resources are integrated into learning to prepare students for technology-driven workplaces."
+     },
+     {
+      "title": "Industry and Alumni Engagement",
+      "text": "Regular interactions with industry experts, alumni talks, workshops, and guest lectures provide practical insights, career exposure, and professional networking opportunities."
+     }
+    ],
+    "vision": "The vision of the department is to impart quality education for developing graduates who can excel as engineers, entrepreneurs, researchers, and innovators to contribute to societal needs.",
+    "mission": [
+     "1. To impart both technical and soft skills for holistic development of students and enhancement of their careers.",
+     "2. To inculcate in students the attitudes, values, vision, and training that will prepare them for a lifetime of continued learning and leadership.",
+     "3. To promote excellence in learning and innovation and develop competent graduates in the field of electrical and electronics engineering."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Technology in Electrical and Electronics Engineering - B. Tech. EEE",
+      "url": "https://www.alliance.edu.in/program/btech-electrical-and-electronics-engineering"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/electrical-and-electronics-engineering/"
+   },
+   {
+    "slug": "electronics-and-communication-engineering",
+    "name": "Department of Electronics and Communication Engineering",
+    "about": [
+     "The department offers B.Tech in Electronics and Communication Engineering, M.Tech in VLSI and Embedded Systems, and Ph.D. programmes, preparing students for careers in industry, research, and academia.",
+     "To support advanced learning and research, the department is equipped with state-of-the-art laboratories and industry-standard design environments. Specialized VLSI and EDA software resources include Campus wide licensed MATLAB, Cadence Design Suite, TCAD tools through C2S Scheme (Silvaco and Synopsys), EDA Tools (Xilinx Vivado), CISCO Networking tools. These resources enable comprehensive training in areas such as semiconductor device modeling, VLSI design, embedded systems, and communication networks.",
+     "By integrating a strong curriculum with hands-on training, industry projects, and research opportunities, the department strives to produce highly skilled engineers and innovators who contribute to advancements in VLSI, Communication Systems, and Embedded System technologies."
+    ],
+    "highlights": [
+     {
+      "title": "Industry-Relevant and Contemporary Curriculum",
+      "text": "Course content is regularly updated to reflect current business practices, digital transformation, entrepreneurship, sustainability, and global market dynamics."
+     },
+     {
+      "title": "Experiential and Applied Learning",
+      "text": "Students learn through live projects, case studies, simulations, internships, presentations, and group assignments that mirror real business scenarios and decision-making environments."
+     },
+     {
+      "title": "Skill Development and Career Readiness",
+      "text": "The department focuses on building communication, analytical thinking, teamwork, leadership, and problem-solving skills essential for early-career success."
+     },
+     {
+      "title": "Technology-Enabled Learning",
+      "text": "Digital tools, business software, analytics platforms, and online resources are integrated into learning to prepare students for technology-driven workplaces."
+     },
+     {
+      "title": "Industry and Alumni Engagement",
+      "text": "Regular interactions with industry experts, alumni talks, workshops, and guest lectures provide practical insights, career exposure, and professional networking opportunities."
+     }
+    ],
+    "vision": "To transform students into globally competent electronics and communication engineers who innovate responsibly and lead with purpose to design advanced communication networks, embedded systems, and intelligent electronic solutions for society.",
+    "mission": [
+     "The department is committed to:",
+     "Deliver outcome-based and experiential learning to build strong fundamentals and analytical ability in electronics and communication engineering.",
+     "Promote innovation and research in communication systems, embedded systems, and intelligent technologies to develop sustainable solutions for real-world challenges.",
+     "Foster ethical values, professional responsibility, and leadership skills to prepare graduates for impactful engineering practice.",
+     "Encourage lifelong learning, adaptability, and multidisciplinary collaboration to address evolving technological and global needs.",
+     "Engage with industry and community to enhance practical exposure, employability, and societal impact."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Technology in Electronics and Communication Engineering - B. Tech. ECE",
+      "url": "https://www.alliance.edu.in/program/btech-electronics-and-communication-engineering"
+     },
+     {
+      "name": "M. Tech. in VLSI and Embedded Systems",
+      "url": "https://www.alliance.edu.in/program/mtech-vlsi-and-embedded-systems"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/electronics-and-communication-engineering/"
+   },
+   {
+    "slug": "aerospace-engineering",
+    "name": "Department of Aerospace Engineering",
+    "about": [
+     "Aerospace Engineering has emerged as field that embodies the pinnacle of human ingenuity and technological innovation. It focuses on the design, development, and testing of aircraft, spacecraft, and related systems and equipment. Over the past century, aerospace engineering has revolutionized transportation, defense, and exploration, pushing the boundaries of what is possible in air and space travel.",
+     "One of the key drivers of the field's growth is its interdisciplinary nature. Aerospace Engineering integrates principles from mechanical, electrical, computer, and materials engineering, along with advanced mathematics and physics. This fusion has led to the development of cutting-edge technologies, such as lightweight composite materials, sophisticated propulsion systems, and autonomous flight controls."
+    ],
+    "highlights": [
+     {
+      "title": "Strong Foundation in Aerospace Engineering",
+      "text": "The department builds a solid understanding of aerodynamics, propulsion, aircraft structures, flight mechanics, avionics, and space systems, preparing learners to engage with the science and engineering of flight."
+     },
+     {
+      "title": "Hands-On and Experiential Learning",
+      "text": "Through laboratories, simulations, design projects, model development, and practical assignments, learning moves beyond theory and helps translate engineering concepts into real applications."
+     },
+     {
+      "title": "Focus on Emerging Aerospace Technologies",
+      "text": "The department introduces learners to areas such as UAVs, satellite systems, advanced materials, computational tools, autonomous systems, and next-generation aviation technologies."
+     },
+     {
+      "title": "Skill Development and Career Readiness",
+      "text": "The department focuses on building communication, analytical thinking, teamwork, leadership, and problem-solving skills essential for early-career success."
+     },
+     {
+      "title": "Industry and Research Orientation",
+      "text": "With exposure to industry practices, research-led learning, and problem-solving projects, the department encourages inquiry, innovation, and readiness for careers in aviation, space, defence, and allied sectors."
+     },
+     {
+      "title": "Building Future-Ready Aerospace Professionals",
+      "text": "The academic approach develops technical competence, analytical thinking, design capability, and interdisciplinary awareness, enabling graduates to contribute to a rapidly evolving aerospace ecosystem.workshops, and guest lectures provide practical insights, career exposure, and professional networking opportunities."
+     }
+    ],
+    "vision": "To be a world-class University that nurtures talent and catalytically transforms the lives of millions through excellence in teaching, research, service, and community development. To uphold a commitment to shaping lives through scholarly teaching and learning, and that which contributes to an equitable and holistic transformation of society at large.",
+    "mission": [
+     "To create and sustain a community of lifelong learners in an environment that emphasizes literacy, critical thinking, and humanistic and scientific inquiry. The University shall provide a dynamic, challenging, and ethical environment for pursuing high-quality teaching, research, learning and service across all areas of the University, where students, faculty and other key constituents can interact, collaborate, and partner with the global community for the creation and dissemination of knowledge and transform the lives of people through innovation and excellence in higher education."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Technology in Aerospace Engineering – B. Tech. AE",
+      "url": "https://www.alliance.edu.in/program/btech-aerospace-engineering"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/aerospace-engineering/"
+   }
+  ],
+  "url": "https://www.alliance.edu.in/school/alliance-school-of-applied-engineering/"
+ },
+ {
+  "slug": "sciences",
+  "name": "School of Sciences",
+  "placeSlug": "school-of-sciences",
+  "about": [
+   "Alliance School of Science has its own unique curriculum, research focus, faculty expertise, and facilities. The school deeply appreciates the profound role of sciences in shaping the world, and its graduates emerge as pioneers in the field. A transformative force in scientific education, where a dynamic learning environment empowers students to make a significant impact in their chosen fields. With cutting-edge programmes, state-of-the-art facilities, and a faculty dedicated to excellence, our school seeks to influence the scientific landscape through pioneering research, innovation, and the development of future leaders."
+  ],
+  "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/03/Rectangle-6151-1.png",
+  "vision": "Our Vision is to build a diversified community of scholars dedicated to excellence in teaching, scholarship, research, and service in the disciplines of mathematics and statistics which will be at the forefront of academic excellence, and which will have a positive impact across all spheres of society.",
+  "mission": [
+   "Our Mission is to foster quantitative thinking among students, so that they can apply appropriate mathematical and statistical modelling methods to analyse empirical research problems in multi-disciplinary contexts. We will strive to offer globally relevant courses to make our students world-class scholars and thought leaders of the future, and we will strive to be locally relevant through educational outreach and community engagement programs that increase mathematical and statistical capabilities."
+  ],
+  "head": {
+   "name": "Dr. Liju Jacob Kuriakose",
+   "title": "Assistant Dean",
+   "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/05/image-850-3-Photoroom.png",
+   "message": [
+    "In a world driven by rapid scientific discovery and technological progress, the true power of science lies not just in innovation, but in understanding. The sciences are more than equations, experiments, and outcomes—they are the tools through which we explore the fundamental questions of life, nature, and the universe.",
+    "At the Alliance School of Sciences, we place inquiry at the centre of learning. Through engagement with diverse scientific disciplines, students develop analytical thinking, curiosity, and the ability to approach problems with clarity and precision. Just as important is the ability to communicate scientific ideas effectively—translating complex concepts into meaningful insights that can inform, influence, and inspire.",
+    "Above all, a scientific education invites reflection—on impact, responsibility, and the role of knowledge in shaping a better world. At the Alliance School of Sciences, we see this journey not only as preparation for careers in research and industry, but as a lifelong pursuit of discovery, integrity, and purpose."
+   ]
+  },
+  "departments": [
+   {
+    "slug": "department-of-chemistry",
+    "name": "Department of Chemistry",
+    "about": [
+     "The department emphasizes analytical thinking, problem-solving skills, and computational proficiency. Faculty actively engage in research, innovation, and resarch collaborations. The department nurtures students for careers in higher education, and research."
+    ],
+    "highlights": [
+     {
+      "title": "Chemistry as the science of transformation",
+      "text": "The Department of Chemistry helps students understand matter, reactions, materials, energy, and the invisible processes that shape life, industry, health, and the environment."
+     },
+     {
+      "title": "Strong foundation in core chemical sciences",
+      "text": "Students build conceptual depth in areas such as organic chemistry, inorganic chemistry, physical chemistry, analytical chemistry, biochemistry, and environmental chemistry."
+     },
+     {
+      "title": "Learning through laboratory practice",
+      "text": "The department emphasises experimentation, observation, measurement, synthesis, analysis, and safety, helping students connect chemical theory with practical discovery."
+     },
+     {
+      "title": "Connection with industry and innovation",
+      "text": "Chemistry plays a vital role in pharmaceuticals, materials, food science, cosmetics, energy, agriculture, biotechnology, environmental solutions, and advanced research."
+     },
+     {
+      "title": "Industry and Alumni Engagement",
+      "text": "Regular interactions with industry experts, alumni talks, workshops, and guest lectures provide practical insights, career exposure, and professional networking opportunities."
+     }
+    ],
+    "vision": "To emerge as a globally recognized Department of Chemistry that fosters excellence in teaching, cutting-edge research, and innovation across all branches of chemistry, producing competent graduates and researchers who contribute to technological advancement, sustainable development, and societal well-being.",
+    "mission": [
+     "To deliver high-quality chemistry education through outcome-based, interdisciplinary, and learner-centric pedagogical practices.",
+     "To promote fundamental and applied research across all branches of chemistry by encouraging innovation, publication, patents, funded projects, and collaborative research at national and international levels.",
+     "To strengthen the role of chemistry in engineering, life sciences, materials science, and environmental studies by integrating chemical principles with emerging technologies.",
+     "To equip students and researchers with analytical, experimental, computational, and problem-solving skills aligned with industry, academia, and research organizations.",
+     "To inculcate professional ethics, environmental consciousness, and sustainable chemical practices in education and research.",
+     "To apply chemical knowledge for addressing societal challenges in health, energy, environment, and industry through outreach, consultancy, and translational research."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Science (Honours) - B. Sc. (Hons.) - Chemistry",
+      "url": "https://www.alliance.edu.in/program/bsc-chemistry-hons"
+     },
+     {
+      "name": "Master of Science – M. Sc. in Chemistry (Organic)",
+      "url": "https://www.alliance.edu.in/program/msc-in-chemistry-organic"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/department-of-chemistry/"
+   },
+   {
+    "slug": "pure-applied-mathematics",
+    "name": "Department of Pure and Applied Mathematics",
+    "about": [
+     "The Department of Mathematics provides a strong foundation in mathematical theory and its applications across engineering, science, and interdisciplinary domains. The department emphasizes analytical thinking, problem-solving skills, and computational proficiency. Faculty actively engage in research, innovation, and research collaborations. The department nurtures students for careers in higher education, and research."
+    ],
+    "highlights": [
+     {
+      "title": "Mathematics as the language of logic and possibility",
+      "text": "The Department of Mathematics helps students develop the ability to think clearly, reason deeply, and understand patterns that shape science, technology, economics, and everyday decision-making."
+     },
+     {
+      "title": "Strong foundation in core mathematical concepts",
+      "text": "Students build conceptual strength in areas such as algebra, calculus, geometry, statistics, probability, discrete mathematics, differential equations, and mathematical modelling."
+     },
+     {
+      "title": "Focus on analytical and problem-solving skills",
+      "text": "The department nurtures precision, abstraction, logical reasoning, quantitative thinking, and structured problem-solving — skills valued across disciplines and industries."
+     },
+     {
+      "title": "Application-oriented and interdisciplinary learning",
+      "text": "Mathematics connects with engineering, computer science, data science, finance, economics, physics, research, and emerging technologies, helping students apply theory to real-world challenges."
+     },
+     {
+      "title": "Pathways into research, analytics, and advanced careers",
+      "text": "Graduates can explore opportunities in teaching, research, data analytics, actuarial science, finance, statistics, scientific computing, higher studies, and technology-driven roles."
+     },
+     {
+      "title": "Industry and Alumni Engagement",
+      "text": "Regular interactions with industry experts, alumni talks, workshops, and guest lectures provide practical insights, career exposure, and professional networking opportunities."
+     }
+    ],
+    "vision": "Our Vision is to build a diversified community of scholars dedicated to excellence in teaching, scholarship, research, and service in the disciplines of mathematics and statistics which will be at the forefront of academic excellence, and which will have a positive impact across all spheres of society.",
+    "mission": [
+     "Our Mission is to foster quantitative thinking among students, so that they can apply appropriate mathematical and statistical modelling methods to analyse empirical research problems in multi-disciplinary contexts. We will strive to offer globally relevant courses to make our students world-class scholars and thought leaders of the future, and we will strive to be locally relevant through educational outreach and community engagement programs that increase mathematical and statistical capabilities."
+    ],
+    "programs": [
+     {
+      "name": "Ph. D. in Applied Mathematics",
+      "url": "https://www.alliance.edu.in/program/phd-in-applied-mathematics"
+     },
+     {
+      "name": "Bachelor of Science (Honours) - B. Sc. (Hons.) - Applied Mathematics",
+      "url": "https://www.alliance.edu.in/program/ug-bsc-applied-mathematics-hons"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/pure-applied-mathematics/"
+   },
+   {
+    "slug": "department-of-physics",
+    "name": "Department of Physics",
+    "about": [
+     "With a strong emphasis on both fundamental principles and real-world applications, it serves as a cornerstone of the University’s science and engineering education. The Department fosters a vibrant research culture, producing high-impact publications and pursuing cutting-edge investigations in several frontiers of Physics. By cultivating curiosity, critical thinking, and hands-on exploration, the Department nurtures the next generation of physicists, inspiring them to engage deeply with the laws of nature and advance our understanding of the universe."
+    ],
+    "highlights": [
+     {
+      "title": "Industry-Relevant and Contemporary Curriculum",
+      "text": "Course content is regularly updated to reflect current business practices, digital transformation, entrepreneurship, sustainability, and global market dynamics."
+     },
+     {
+      "title": "Experiential and Applied Learning",
+      "text": "Students learn through live projects, case studies, simulations, internships, presentations, and group assignments that mirror real business scenarios and decision-making environments."
+     },
+     {
+      "title": "Skill Development and Career Readiness",
+      "text": "The department focuses on building communication, analytical thinking, teamwork, leadership, and problem-solving skills essential for early-career success."
+     },
+     {
+      "title": "Technology-Enabled Learning",
+      "text": "Digital tools, business software, analytics platforms, and online resources are integrated into learning to prepare students for technology-driven workplaces."
+     },
+     {
+      "title": "Industry and Alumni Engagement",
+      "text": "Regular interactions with industry experts, alumni talks, workshops, and guest lectures provide practical insights, career exposure, and professional networking opportunities."
+     }
+    ],
+    "vision": "The vision of the Department of Physics is to inspire and empower students and teachers to explore the fundamental laws of nature through physics, research, and innovation, bringing together physical insight and technology to deepen our understanding of the universe.",
+    "mission": [
+     "Cultivate a vibrant academic community where teaching and research work together to nurture the next generation of physicists and advance the frontiers of knowledge.",
+     "Foster a culture of curiosity and critical thinking, encouraging students to explore the fundamental principles of physics while igniting a passion for scientific inquiry.",
+     "Provide students with opportunities for hands-on exploration, enabling them to integrate classroom knowledge with practical experiments and contribute to the advancement of physics through cutting-edge research.",
+     "Maintain a rigorous academic environment that promotes collaboration and empowers students to draw on diverse perspectives in addressing complex scientific questions.",
+     "Instil ethical values and a sense of responsibility, inspiring students to pursue physics with integrity and a commitment to expanding human understanding of the universe."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Science (Honours) - B. Sc. (Hons.) - Physics",
+      "url": "https://www.alliance.edu.in/program/bsc-physics-hons"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/department-of-physics/"
+   }
+  ],
+  "url": "https://www.alliance.edu.in/school/alliance-school-of-sciences/"
+ },
+ {
+  "slug": "liberal-arts",
+  "name": "School of Liberal Arts",
+  "placeSlug": "school-of-liberal-arts",
+  "about": [
+   "With excellence in teaching, research, and pedagogy, Alliance introduces the School of Liberal Arts to further its aim of providing a holistic education—to instill values, skills, and knowledge—to all its budding thinkers, scholars, problem-solvers, and leaders, allowing them to inspire in every walk of life and lead successful and meaningful lives.A liberating journey of knowledge awaits you at the renowned Alliance School of Liberal Arts-the hub of art and culture in South India. From Ivy League Faculty, a multi-disciplinary approach, and the opportunity to participate in Alliance Literary Festival-one of the nation&rsquo;s biggest literary, art and film festivals organized by students provides a remarkable opportunity for a close brush with renowned thought leaders of the world inspiring change and demonstrative action."
+  ],
+  "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/10/423A3406-scaled-1.webp",
+  "vision": "- Interdisciplinary Learning: Develop a rigorous interdisciplinary academic environment that encourages critical inquiry and integrative thinking across disciplines. - Student-Centric Pedagogy : Adopt student-centric and inquiry-driven pedagogies that foster creativity, collaboration, and problem-solving. - Experiential Learning: Integrate internships, fieldwork, and experiential learning to connect academic knowledge with real-world challenges. - Ethical and Civic Responsibility: Cultivate analytical, communicative, and ethical competencies that enable learners to contribute responsibly to society. - Leadership and Adaptability : Prepare graduates with intellectual agility and leadership capabilities to thrive in dynamic global environments.",
+  "mission": [
+   "Alliance School of Liberal Arts enables students to pursue a genuinely multidisciplinary education that prepares them to become reflective leaders, critical thinkers, and innovative problem-solvers. Anchored by best-in-class international faculty, the School functions as a vibrant intellectual ecosystem where teaching, research, art, culture, and public discourse intersect, ensuring deeply immersive learning experiences both inside and beyond the classrooms.",
+   "Key USPs of the School include a flexible curriculum that allows students to combine majors, minors, and electives across disciplines such as Psychology, Media Studies, Sociology, Mathematics, Sciences and so on. The School strongly emphasizes research-led teaching, undergraduate research opportunities, and experiential learning through fieldwork, creative projects, internships, community engagement, and industry collaborations.",
+   "Distinctively positioned at the intersection of the humanities, social sciences, and emerging technological fields, the School of Liberal Arts reimagines education beyond disciplinary silos. Its strong global orientation, focus on ethical reasoning and social responsibility, and commitment to cultural literacy equip students with transferable skills in critical analysis, communication, and interdisciplinary thinking—preparing them for diverse career trajectories as well as advanced academic pursuits in a rapidly changing world."
+  ],
+  "head": {
+   "name": "Dr. Liju Jacob Kuriakose",
+   "title": "Assistant Dean",
+   "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/05/image-850-3-Photoroom.png",
+   "message": [
+    "In a world captivated by the rapid evolution of technology and the relentless pursuit of scientific advancements, the timeless allure of liberal arts and humanities has often been overshadowed. Yet, in the tapestry of human understanding, these disciplines stand as vibrant threads that weave together the very essence of what it means to be human.",
+    "At the heart of a liberal arts education lies a deep engagement with the human experience. Through sustained encounters with cultures, ideas, and histories different from their own, students develop empathy, cultural sensitivity, and a strong sense of global citizenship. Equally important is the emphasis on communication. The ability to express ideas clearly, persuasively, and creatively, whether through writing, dialogue, or artistic expression, prepares graduates to participate meaningfully in professional life and public discourse and to contribute constructively to an increasingly interconnected society.",
+    "Above all, they invite students to reflect on purpose, values, and the meaning of a fulfilling life. At the School of Liberal Arts, we view this education not only as preparation for careers but also as a lifelong journey that cultivates curiosity, responsibility, and a deep appreciation of our shared humanity."
+   ]
+  },
+  "departments": [
+   {
+    "slug": "department-of-political-science",
+    "name": "Department of Political Science",
+    "about": [
+     "The Department plays a foundational role in shaping the scientific and analytical mindset of students across disciplines. With a strong emphasis on both fundamental principles and real-world applications, it serves as a cornerstone of the University’s science and engineering education. The Department fosters a vibrant research culture, producing high-impact publications and pursuing cutting-edge investigations in several frontiers of Political Science. By cultivating curiosity, critical thinking, and hands-on exploration, the Department nurtures the next generation of politic students, inspiring them to engage deeply with the laws of nature and advance our understanding of the universe."
+    ],
+    "highlights": [
+     {
+      "title": "Performance as a living form of expression",
+      "text": "The Department of Performing Arts nurtures students to understand performance not only as talent, but as discipline, storytelling, emotion, technique, and cultural memory."
+     },
+     {
+      "title": "Training in body, voice, rhythm, and presence",
+      "text": "Students develop foundational skills across areas such as theatre, dance, music, movement, voice work, stagecraft, improvisation, and performance practice."
+     },
+     {
+      "title": "Practice-led and stage-centred learning",
+      "text": "The department encourages learning through rehearsals, productions, workshops, performances, critiques, and collaborative creative processes."
+     },
+     {
+      "title": "Connection with culture and contemporary expression",
+      "text": "Students explore how performing arts reflect tradition, identity, society, history, and modern life, while also discovering new ways of presenting stories to today’s audiences."
+     },
+     {
+      "title": "Pathways into creative and cultural industries",
+      "text": "Graduates can pursue opportunities in theatre, dance, music, direction, choreography, performance, arts education, cultural programming, event curation, media, and creative entrepreneurship."
+     }
+    ],
+    "vision": "To be recognised as a leading school of science that advances knowledge through academic excellence, interdisciplinary research, innovation, and a commitment to addressing the evolving scientific, technological, environmental, and societal challenges of the world.",
+    "mission": [
+     "Deliver rigorous and contemporary science education that builds strong conceptual foundations, analytical ability, and scientific temperament.",
+     "Foster a culture of inquiry, experimentation, and evidence-based thinking through research-led teaching, laboratory engagement, and experiential learning.",
+     "Promote interdisciplinary collaboration across science, technology, data, sustainability, healthcare, and emerging domains to create meaningful academic and societal impact.",
+     "Encourage innovation, problem-solving, and ethical scientific practice among students, researchers, and faculty.",
+     "Prepare students for advanced research, higher education, industry careers, entrepreneurship, and leadership roles in science-driven fields.",
+     "Build strong academic, industry, and research partnerships that support knowledge creation, skill development, and real-world application."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Arts (Honours) - BA (Hons.) - Political Science",
+      "url": "https://www.alliance.edu.in/program/ba-political-science"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/department-of-political-science/"
+   },
+   {
+    "slug": "department-of-science",
+    "name": "Department of Science",
+    "about": [
+     "The Department plays a foundational role in shaping the scientific and analytical mindset of students across disciplines. With a strong emphasis on both fundamental principles and real-world applications, it serves as a cornerstone of the University’s science and engineering education. The Department fosters a vibrant research culture, producing high-impact publications and pursuing cutting-edge investigations in several frontiers of Chemistry, Physics & Applied Mathematics. By cultivating curiosity, critical thinking, and hands-on exploration, the Department nurtures the next generation of chemists, physicists & mathematicians, inspiring them to engage deeply with the laws of nature and advance our understanding of the universe."
+    ],
+    "highlights": [
+     {
+      "title": "Performance as a living form of expression",
+      "text": "The Department of Performing Arts nurtures students to understand performance not only as talent, but as discipline, storytelling, emotion, technique, and cultural memory."
+     },
+     {
+      "title": "Training in body, voice, rhythm, and presence",
+      "text": "Students develop foundational skills across areas such as theatre, dance, music, movement, voice work, stagecraft, improvisation, and performance practice."
+     },
+     {
+      "title": "Practice-led and stage-centred learning",
+      "text": "The department encourages learning through rehearsals, productions, workshops, performances, critiques, and collaborative creative processes."
+     },
+     {
+      "title": "Connection with culture and contemporary expression",
+      "text": "Students explore how performing arts reflect tradition, identity, society, history, and modern life, while also discovering new ways of presenting stories to today’s audiences."
+     },
+     {
+      "title": "Pathways into creative and cultural industries",
+      "text": "Graduates can pursue opportunities in theatre, dance, music, direction, choreography, performance, arts education, cultural programming, event curation, media, and creative entrepreneurship."
+     }
+    ],
+    "vision": "To be recognised as a leading school of science that advances knowledge through academic excellence, interdisciplinary research, innovation, and a commitment to addressing the evolving scientific, technological, environmental, and societal challenges of the world.",
+    "mission": [
+     "Deliver rigorous and contemporary science education that builds strong conceptual foundations, analytical ability, and scientific temperament.",
+     "Foster a culture of inquiry, experimentation, and evidence-based thinking through research-led teaching, laboratory engagement, and experiential learning.",
+     "Promote interdisciplinary collaboration across science, technology, data, sustainability, healthcare, and emerging domains to create meaningful academic and societal impact.",
+     "Encourage innovation, problem-solving, and ethical scientific practice among students, researchers, and faculty.",
+     "Prepare students for advanced research, higher education, industry careers, entrepreneurship, and leadership roles in science-driven fields.",
+     "Build strong academic, industry, and research partnerships that support knowledge creation, skill development, and real-world application."
+    ],
+    "programs": [
+     {
+      "name": "Lorem Ipsum",
+      "url": "#"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/department-of-science/"
+   },
+   {
+    "slug": "department-of-language-literature",
+    "name": "Department of Language and Literature",
+    "about": [
+     "The Department offers instruction and academic engagement across a wide spectrum of languages and fields of enquiry. In addition to its full-fledged programs viz. BA English and MA English (Creative Writing), the Department plays a crucial academic role across the University’s ecosystem by offering courses in French, German, Spanish, Hindi and Kannada across the University. Nearly 1500 students each semester engage with the Department through communication courses, language instruction, and open electives cutting across various schools and academic programs.",
+     "This broad academic footprint enables the Department to anchor the linguistic, literary, and communicative core of the University’s Liberal Arts vision. Our programs, from undergraduate to doctoral and postdoctoral levels — emphasise research-driven pedagogy, creativity, analytical thinking, and scholarly independence, preparing students for dynamic academic, cultural, and professional futures."
+    ],
+    "highlights": [
+     {
+      "title": "Understanding language, culture, and society",
+      "text": "The department helps students explore how language shapes thought, identity, culture, communication, and human experience."
+     },
+     {
+      "title": "Strong foundation in literary studies",
+      "text": "Students engage with poetry, fiction, drama, criticism, and theory, building the ability to read closely, think deeply, and interpret texts with context."
+     },
+     {
+      "title": "Focus on communication and expression",
+      "text": "The department strengthens written, spoken, and analytical communication — skills that are valuable across academic, creative, corporate, and public-facing careers."
+     },
+     {
+      "title": "Interdisciplinary learning",
+      "text": "Language and literature connect with history, philosophy, psychology, media, politics, gender studies, and cultural studies, encouraging students to think across disciplines."
+     },
+     {
+      "title": "Career pathways in diverse fields",
+      "text": "Graduates can pursue opportunities in teaching, research, publishing, journalism, content writing, editing, translation, media, communications, and higher studies."
+     }
+    ],
+    "vision": "To be a leading academic centre that advances humanistic inquiry through the study of languages, literatures, and cultures; fosters creativity, critical thinking, and scholarly engagement; and prepares students to address the complex intellectual and social challenges of the 21st century through interdisciplinary, transdisciplinary, and globally informed perspectives.",
+    "mission": [
+     "To promote research-driven teaching and learning that deepens students’ engagement with languages, literatures, and cultural expressions.",
+     "To nurture interdisciplinary and transdisciplinary approaches that connect the humanities with social sciences, creative practices, communication studies, and emerging fields.",
+     "To strengthen foundational competencies in language, communication, and critical thinking across the University by offering high-quality instruction in multiple languages.",
+     "To foster creativity, interpretive skill, and scholarly independence through rigorous academic programs at the undergraduate, postgraduate, doctoral, and postdoctoral levels.",
+     "To integrate global, ethical, and humanistic perspectives, drawing from diverse traditions of thought, cultural histories, and contemporary debates.",
+     "To contribute meaningfully to local and regional communities, with particular attention to Bangalore’s cultural and linguistic dynamism.",
+     "To create inclusive spaces for dialogue, artistic expression, and intellectual collaboration, positioning the Department as a vibrant hub of art, culture, and ideas within the University."
+    ],
+    "programs": [
+     {
+      "name": "Master of Arts – M.A. in English (Creative Writing)",
+      "url": "https://www.alliance.edu.in/program/ma-in-english"
+     },
+     {
+      "name": "Bachelor of Arts (Honours) - BA (Hons.) - Literary and Cultural Studies",
+      "url": "https://www.alliance.edu.in/program/ba-literary-and-cultural-studies"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/department-of-language-literature/"
+   },
+   {
+    "slug": "department-of-psychology",
+    "name": "Department of Psychology",
+    "about": [
+     "Bachelor of Liberal Arts (BLA)- B. Sc. (Hons.) Psychology program at Alliance University offers a multidisciplinary approach to the scientific study of human behaviour, cognition, and experiences. The highlight of this program is the scope to study core psychology courses along with courses from other disciplines in liberal arts such as humanities, social sciences, and natural sciences. This curriculum provides the students with a critical and diverse approach to evaluate and comprehend human experiences and actions. The practical exposure in the form of lab work, field visits, internships, and research projects allow the students to apply interdisciplinary knowledge in various contexts such as education, communication, society, policy, wellness, and organizational development. The program aims to equip the students with skills such as critical enquiry, creativity, adoption of diverse perspectives and hones their potential to become skillful problem solvers."
+    ],
+    "highlights": [
+     {
+      "title": "Updated and Competitive Curriculum"
+     },
+     {
+      "title": "Experienced and Passionate Faculty Members With Diverse Skillset"
+     },
+     {
+      "title": "Theoretical understanding effectively coupled with practical and field exposure"
+     },
+     {
+      "title": "Research Mentorship with emphasis on Undergraduate Research under the Psychology of Environment, Emotion and Relationships (PEER) Research Lab"
+     },
+     {
+      "title": "Co-curricular exposure to interesting and diverse ways of learning and experience at the Psychology Club"
+     },
+     {
+      "title": "Inculcating effective problem solving approach with the interdisciplinary focus of Liberal Arts"
+     }
+    ],
+    "vision": "To evolve into a hub for ethically grounded, research-driven, and socially responsive psychological education and practice, contributing meaningfully to individual well-being and societal development",
+    "mission": [
+     "To nurture critical, reflective and empirically grounded psychologists",
+     "To promote interdisciplinary learning by creating academic intersections between psychology and allied disciplines",
+     "To engage with communities through outreach, fieldwork, and participatory research, addressing issues of mental health, social justice, well-being with contextually grounded and culurally-sensitive approaches",
+     "To prepare socially responsible graduates who can contribute meaningfully in academic, clinical, educational, organizational and policy-making spaces",
+     "To foster a culture of inquiry and innovation by encouraging students and faculty to undertake research that is rigorous, socially relevant, and responsive to the mental health needs of diverse and underrepresented populations"
+    ],
+    "programs": [
+     {
+      "name": "M. Sc. in Applied Psychology",
+      "url": "https://www.alliance.edu.in/program/m-sc-in-applied-psychology"
+     },
+     {
+      "name": "Bachelor of Science (Honours) - B. Sc. (Hons.) - Psychology",
+      "url": "https://www.alliance.edu.in/program/bsc-psychology"
+     },
+     {
+      "name": "Bachelor of Science (Honours) - B. Sc. (Hons.) - Psychology",
+      "url": "https://www.alliance.edu.in/program/ug-bsc-psychology-hons"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/department-of-psychology/"
+   },
+   {
+    "slug": "department-of-sociology",
+    "name": "Department of Sociology",
+    "about": [
+     "The department of Sociology offers a distinctive and holistic educational experience to the students that integrates rigorous academic training with real-world engagement. Designed to cultivate critical thinking, research capabilities, and professional competencies, the program prepares students for advanced study, meaningful careers, and leadership roles in public service, including civil services such as the UPSC."
+    ],
+    "highlights": [
+     {
+      "title": "Community Connect",
+      "text": "Students actively participate in community-based learning, fostering a deeper understanding of diverse social contexts and strengthening their capacity for empathetic and informed social analysis."
+     },
+     {
+      "title": "Corporate Connect",
+      "text": "Through collaborations with the Corporate Social Responsibility (CSR) divisions of reputed organizations, students gain insights into the role of CSR managers in promoting ethical business practices, addressing social issues, and integrating sustainability into corporate strategy"
+     },
+     {
+      "title": "Field-Based Experiential Learning",
+      "text": "The curriculum includes structured fieldwork, internships, and applied research projects that connect sociological theory to ground realities, enhancing both practical knowledge and employability."
+     },
+     {
+      "title": "Academic Conferences and Global Exposure",
+      "text": "Students are encouraged to present their work at national and international academic forums and participate in exchange program that broaden their intellectual and cultural perspectives."
+     },
+     {
+      "title": "Research and Analytical Training",
+      "text": "Emphasis on research methodology and guided mentorship from experienced faculty enables students to develop robust analytical skills, preparing them for postgraduate studies, competitive examinations, and evidence-based policy roles."
+     }
+    ],
+    "vision": "The Department of Sociology envisions nurturing socially conscious individuals and competent researchers equipped with strong theoretical and empirical foundations, committed to addressing social issues and contributing to transform the society towards an equitable, inclusive, sustainable, and just society.",
+    "mission": [
+     "The Department of Sociology endeavours to",
+     "To impart sociological education that strengthens critical thinking, theoretical understanding and empirical skills among the students.",
+     "To promote interdisciplinary, ethically grounded and socially relevant research.",
+     "To engage with and contribute to the local communities through participatory research, extension activities and outreach initiatives.",
+     "To encourage students and scholars to design evidence-based solutions to contemporary social problems.",
+     "To champion diverse perspectives, challenge systematic inequalities and create inclusive learning environments that value dialogue and pluralism."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Arts (Honours) - BA (Hons.) - Sociology",
+      "url": "https://www.alliance.edu.in/program/ba-sociology"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/department-of-sociology/"
+   },
+   {
+    "slug": "bba-business-studies",
+    "name": "Department of Business Studies",
+    "programs": [
+     {
+      "name": "Bachelor of Business Administration - BBA - Business Studies",
+      "url": "https://www.alliance.edu.in/program/bachelor-of-business-administration-business-studies"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/bba-business-studies/"
+   },
+   {
+    "slug": "fine-arts",
+    "name": "Department of Fine Arts",
+    "about": [
+     "Through our ethos, curriculum, and program offerings, the Department of Fine Arts engages students in highly experiential learning, building expertise and experimentation through critique, process, and concept. The Bachelor of Fine Arts (BFA) in Painting and Sculpture is a four-year professional undergraduate program designed for aspiring artists passionate about exploring and mastering traditional and contemporary art practices. This course provides a rigorous and dynamic curriculum that fosters creativity, technical proficiency, and critical thinking through hands-on studio work and theoretical engagement. Students begin with foundational courses in drawing, design, and art history, and gradually progress to specialized training in painting and sculpture. The program nurtures individual expression while grounding students in the principles of form, material, composition, and conceptual development. With access to well-equipped studios and mentoring by experienced faculty, students experiment with a range of media, from oils, acrylics, and watercolors to clay, wood, metal, and mixed media installations."
+    ],
+    "highlights": [
+     {
+      "title": "Studio-based learning",
+      "text": "The program emphasises hands-on practice, experimentation, critique, and portfolio development, allowing students to refine both skill and imagination."
+     },
+     {
+      "title": "Connection between art and society",
+      "text": "Students explore how art reflects identity, culture, history, politics, and contemporary life, helping them create work with meaning and context."
+     },
+     {
+      "title": "Skill Development and Career Readiness",
+      "text": "The department focuses on building communication, analytical thinking, teamwork, leadership, and problem-solving skills essential for early-career success."
+     },
+     {
+      "title": "Career pathways in creative industries",
+      "text": "Graduates can pursue careers as visual artists, illustrators, designers, art educators, curators, art directors, gallery professionals, animators, or creative entrepreneurs."
+     },
+     {
+      "title": "Foundation in art, design, and technique",
+      "text": "Students learn core areas such as drawing, painting, composition, colour theory, sculpture, printmaking, digital art, and visual communication."
+     }
+    ],
+    "vision": "The vision of the Fine Arts Program, specializing in Painting and Sculpture, is to cultivate a dynamic and inclusive environment where creativity and innovation thrive. Our goal is to empower students to develop their artistic voices through rigorous training and exploration of diverse techniques. We aim to inspire a deep appreciation for the visual arts, fostering critical thinking and cultural awareness. By nurturing individual talent and encouraging collaborative efforts, we prepare our graduates to contribute meaningfully to the global art community.",
+    "mission": [
+     "1. Foster Creativity and Expression: Encourage students to explore and express their unique artistic visions through a variety of mediums and techniques, promoting innovation and individual creativity.",
+     "2. Develop Technical Skills: Provide comprehensive training in fundamental and advanced artistic skills, ensuring students gain proficiency in various art forms, including drawing, painting, and sculpture.",
+     "3. Promote Art Appreciation: Cultivate an understanding and appreciation of art history, contemporary art, and diverse artistic traditions, fostering a lifelong love for the arts.",
+     "4. Encourage Critical Thinking: Enhance students' critical thinking and analytical skills through art critique sessions, discussions, and reflective practices, enabling them to evaluate and articulate their artistic experiences and insights.",
+     "5. Support Personal Growth: Nurture personal development by encouraging self-expression, confidence, and resilience through the creative process, helping students to discover and develop their artistic identities.",
+     "6. Engage with the Community: Build connections between students and the broader community through collaborative projects, exhibitions, and public art initiatives, promoting art as a means of social engagement and cultural enrichment"
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Fine Arts (BFA)",
+      "url": "https://www.alliance.edu.in/program/bfa-painting-and-sculpture"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/fine-arts/"
+   },
+   {
+    "slug": "economics",
+    "name": "Department of Economics",
+    "about": [
+     "Our Department of Economics lays the foundation for a successful career by equipping students with a strong understanding of economic principles, market dynamics, public policy, and contemporary global issues.",
+     "Designed to encourage analytical thinking, informed decision-making, and intellectual curiosity, the department is guided by experienced faculty and industry experts. It enables students to interpret economic trends, connect theory with real-world developments, and build versatile skills relevant to careers across business, finance, research, policy, and development."
+    ],
+    "highlights": [
+     {
+      "title": "Foundational Economic Knowledge",
+      "text": "Builds a strong understanding of core economic theories, concepts, and principles required for advanced study and analysis."
+     },
+     {
+      "title": "Statistical Tools and Software",
+      "text": "Provides practical training in statistical techniques and software used to analyse economic data and identify meaningful trends."
+     },
+     {
+      "title": "Data Collection and Econometric Modelling",
+      "text": "Develops the ability to collect reliable data and apply econometric methods to examine economic relationships."
+     },
+     {
+      "title": "Interpretation and Validation of Models",
+      "text": "Equips students to interpret results, assess model accuracy, and evaluate the reliability of economic findings."
+     },
+     {
+      "title": "Interdisciplinary Economic Analysis",
+      "text": "Encourages the application of economic perspectives across areas such as finance, public policy, business, and development."
+     },
+     {
+      "title": "Comprehensive Economic Research",
+      "text": "Prepares students to independently design, conduct, and present research on contemporary economic issues."
+     }
+    ],
+    "vision": "To emerge as a centre of excellence in economics education and research, nurturing informed, analytical, and socially responsible individuals capable of addressing complex economic and societal challenges.",
+    "mission": [
+     "To deliver rigorous and relevant education in economic theory, quantitative methods, and applied research; promote critical inquiry, ethical decision-making, and interdisciplinary learning; and prepare students for meaningful careers in business, policy, research, and development."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Science - B. Sc. - Economics",
+      "url": "https://www.alliance.edu.in/program/bsc-economics-hons"
+     },
+     {
+      "name": "Ph. D. in Economics",
+      "url": "https://www.alliance.edu.in/program/phd-in-economics"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/economics/"
+   },
+   {
+    "slug": "film-and-media-studies",
+    "name": "Department of Film and Media Studies",
+    "about": [
+     "Welcome to the Future of Storytelling @ Alliance School of Film and Media Studies!",
+     "Are you captivated by the power of media? Our one-of-a-kind Media Studies major within the Liberal Arts program is where your passion meets purpose. We believe in learning by doing, not just by memorizing. From your very first semester, you’ll dive into a high-energy, creative environment, building a professional portfolio through individual and collaborative projects in nearly every course. Say goodbye to rote-learning sit-down exams—here, your creative output is your real assessment.",
+     "Dive into a dynamic curriculum exploring everything from film analysis and AI in media to hands-on production, strategic communication, and brand design. Creativity, criticality, and communication are the bedrock of every course, designed with direct input from global media leaders. This practical journey is capped with mandatory internships, placing you directly in the professional world to apply your skills."
+    ],
+    "highlights": [
+     {
+      "title": "Strong Foundation in Media and Communication",
+      "text": "Builds understanding of journalism, digital media, visual communication, advertising, public relations, film, audio-visual production, and communication theory, enabling learners to engage with media as both practice and discipline."
+     },
+     {
+      "title": "Practice-Oriented Media Learning",
+      "text": "Encourages hands-on exposure through writing, reporting, editing, photography, video production, podcasting, studio work, content creation, and digital storytelling, helping learners develop confidence across media formats."
+     },
+     {
+      "title": "Contemporary Industry Exposure",
+      "text": "Engages with the changing media landscape across social media, OTT platforms, newsrooms, branding, influencer culture, data-driven communication, and emerging digital technologies to keep learning relevant and current."
+     },
+     {
+      "title": "Creative and Critical Thinking Approach",
+      "text": "Develops the ability to question narratives, understand audiences, analyse media messages, build original content, and communicate ideas with clarity, ethics, and cultural sensitivity."
+     },
+     {
+      "title": "Professional and Portfolio Readiness",
+      "text": "Prepares learners for careers in journalism, content strategy, film and television, advertising, public relations, corporate communication, digital marketing, and media entrepreneurship through skill-building and portfolio-focused learning."
+     }
+    ],
+    "vision": "To be the premier incubator for the next generation of visionary media professionals. We envision a world where our graduates are the creative leaders and ethical innovators at the forefront of the global media landscape. Grounded in the critical depth of a liberal arts education, they will master emerging technologies, shape powerful narratives, and redefine storytelling across films, advertising, multimedia journalism, strategic communication, and digital platforms. Our vision is a dynamic community where creative thought meets practical skill, producing graduates who don't just adapt to the future of media, they imagine and build it.",
+    "mission": [
+     "Our mission is to provide an unparalleled, industry-immersive education that merges foundational liberal arts with hands-on professional expertise. We empower students to master the tools of modern media while fostering essential skills in critical analysis, ethical communication, and creative problem-solving. Through a curriculum co-created with global industry leaders and guided by our faculty's deep academic and professional experience, we connect students to a powerful network. We are dedicated to developing agile, thoughtful, and technically proficient communicators who are immediately impactful in their careers and resilient throughout them."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Arts (Honours) - BA (Hons.) - Media & Film Studies",
+      "url": "https://www.alliance.edu.in/program/ba-media-studies"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/film-and-media-studies/"
+   }
+  ],
+  "url": "https://www.alliance.edu.in/school/alliance-school-of-liberal-arts/"
+ },
+ {
+  "slug": "design",
+  "name": "School of Design",
+  "placeSlug": "school-of-design",
+  "about": [
+   "Alliance School of Design embraces a dynamic, transdisciplinary approach, blending core design disciplines with new and emerging fields. This empowers students to excel as design professionals and become visionary problem-solvers, innovators, and thought-leaders.",
+   "With exceptional faculty and expansive facilities, our school is a vibrant hub of creativity, culture, and design craftsmanship. We offer immersive experiences, encouraging hands-on exploration through real-world",
+   "projects, industry collaborations, and cultural engagements, expanding students’ learning beyond conventional boundaries."
+  ],
+  "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/04/ME-Machine-Wood-Workshop.png",
+  "vision": "Alliance School of Design will foster a community of design visionaries cultivating transformative design pivoted in Indian ethos, embracing new futures, striving for global resonance. Through praxis-driven education, we seek to reshape both built and cultural landscapes and honour the diverse narratives that shape our shared future.",
+  "mission": [
+   "Cultivate Praxis-Driven Learning – Our open curriculum encourages critical enquiry into the philosophical underpinnings of design practice.",
+   "Research and Excellence – Fostering a culture of design research that is focused on complex challenges.",
+   "Transdisciplinary - Exploring intersections between diverse domains that lead to emergence of new knowledge frameworks.",
+   "Blend Historiography with Futurity – Building design solutions that are rooted in civilizational cultures while leveraging technology for speculated futures.",
+   "Redefine Built and Cultural Landscapes – Transform the physical and socio-cultural fabric through thoughtful, responsible, and contextually relevant design interventions towards nation building.",
+   "Nurture Design Visionaries – Develop future leaders who challenge conventions, embrace innovation, and craft transformative design narratives with global resonance.",
+   "Encourage Design Advocacy – Participatory, community-driven design solutions that empower stakeholders in shaping their environments."
+  ],
+  "head": {
+   "name": "Mr. Suman Banerjee",
+   "title": "Associate Director",
+   "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/05/image-851-Photoroom.png",
+   "message": [
+    "It gives me great pleasure to welcome you to the School of Design — a vibrant space where creativity, innovation, and purpose converge. Here, design is not merely a discipline, but a way of seeing, questioning, and shaping the world around us. It is the language through which imagination transforms into innovation, and ideas evolve into experiences that impact lives.",
+    "At the Alliance School of Design, we believe design holds the power to influence how people live, interact, and connect with the world. In an era defined by rapid change and complex challenges, design thinking becomes essential- enabling us to envision sustainable, inclusive, and meaningful futures.",
+    "Our programs are built on the foundation of interdisciplinary learning, research, and handson practice, encouraging students to explore, experiment, and engage deeply with realworld contexts. We strive to nurture designers who are dreamers and doers- individuals unafraid to challenge conventions, who design with empathy, creativity, and responsibility.",
+    "The School is a living laboratory of creativity — a hub of collaboration where students, faculty, industry, and communities come together to innovate and co-create. With state-ofthe-art infrastructure, expert faculty, and strong industry linkages, we prepare our learners to become not just skilled designers, but leaders, innovators, and changemakers.",
+    "As you embark on this journey, remember: design is not about what exists, but about what can exist. The future is waiting to be imagined — and you are the ones who will give it form. Together, let us design a better tomorrow."
+   ]
+  },
+  "departments": [
+   {
+    "slug": "department-of-design",
+    "name": "Department of Design",
+    "about": [
+     "Design refers to a set of theoretical and practical approaches that focus on the interaction between \"users\" and their environments. Designers approach all kinds of problems with the goal of providing meaningful and relevant experiences to users who are treated holistically, as individuals with material and emotional needs. By expressing, reflecting, and even forming cultural norms, design instils meaning in our daily lives rather than simply creating functional objects. Its disruptive thinking is essential for driving innovation in areas such as developing business strategies, creating virtual environments, crafting digital interfaces, improving manufacturing quality and sustainability, and building service systems.",
+     "Informed by this idea of design as a ground-breaking discipline directed at innovation, the Bachelor of Design at Alliance University will help students develop creative and critical thinking skills. Students will accomplish this by producing work that reflects on human experience and responds to global challenges. With a wide range of courses available at Alliance School of Liberal Arts — from social sciences and liberal arts to media and management — and guided by expert faculty, you will elevate your design mindset."
+    ],
+    "highlights": [
+     {
+      "title": "Design as a way of thinking",
+      "text": "The Bachelor of Design nurtures students to look beyond appearance and approach design as a method of observing, questioning, solving, and improving the world around them."
+     },
+     {
+      "title": "Industry-Relevant and Contemporary Curriculum",
+      "text": "Collaboration with industry leaders on real-world projects."
+     },
+     {
+      "title": "Strong creative and technical foundation",
+      "text": "Students develop core capabilities in visual communication, sketching, typography, colour, form, composition, digital tools, materials, and design processes."
+     },
+     {
+      "title": "Studio-led, practice-driven learning",
+      "text": "The program encourages students to learn by making — through projects, prototypes, critiques, workshops, and portfolio-building experiences."
+     },
+     {
+      "title": "Human-centred and context-aware approach",
+      "text": "Students learn to design with empathy, understanding user needs, cultural contexts, functionality, accessibility, sustainability, and real-world relevance."
+     },
+     {
+      "title": "Pathways into the creative economy",
+      "text": "Graduates can explore careers in communication design, product design, UI/UX, branding, design research, visual storytelling, spatial design, and creative entrepreneurship."
+     }
+    ],
+    "vision": "Alliance School of Design envisions itself as a catalyst for pluriversal, critical and empowering design education, rooted in the zeitgeist of a changing world. Anchored in transdisciplinary design, we blend disciplines, industries, and ideas to cultivate responsive and responsible designers—agile in adapting to challenges and committed to ethical professional practices.​ Our graduates will become bridge-builders across sectors, anticipating future needs while addressing societal, ecological, and cultural concerns with care and foresight. Integrating cutting-edge technology with craftsmanship, sustainability with inclusivity, and global insights with local relevance, enabling purposeful design, creative-critical making, and collaborations with industry and communities.​ The Alliance School of Design aims to shape designers who engage thoughtfully with the world and generate design work that inspires, connects, and transforms.",
+    "mission": [
+     "To foster a transdisciplinary learning ecosystem through transdisciplinary pedagogy, research and practice.​",
+     "To nurture ethical, socially responsible designers committed to sustainability, diversity, and positive impact on society and the environment.​",
+     "To equip students with emerging technologies, problem-solving skills, and adaptive leadership to thrive in a rapidly evolving world.​",
+     "To encourage open learning by providing multiple perspectives and opportunities to engage with global and local contemporary paradigms ​",
+     "Encourage immersion with Indian design and craftsmanship to propel innovation for culturally relevant, meaningful design.​",
+     "Promote research, advocacy, and experimentation to push the boundaries of design education and shape the future of design."
+    ],
+    "programs": [
+     {
+      "name": "Bachelor of Design – (B. Des.)",
+      "url": "https://www.alliance.edu.in/program/bdes"
+     },
+     {
+      "name": "Bachelor of Design (B. Des.) - Animation Film Design",
+      "url": "https://www.alliance.edu.in/program/bdes-animation-film-design"
+     },
+     {
+      "name": "Bachelor of Design (B. Des.) - Fashion Design",
+      "url": "https://www.alliance.edu.in/program/bdes-fashion-design"
+     },
+     {
+      "name": "Bachelor of Design (B. Des.) - Interaction & User Experience Design",
+      "url": "https://www.alliance.edu.in/program/bdes-interaction-and-user-experience-design"
+     },
+     {
+      "name": "Bachelor of Design (B. Des.) - Interior Design",
+      "url": "https://www.alliance.edu.in/program/bdes-interior-design"
+     },
+     {
+      "name": "Bachelor of Design (B. Des.) Product Design",
+      "url": "https://www.alliance.edu.in/program/bdes-product-design"
+     },
+     {
+      "name": "Bachelor of Design (B. Des.) - Visual Communication Design",
+      "url": "https://www.alliance.edu.in/program/bdes-visual-communication-design"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/department-of-design/"
+   }
+  ],
+  "url": "https://www.alliance.edu.in/school/alliance-school-of-design/"
+ },
+ {
+  "slug": "economics",
+  "name": "School of Economics",
+  "placeSlug": "school-of-economics",
+  "about": [
+   "As the oldest academic unit of Alliance University, the Alliance School of Business has established itself as one of India’s leading business schools. Over the years, we have consistently earned recognition for academic excellence, industry relevance, and global standards.",
+   "We are proud to be the first Indian business school accredited by the International Council for Business Education (IACBE), USA, and to be ranked among the top 100 B-Schools in India, alongside IIMs and other government-run institutions, as per the Times B-School Rankings 2025. These milestones reflect our enduring commitment to quality, innovation, and impact in management education."
+  ],
+  "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/03/Rectangle-6151-1.png",
+  "departments": [],
+  "url": "https://www.alliance.edu.in/school/alliance-school-of-economics/"
+ },
+ {
+  "slug": "performing-arts",
+  "name": "School of Performing, Visual and Creative Arts",
+  "placeSlug": "school-of-performing-arts",
+  "about": [
+   "Alliance School of Performing, Visual and Creative Arts where tradition meets innovation, and students are nurtured to become not just performers but also profound academicians in the art form. At our school, we hold sacred the rich traditions of Indian classical dances, Carnatic music, Theatre, Contemporary style and Indology. Students are immersed in the cultural ethos, learning not only the intricate dance forms but also the underlying philosophies and historical significance of each movement. Through rigorous training, they embody the essence of our cultural heritage, ensuring its preservation and evolution."
+  ],
+  "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/07/91ff4408-54f1-4a1d-b913-1d5be4294634.jpg",
+  "vision": "To emerge as a leading center of excellence in performing, visual, and creative arts, dedicated to the preservation, advancement, and contemporary interpretation of India’s rich artistic traditions. The Alliance School of Performing, Visual and Creative Arts envisions nurturing globally competent artists and scholars who embody artistic integrity, intellectual depth, and cultural responsibility—bridging tradition and innovation through performance, research, and creative practice.",
+  "mission": [
+   "To preserve, promote, and advance India’s rich traditions in performing, visual, and creative arts.",
+   "To nurture students as accomplished performers, thoughtful academicians, and responsible cultural practitioners.",
+   "To provide rigorous practical training under the guidance of eminent gurus and experienced artists.",
+   "To integrate theory, research, and critical inquiry with artistic practice.",
+   "To encourage interdisciplinary learning across dance, music, theatre, choreography, costume, and stage aesthetics.",
+   "To foster creativity, innovation, and contemporary relevance while remaining rooted in tradition.",
+   "To prepare students for careers in performance, teaching, research, and creative industries at national and global levels.",
+   "To cultivate socially conscious artists who contribute meaningfully to cultural dialogue and heritage preservation."
+  ],
+  "head": {
+   "name": "Dr. Sruthy Chandrasekhar",
+   "title": "Head of Department",
+   "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/05/image-851-2-Photoroom.png",
+   "message": [
+    "The performing arts have always held a unique place in how we understand ourselves and the world around us. In an age defined by constant movement and distraction, they offer something rare - presence, expression, and connection. Through theatre, music, and dance, stories are not just told, but felt.",
+    "At the Alliance School of Performing, Visual, and Creative Arts, learning begins with discipline and evolves into discovery. Students are trained in the fundamentals of their craft while being encouraged to explore, experiment, and find their individual voice. The process is as important as the performance; each rehearsal, collaboration, and critique shaping both skill and perspective.",
+    "Expression here goes beyond technique. It is about communicating meaning with clarity and authenticity—engaging audiences, evoking emotion, and creating experiences that resonate. Our approach prepares students not only for the stage, but for the wider creative landscape where adaptability and originality matter.",
+    "What ultimately defines this journey is its depth. The performing arts demand introspection, resilience, and a willingness to engage with the world in all its complexity. At the Alliance School of Performing Arts, we nurture artists who are not only performers, but thoughtful creators—ready to contribute to culture with intention and purpose."
+   ]
+  },
+  "departments": [
+   {
+    "slug": "performing-arts",
+    "name": "Department of Performing Arts",
+    "about": [
+     "At our school, we hold sacred the rich traditions of Indian classical dances, Carnatic music, Theatre, Contemporary style and Indology. Students are immersed in the cultural ethos, learning not only the intricate dance forms but also the underlying philosophies and historical significance of each movement. Through rigorous training, they embody the essence of our cultural heritage, ensuring its preservation and evolution.",
+     "Central to our ethos is the guidance provided by seasoned masters of Indian classical dance. Each student receives personalized attention and mentorship from these eminent figures, who impart not just technical prowess but also the nuances that define each dance style. This focused teaching approach ensures that every student develops a deep understanding and mastery of their chosen dance form.",
+     "Recognizing the need for versatility in today's performing arts landscape, our school offers specialized training that goes beyond dance techniques. Students have the opportunity to explore interdisciplinary subjects such as music, nattuvangom, costume design, and choreography. This holistic approach not only enhances their performance skills but also equips them to become well-rounded artists capable of contributing creatively across various artistic domains. They are prepared for the Research study as they advance by imbibing in them the interest to explore the details and theory in dance."
+    ],
+    "highlights": [
+     {
+      "title": "Industry-Relevant and Contemporary Curriculum",
+      "text": "Course content is regularly updated to reflect current business practices, digital transformation, entrepreneurship, sustainability, and global market dynamics."
+     },
+     {
+      "title": "Experiential and Applied Learning",
+      "text": "Students learn through live projects, case studies, simulations, internships, presentations, and group assignments that mirror real business scenarios and decision-making environments."
+     },
+     {
+      "title": "Skill Development and Career Readiness",
+      "text": "The department focuses on building communication, analytical thinking, teamwork, leadership, and problem-solving skills essential for early-career success."
+     },
+     {
+      "title": "Technology-Enabled Learning",
+      "text": "Digital tools, business software, analytics platforms, and online resources are integrated into learning to prepare students for technology-driven workplaces."
+     },
+     {
+      "title": "Industry and Alumni Engagement",
+      "text": "Regular interactions with industry experts, alumni talks, workshops, and guest lectures provide practical insights, career exposure, and professional networking opportunities."
+     }
+    ],
+    "vision": "To emerge as a leading center of excellence in performing, visual, and creative arts, dedicated to the preservation, advancement, and contemporary interpretation of India’s rich artistic traditions. The Alliance School of Performing, Visual and Creative Arts envisions nurturing globally competent artists and scholars who embody artistic integrity, intellectual depth, and cultural responsibility—bridging tradition and innovation through performance, research, and creative practice.",
+    "mission": [
+     "To preserve, promote, and advance India’s rich traditions in performing, visual, and creative arts.",
+     "To nurture students as accomplished performers, thoughtful academicians, and responsible cultural practitioners.",
+     "To provide rigorous practical training under the guidance of eminent gurus and experienced artists.",
+     "To integrate theory, research, and critical inquiry with artistic practice.",
+     "To encourage interdisciplinary learning across dance, music, theatre, choreography, costume, and stage aesthetics.",
+     "To foster creativity, innovation, and contemporary relevance while remaining rooted in tradition.",
+     "To prepare students for careers in performance, teaching, research, and creative industries at national and global levels.",
+     "To cultivate socially conscious artists who contribute meaningfully to cultural dialogue and heritage preservation."
+    ],
+    "programs": [
+     {
+      "name": "Diploma in Performing Arts",
+      "url": "https://www.alliance.edu.in/program/diploma-in-performing-arts"
+     },
+     {
+      "name": "Master of Performing Arts",
+      "url": "https://www.alliance.edu.in/program/master-of-performing-arts"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/performing-arts/"
+   }
+  ],
+  "url": "https://www.alliance.edu.in/school/alliance-school-of-performing-visual-and-creative-arts/"
+ },
+ {
+  "slug": "film-and-media",
+  "name": "School of Film and Media Studies",
+  "placeSlug": "school-of-film-and-media",
+  "departments": []
+ },
+ {
+  "slug": "biotechnology",
+  "name": "School of Biotechnology",
+  "departments": []
+ },
+ {
+  "slug": "computer-applications",
+  "name": "School of Computer Applications",
+  "departments": []
+ },
+ {
+  "slug": "aviation-studies",
+  "name": "School of Aviation Studies",
+  "about": [
+   "The Alliance School of Aviation offers two specialised undergraduate programmes designed to meet academic expectations while building strong aviation-industry readiness. The School focuses on delivering structured learning that combines foundational aviation concepts with practical exposure, helping students understand real operational environments clearly.",
+   "The curriculum is designed to introduce students to key areas such as airline operations, airport systems, aviation safety, regulatory basics, air traffic fundamentals, and aircraft-related knowledge. Learning is supported through industry interaction, applied training modules, and exposure-based academic delivery that strengthens career alignment.",
+   "The School places strong emphasis on discipline, safety awareness, professional conduct, and compliance with aviation regulations, preparing students for responsible roles across the aviation sector"
+  ],
+  "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/03/Rectangle-6151-1.png",
+  "vision": "To be a leading School of Aviation that develops competent, disciplined, and industry-ready aviation professionals through quality education, safety-driven learning, and strong industry relevance.",
+  "mission": [
+   "To deliver a strong academic foundation in aviation through structured and career-oriented undergraduate programmes.",
+   "To integrate industry exposure, operational understanding, and practical learning into the curriculum.",
+   "To promote safety awareness, discipline, professionalism, and regulatory compliance across all learning outcomes.",
+   "To prepare students for diverse aviation careers in airline, airport, and aviation services sectors."
+  ],
+  "departments": [
+   {
+    "slug": "department-of-aviation-studies",
+    "name": "Department of Aviation Studies",
+    "about": [
+     "The Alliance School of Aviation offers two specialised undergraduate programmes designed to meet academic expectations while building strong aviation-industry readiness. The School focuses on delivering structured learning that combines foundational aviation concepts with practical exposure, helping students understand real operational environments clearly.",
+     "The curriculum is designed to introduce students to key areas such as airline operations, airport systems, aviation safety, regulatory basics, air traffic fundamentals, and aircraft-related knowledge. Learning is supported through industry interaction, applied training modules, and exposure-based academic delivery that strengthens career alignment.",
+     "The School places strong emphasis on discipline, safety awareness, professional conduct, and compliance with aviation regulations, preparing students for responsible roles across the aviation sector."
+    ],
+    "highlights": [
+     {
+      "title": "Industry-Aligned Aviation Curriculum",
+      "text": "The program introduces students to the aviation ecosystem, covering airport operations, airline management, safety standards, customer experience, and the business of global air transport."
+     },
+     {
+      "title": "Strong Management and Operational Foundations",
+      "text": "Students develop an understanding of aviation as both a service industry and a complex operational system, learning how airlines, airports, logistics, and regulatory bodies work together."
+     },
+     {
+      "title": "Experiential and Practice-Based Learning",
+      "text": "Through case studies, simulations, field exposure, projects, and industry interactions, students learn to apply classroom concepts to real aviation scenarios."
+     },
+     {
+      "title": "Career Readiness for a Global Sector",
+      "text": "The program builds communication, problem-solving, leadership, service orientation, and decision-making skills required for careers in airlines, airports, ground handling, cargo, travel, and allied sectors."
+     },
+     {
+      "title": "Technology, Safety, and Industry Connect",
+      "text": "Students gain exposure to aviation technologies, safety protocols, compliance practices, and industry trends through expert sessions, alumni engagement, and professional learning opportunities."
+     }
+    ],
+    "vision": "To be a leading School of Aviation that develops competent, disciplined, and industry-ready aviation professionals through quality education, safety-driven learning, and strong industry relevance.",
+    "mission": [
+     "To deliver a strong academic foundation in aviation through structured and career-oriented undergraduate programmes.",
+     "To integrate industry exposure, operational understanding, and practical learning into the curriculum.",
+     "To promote safety awareness, discipline, professionalism, and regulatory compliance across all learning outcomes.",
+     "To prepare students for diverse aviation careers in airline, airport, and aviation services sectors."
+    ],
+    "programs": [
+     {
+      "name": "BSc Aviation/ Aeronautical Science Integrated CPL",
+      "url": "https://www.alliance.edu.in/program/bsc-aviation-aeronautical-science-integrated-cpl"
+     },
+     {
+      "name": "Bachelor of Business Administration (BBA) in Aviation Management",
+      "url": "https://www.alliance.edu.in/program/bba-in-aviation-management"
+     },
+     {
+      "name": "Bachelor of Science in Aviation / Aeronautical Science - B. Sc. in Aviation / Aeronautical Science",
+      "url": "https://www.alliance.edu.in/program/bsc-in-aviation-aeronautical-science"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/department-of-aviation-studies/"
+   }
+  ],
+  "url": "https://www.alliance.edu.in/school/alliance-school-of-aviation-studies/"
+ },
+ {
+  "slug": "management-and-technology",
+  "name": "School of Management and Technology",
+  "about": [
+   "Blend the fundamentals of business education with the transformative power of emerging technologies to develop the skills needed for a rapidly evolving global marketplace. Through an interdisciplinary curriculum, industry engagement, experiential learning, and exposure to areas such as artificial intelligence, data analytics, digital transformation, and innovation, our programs prepare you to lead with confidence in a digital-first economy. Build the strategic mindset, technological fluency, and leadership capabilities required to create meaningful impact across industries. Explore our programs and shape the future of business and technology."
+  ],
+  "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/03/Rectangle-6151-1.png",
+  "vision": "To be a globally respected school for management and technology education that develops digitally empowered business leaders, financial professionals, and innovators capable of transforming industries through technology, analytics, and responsible leadership while contributing to sustainable socio-economic progress.",
+  "mission": [
+   "M1 – Technology-Integrated Education",
+   "To deliver interdisciplinary education that integrates management, finance, and emerging technologies such as AI, data analytics, blockchain, and digital platforms to prepare students for future-ready careers.",
+   "M2 – Professional Excellence and Industry Readiness",
+   "To develop competent professionals in fields such as FinTech, accounting, auditing, taxation, and financial services through rigorous curriculum, industry engagement, certifications, and experiential learning.",
+   "M3 – Innovation and Entrepreneurship",
+   "To cultivate innovation, digital product thinking, and entrepreneurial capabilities that enable students to create new business models, financial solutions, and technology-driven enterprises.",
+   "M4 – Ethics, Governance and Responsible Technology",
+   "To promote ethical leadership, regulatory awareness, responsible AI usage, and strong governance practices in business and financial decision-making.",
+   "M5 – Research, Analytics and Knowledge Creation",
+   "To advance research and analytical thinking in management, finance, and emerging technologies that contribute to academic knowledge and industry practice.",
+   "M6 – Global Perspective and Societal Impact",
+   "To prepare students to operate in global business environments while contributing to financial inclusion, sustainability, and technology-driven societal transformation."
+  ],
+  "head": {
+   "name": "Dr. Abdul Hameed A",
+   "title": "Professor In Charge",
+   "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/05/Screenshot_2026-05-19_134141-removebg-preview.png",
+   "message": [
+    "Welcome to the Alliance School of Management and Technology, a school designed for the future of business. The global business landscape is undergoing an unprecedented transformation driven by technology, digital finance, data analytics, and artificial intelligence. Traditional boundaries between management, finance and technology are rapidly dissolving. At ASMT, we recognize that the leaders of tomorrow must possess not only strong business fundamentals but also the ability to understand and leverage technology to create innovative solutions.",
+    "Our programmes are carefully designed to reflect this new reality. Whether through the MBA in FinTech, which explores the intersection of finance and digital technologies, or the B.Com (Hons) – CA Integrated Programme, which prepares students for professional excellence in accounting and financial advisory, our focus is on building industry-relevant capabilities, analytical thinking and ethical leadership.",
+    "At ASMT, learning extends far beyond the classroom. Students engage in hands-on projects, industry internships, technology-enabled labs, and collaborative learning experiences that allow them to apply theoretical knowledge to real-world challenges. Being located in Bengaluru, one of the world’s leading innovation hubs, further enables our students to interact with a vibrant ecosystem of technology companies, financial institutions and startups.",
+    "Our mission is to nurture individuals who are curious, responsible, and capable of shaping the future of business and finance. We are committed to creating an academic environment that encourages innovation, critical thinking, and a global outlook.",
+    "I invite you to be part of this exciting journey as we prepare the next generation of technology-driven business leaders and financial professionals."
+   ]
+  },
+  "departments": [],
+  "url": "https://www.alliance.edu.in/school/school-of-management-and-technology/"
+ },
+ {
+  "slug": "quantum-ai",
+  "name": "Quantum AI School for Advanced Research",
+  "about": [
+   "Alliance University - Quantum AI School for Advanced Research represents Alliance University’s strategic commitment to shape the frontier of computational and engineering sciences by establishing a distinguished presence in next-generation technology research. At the convergence of Quantum Computing, Artificial Intelligence, Robotics, and Cyber-Physical Systems, the school unites these disciplines to unlock their transformative potential across research, innovation, and industry."
+  ],
+  "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/03/Rectangle-6151-1.png",
+  "departments": [
+   {
+    "slug": "department-of-quantum-computing",
+    "name": "Department of Quantum Computing",
+    "vision": "Beyond Participation: The Architect’s Mandate While traditional education often trains students to be sophisticated operators of existing tools, QUASAR envisions students as masters and creators shaping the next 50 years of innovation. We believe that in a rapidly shifting landscape, the greatest security lies in being the person who builds the system, not just the one who navigates it. Direct Access, Zero Abstraction True learning happens on live systems. Here, algorithms move beyond the screen to execute on on-campus 16-qubit quantum processors and NVIDIA DGX H200 clusters. Research as a Global Credential Research is integrated from day one, normalising student contribution and peer-reviewed presence at elite forums like NeurIPS, ICML, and IEEE. Empowered Entrepreneurship Through AURIIC, the student-founder pathway is institutionalised with IP protection, academic credit, structured mentorship, and seed capital support.",
+    "mission": [
+     "Forging the Next Generation of Technology Leaders",
+     "In the heart of Bengaluru’s Electronic City, AU-QUASAR is forging the next generation of technology leaders.",
+     "We have moved beyond traditional education to create a powerful ecosystem dedicated to a singular mission: mastering AI, Quantum Supremacy, and Robotics.",
+     "Master Frontier Technologies",
+     "Build deep capability in AI, quantum computing, robotics, and advanced intelligent systems through rigorous, hands-on engagement.",
+     "Create an Execution-First Ecosystem",
+     "Replace passive theory with active experimentation, real infrastructure, applied research, and systems-level problem solving.",
+     "Develop Builders, Researchers, and Founders",
+     "Prepare students not merely for jobs, but for authorship, innovation, leadership, and original contribution at global scale."
+    ],
+    "programs": [
+     {
+      "name": "B. Tech. in CSE (Quantum Computing & Information Science)",
+      "url": "https://www.alliance.edu.in/program/b-tech-in-cse-quantum-computing-information-science"
+     },
+     {
+      "name": "B. Tech. in AI & Machine Learning",
+      "url": "https://www.alliance.edu.in/program/b-tech-in-ai-machine-learning"
+     },
+     {
+      "name": "B. Tech. in Robotics & Artificial Intelligence",
+      "url": "https://www.alliance.edu.in/program/b-tech-in-robotics-artifical-intelligence"
+     },
+     {
+      "name": "B. Tech. in Cyber-Physical Systems",
+      "url": "https://www.alliance.edu.in/program/b-tech-in-cyber-physical-systems"
+     },
+     {
+      "name": "M. Tech. in CSE (Quantum Computing)",
+      "url": "https://www.alliance.edu.in/program/m-tech-in-cse-quantum-computing"
+     },
+     {
+      "name": "M. Tech. in CSE (Artificial Intelligence & Deep Learning)",
+      "url": "https://www.alliance.edu.in/program/m-tech-in-cse-artificial-intelligence-deep-learning"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/department-of-quantum-computing/"
+   }
+  ],
+  "url": "https://www.alliance.edu.in/school/quantum-ai-school-for-advanced-research/"
+ },
+ {
+  "slug": "doctoral-studies",
+  "name": "Faculty of Doctoral Studies",
+  "about": [
+   "The Faculty of Doctoral Studies at Alliance University operates at the intersection of rigorous scholarship and transformative inquiry. We are committed to cultivating the next generation of scholars, researchers, and thought leaders. Our faculty provides an intellectually vibrant atmosphere for those dedicated to pioneering ideas, interdisciplinary exploration, and impactful research.",
+   "Our doctoral programmes are designed not only to share knowledge but to create it, encouraging scholars to challenge norms, question assumptions, and provide original insights within their areas of expertise. By emphasizing academic excellence, critical thinking, and societal relevance, we ensure our research scholars are well-prepared to make significant contributions in academia, public policy, industry, and entrepreneurship."
+  ],
+  "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/03/Rectangle-6151-1.png",
+  "vision": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.",
+  "mission": [
+   "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo."
+  ],
+  "head": {
+   "name": "Dr. Sheila Mahapatra",
+   "title": "Associate Director - Research (Academics)",
+   "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/05/Screenshot_2026-05-19_133319-removebg-preview.png",
+   "message": [
+    "Research is where knowledge moves beyond understanding into discovery. In a world shaped by complex global challenges and rapid transformation, meaningful progress depends on individuals who can question deeply, think critically, and contribute original insight to their fields.",
+    "At the Faculty of Doctoral Studies, scholarship is driven by inquiry, rigour, and purpose. Our doctoral programs are designed to cultivate researchers who are not only academically accomplished, but also capable of generating work that creates intellectual, social, and industry impact. Through interdisciplinary engagement and guided mentorship, scholars are encouraged to explore ideas that challenge convention and expand the boundaries of knowledge.",
+    "The research ecosystem is built on collaboration and academic excellence. With experienced faculty, access to diverse research domains, and a strong emphasis on publication and innovation, doctoral scholars are supported at every stage of their journey—from defining research questions to contributing meaningfully to global discourse.",
+    "Above all, doctoral education is a commitment to curiosity and persistence. At the Faculty of Doctoral Studies, we nurture thinkers, researchers, and future academicians who are prepared to lead with depth, integrity, and a lasting sense of purpose."
+   ]
+  },
+  "departments": [],
+  "url": "https://www.alliance.edu.in/school/faculty-of-doctoral-studies/"
+ },
+ {
+  "slug": "ascent-college",
+  "name": "Alliance Ascent College",
+  "about": [
+   "Alliance Ascent College, a constituent college of Alliance University, is reshaping higher education with learning experiences that are relevant and rigorous. The College offers business programmes that are transformative. Students from diverse backgrounds bring in an amalgamation of knowledge, experiences, and cultures that makes Alliance Ascent College truly a perfect place for higher education.",
+   "The College offers an ecosystem with direct exposure to the industry, ensuring students get access to networking and career-defining opportunities. Dedicated faculty, hands-on experiences, a research-centric approach, and an exhilarating campus life develop students into professionals with the skills to emerge as influential leaders and responsible citizens. Alliance Ascent College is situated in Bangalore, a vibrant city and global business hub that offers an unparalleled quality of life and a friendly cosmopolitan environment to live, study, and work."
+  ],
+  "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/02/One-on-one-career-guidance-1.png",
+  "vision": "To be a world-class University that nurtures talent and catalytically transforms the lives of millions through excellence in teaching, research, service and community development. To uphold a commitment to shaping lives through scholarly teaching and learning, and that which contributes to an equitable and holistic transformation of society at large.",
+  "mission": [
+   "To create and sustain a community of lifelong learners in an environment that emphasizes literacy, critical thinking and humanistic and scientific inquiry.",
+   "The University shall provide a dynamic, challenging and ethical environment for pursuing high-quality teaching, research, learning and service across all areas of the University, where students, faculty and other key constituents can interact, collaborate, and partner with the global community for the creation and dissemination of knowledge and transform the lives of people through innovation and excellence in higher education.",
+   "The University shall",
+   "Pursue excellence in teaching, learning and scholarship",
+   "Prepare students for leadership through enlightened learning partnerships with faculty mentors and the community",
+   "Support faculty and other scholars in pursuing world-class research: clinical, theoretical, empirical, experiential and foster creative endeavor",
+   "Develop mastery of disciplines and professions and instil confidence among its key constituents in their application for a future of meaningful pursuits and productive work in the service of humanity",
+   "Channelize faculty and student talent for professionally-related service to the University, the community and society at large",
+   "Promote and preserve academic freedom, diversity, equality, harmony and justice"
+  ],
+  "departments": [
+   {
+    "slug": "pg-ascent-college",
+    "name": "Department of PG Business Studies",
+    "about": [
+     "The College offers business programmes that are transformative. Students from diverse backgrounds bring in an amalgamation of knowledge, experiences, and cultures that makes Alliance Ascent College truly a perfect place for higher education.",
+     "The College offers an ecosystem with direct exposure to the industry, ensuring students get access to networking and career-defining opportunities. Dedicated faculty, hands-on experiences, a research-centric approach, and an exhilarating campus life develop students into professionals with the skills to emerge as influential leaders and responsible citizens. Alliance Ascent College is situated in Bangalore, a vibrant city and global business hub that offers an unparalleled quality of life and a friendly cosmopolitan environment to live, study, and work."
+    ],
+    "highlights": [
+     {
+      "title": "Strong Business Foundations",
+      "text": "The curriculum covers core areas such as management, accounting, economics, marketing, finance, and organisational behaviour, giving students a well-rounded understanding of business operations."
+     },
+     {
+      "title": "Industry-Relevant and Contemporary Curriculum",
+      "text": "Course content is regularly updated to reflect current business practices, digital transformation, entrepreneurship, sustainability, and global market dynamics."
+     },
+     {
+      "title": "Experiential and Applied Learning",
+      "text": "Students learn through live projects, case studies, simulations, internships, presentations, and group assignments that mirror real business scenarios and decision-making environments."
+     },
+     {
+      "title": "Skill Development and Career Readiness",
+      "text": "The department focuses on building communication, analytical thinking, teamwork, leadership, and problem-solving skills essential for early-career success."
+     },
+     {
+      "title": "Technology-Enabled Learning",
+      "text": "Digital tools, business software, analytics platforms, and online resources are integrated into learning to prepare students for technology-driven workplaces."
+     },
+     {
+      "title": "Industry and Alumni Engagement",
+      "text": "Regular interactions with industry experts, alumni talks, workshops, and guest lectures provide practical insights, career exposure, and professional networking opportunities."
+     }
+    ],
+    "vision": "To become a globally recognized business school that cultivates a community of life-long learners, who continuously develop their knowledge, skills, and character, and contribute to the sustainable growth of society",
+    "mission": [
+     "Delivering a rigorous and innovative curriculum that blends theory and practice, integrates technology, and fosters critical thinking, creativity, and ethical leadership.​",
+     "Providing experiential learning opportunities, such as internships, case competitions, and projects, that allow students to apply their knowledge and skills to real-world business challenges.​",
+     "Fostering a culture of curiosity, inquiry, and feedback, where learners can explore new ideas, challenge assumptions, and receive constructive criticism from their peers, mentors, and coaches.",
+     "Building a supportive and inclusive learning community that embraces diversity, equity, and inclusion.​",
+     "Aim to foster a culture of innovation and entrepreneurship, and to provide opportunities for experiential learning, research, and collaboration",
+     "Engaging with industry partners, alumni, and other stakeholders to ensure that our programs and initiatives meet the needs of the business world and society.​"
+    ],
+    "programs": [
+     {
+      "name": "Master of Business Administration - MBA",
+      "url": "https://www.alliance.edu.in/program/mba-ascent-college"
+     }
+    ],
+    "url": "https://www.alliance.edu.in/department/pg-ascent-college/"
+   }
+  ],
+  "url": "https://www.alliance.edu.in/school/alliance-ascent-college/"
+ },
+ {
+  "slug": "distance-education",
+  "name": "Centre for Distance and Online Education",
+  "departments": []
+ },
+ {
+  "slug": "administration",
+  "name": "Administration",
+  "placeSlug": "admin-block",
+  "departments": []
+ }
+]

@@ -1,0 +1,549 @@
+[
+  {
+    "slug": "main-gate",
+    "name": "Main Gate",
+    "aliases": [
+      "Entrance",
+      "Main Entrance"
+    ],
+    "category": "entrance",
+    "description": "Main campus entrance and security.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Main%20Entrance",
+    "position": {
+      "lat": 12.7311534,
+      "lng": 77.7064311,
+      "source": "osm",
+      "osmId": "node/1813727264"
+    }
+  },
+  {
+    "slug": "admin-block",
+    "name": "Admin Block",
+    "aliases": [
+      "Administrative Block",
+      "Registrar",
+      "Accounts Office",
+      "Career Advancement and Networking"
+    ],
+    "category": "facility",
+    "description": "Offices of the Chancellor, Vice-Chancellor and Registrar, plus accounts, international affairs and careers.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Admin%20Block%20Main%20Entrance",
+    "position": {
+      "lat": 12.73040615,
+      "lng": 77.70678305000001,
+      "source": "osm",
+      "osmId": "way/285525529"
+    }
+  },
+  {
+    "slug": "library",
+    "name": "Central Library",
+    "aliases": [
+      "Library"
+    ],
+    "category": "facility",
+    "description": "Main campus library.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Central%20Library%20Main%20Entrance",
+    "position": {
+      "lat": 12.731133,
+      "lng": 77.707846,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "learning-centre-1",
+    "name": "Learning Centre 1",
+    "aliases": [
+      "LC1",
+      "Learning Center 1"
+    ],
+    "category": "academic",
+    "description": "Home of the schools of Business and Law. The round building with the red roof.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Learning%20Centre%201%20Entrance",
+    "position": {
+      "lat": 12.7294828,
+      "lng": 77.7092025,
+      "source": "osm",
+      "osmId": "way/285525540"
+    }
+  },
+  {
+    "slug": "learning-centre-2",
+    "name": "Learning Centre 2",
+    "aliases": [
+      "LC2",
+      "Learning Center 2"
+    ],
+    "category": "academic",
+    "description": "Home of Computing, Engineering, Sciences, Design, Economics, Liberal Arts, and Film and Media.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Learning%20Centre%202%20Entrance",
+    "position": {
+      "lat": 12.731925,
+      "lng": 77.708337,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "school-of-business",
+    "name": "School of Business",
+    "aliases": [
+      "ASOB",
+      "MBA",
+      "BBA",
+      "Business Block"
+    ],
+    "category": "academic",
+    "description": "Includes the MBA Digital Transformation Lab.",
+    "building": "Learning Centre 1",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=MBA%20Digital%20Transformation%20Classroom",
+    "position": {
+      "lat": 12.7294828,
+      "lng": 77.7092025,
+      "source": "osm",
+      "osmId": "way/285525540"
+    }
+  },
+  {
+    "slug": "school-of-law",
+    "name": "School of Law",
+    "aliases": [
+      "ASOL",
+      "Law Block"
+    ],
+    "category": "academic",
+    "description": "Includes the Moot Court.",
+    "building": "Learning Centre 1",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Moot%20Court",
+    "position": {
+      "lat": 12.7294828,
+      "lng": 77.7092025,
+      "source": "osm",
+      "osmId": "way/285525540"
+    }
+  },
+  {
+    "slug": "school-of-computing",
+    "name": "School of Advanced Computing",
+    "aliases": [
+      "ASAC",
+      "CSE",
+      "Computing Block",
+      "Computer Science"
+    ],
+    "category": "academic",
+    "description": "Includes the computer labs and the AR/VR lab.",
+    "building": "Learning Centre 2",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Computer%20Lab%201",
+    "position": {
+      "lat": 12.731925,
+      "lng": 77.708337,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "school-of-engineering",
+    "name": "School of Applied Engineering",
+    "aliases": [
+      "ASAE",
+      "BTech Block",
+      "School of Advanced Engineering"
+    ],
+    "category": "academic",
+    "description": "Dean’s office and faculty lounge. Some engineering labs may be elsewhere on campus.",
+    "building": "Learning Centre 2",
+    "position": {
+      "lat": 12.731925,
+      "lng": 77.708337,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "school-of-sciences",
+    "name": "School of Sciences",
+    "aliases": [
+      "ASOS",
+      "Sciences Block"
+    ],
+    "category": "academic",
+    "description": "Includes the physics and chemistry labs.",
+    "building": "Learning Centre 2",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Physics%20Lab",
+    "position": {
+      "lat": 12.731925,
+      "lng": 77.708337,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "school-of-design",
+    "name": "School of Design",
+    "aliases": [
+      "ASOD",
+      "Design Block"
+    ],
+    "category": "academic",
+    "description": "Includes the garment, textile, and pattern making labs.",
+    "building": "Learning Centre 2",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Design%20Classroom",
+    "position": {
+      "lat": 12.731925,
+      "lng": 77.708337,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "school-of-economics",
+    "name": "School of Economics",
+    "aliases": [
+      "ASOE",
+      "Economics Block"
+    ],
+    "category": "academic",
+    "description": "Economics programmes.",
+    "building": "Learning Centre 2",
+    "position": {
+      "lat": 12.731925,
+      "lng": 77.708337,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "school-of-liberal-arts",
+    "name": "School of Liberal Arts",
+    "aliases": [
+      "ASLA",
+      "Liberal Arts Block"
+    ],
+    "category": "academic",
+    "description": "Includes an art studio and media lab.",
+    "building": "Learning Centre 2",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Art%20Studio",
+    "position": {
+      "lat": 12.731925,
+      "lng": 77.708337,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "school-of-film-and-media",
+    "name": "School of Film and Media Studies",
+    "aliases": [
+      "ASOFM",
+      "Film & Media Block"
+    ],
+    "category": "academic",
+    "description": "Includes the media lab, green screen, and editing suites.",
+    "building": "Learning Centre 2",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Media%20Lab",
+    "position": {
+      "lat": 12.731925,
+      "lng": 77.708337,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "school-of-performing-arts",
+    "name": "School of Performing Arts",
+    "aliases": [
+      "Kalataranga",
+      "ASOPVCA",
+      "Arts Block",
+      "Kalari",
+      "Paatashaala",
+      "Amphitheatre"
+    ],
+    "category": "academic",
+    "description": "Kalataranga: classrooms, an amphitheatre and a musical instruments museum.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Kalataranga%20Entrance",
+    "position": {
+      "lat": 12.727602,
+      "lng": 77.708747,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "student-activity-centre",
+    "name": "Student Activity Centre",
+    "aliases": [
+      "SAC",
+      "Gym",
+      "Sports Complex",
+      "Yoga",
+      "Table Tennis",
+      "Wellness Center"
+    ],
+    "category": "sports",
+    "description": "Gym, dance and yoga studio, table tennis and wellness centre.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Student%20Activity%20Centre%20Entrance",
+    "position": {
+      "lat": 12.729339,
+      "lng": 77.708599,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "football-ground",
+    "name": "Football Ground",
+    "aliases": [],
+    "category": "sports",
+    "description": "Outdoor sports ground.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Football%20Ground",
+    "position": {
+      "lat": 12.727875,
+      "lng": 77.708308,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "cricket-ground",
+    "name": "Cricket Ground",
+    "aliases": [],
+    "category": "sports",
+    "description": "Outdoor sports ground.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Cricket%20Ground",
+    "position": {
+      "lat": 12.731087,
+      "lng": 77.709794,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "basketball-court",
+    "name": "Basketball Court",
+    "aliases": [],
+    "category": "sports",
+    "description": "Outdoor court near the Student Activity Centre.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Basketball%20Court",
+    "position": {
+      "lat": 12.728542,
+      "lng": 77.708292,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "badminton-court",
+    "name": "Badminton Court",
+    "aliases": [],
+    "category": "sports",
+    "description": "Close to Alfresco.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Badminton%20Court"
+  },
+  {
+    "slug": "tennis-court",
+    "name": "Tennis Court",
+    "aliases": [],
+    "category": "sports",
+    "description": "Outdoor tennis court.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Tennis%20Court"
+  },
+  {
+    "slug": "hall-of-residence-1",
+    "name": "Hall of Residence 1",
+    "aliases": [
+      "Hostel 1",
+      "HOR 1"
+    ],
+    "category": "residence",
+    "description": "On-campus student accommodation.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Hall%20Of%20Residence%201",
+    "position": {
+      "lat": 12.729259249999998,
+      "lng": 77.71002659999999,
+      "source": "osm",
+      "osmId": "relation/3786785"
+    }
+  },
+  {
+    "slug": "hall-of-residence-2",
+    "name": "Hall of Residence 2",
+    "aliases": [
+      "Hostel 2",
+      "HOR 2"
+    ],
+    "category": "residence",
+    "description": "On-campus student accommodation.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Hall%20Of%20Residence%202",
+    "position": {
+      "lat": 12.728202249999999,
+      "lng": 77.7100105,
+      "source": "osm",
+      "osmId": "relation/3786786"
+    }
+  },
+  {
+    "slug": "hall-of-residence-3",
+    "name": "Hall of Residence 3",
+    "aliases": [
+      "Hostel 3",
+      "HOR 3"
+    ],
+    "category": "residence",
+    "description": "On-campus student accommodation.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Hall%20Of%20Residence%203",
+    "position": {
+      "lat": 12.72763,
+      "lng": 77.70955,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "hall-of-residence-4",
+    "name": "Hall of Residence 4",
+    "aliases": [
+      "Hostel 4",
+      "HOR 4"
+    ],
+    "category": "residence",
+    "description": "On-campus student accommodation.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Hall%20Of%20Residence%204",
+    "position": {
+      "lat": 12.728087,
+      "lng": 77.709314,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "hall-of-residence-5",
+    "name": "Hall of Residence 5",
+    "aliases": [
+      "Hostel 5",
+      "HOR 5"
+    ],
+    "category": "residence",
+    "description": "On-campus student accommodation.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Hall%20Of%20Residence%205",
+    "position": {
+      "lat": 12.731139,
+      "lng": 77.709069,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "guest-house",
+    "name": "Guest House",
+    "aliases": [],
+    "category": "residence",
+    "description": "Accommodation for visitors.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Guest%20House%20Entrance",
+    "position": {
+      "lat": 12.730211,
+      "lng": 77.70634,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "food-court",
+    "name": "Food Court",
+    "aliases": [
+      "Canteen"
+    ],
+    "category": "dining",
+    "description": "Multi-cuisine food court.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Food%20Court",
+    "position": {
+      "lat": 12.728476,
+      "lng": 77.709006,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "alfresco",
+    "name": "Alfresco",
+    "aliases": [
+      "Al Freshco"
+    ],
+    "category": "dining",
+    "description": "Food and drinks between the Cricket Ground and Learning Centre 1.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Alfresco",
+    "position": {
+      "lat": 12.730146,
+      "lng": 77.709734,
+      "source": "tour"
+    }
+  },
+  {
+    "slug": "aromas",
+    "name": "Aromas",
+    "aliases": [
+      "Aromas Café"
+    ],
+    "category": "dining",
+    "description": "Multi-cuisine restaurant within walking distance of the hostels."
+  },
+  {
+    "slug": "ananta-ahaar",
+    "name": "Ananta Ahaar",
+    "aliases": [],
+    "category": "dining",
+    "description": "South Indian meals and daily specials."
+  },
+  {
+    "slug": "nescafe",
+    "name": "Nescafé",
+    "aliases": [
+      "Nescafe"
+    ],
+    "category": "dining",
+    "description": "Coffee and snacks kiosk."
+  },
+  {
+    "slug": "amul",
+    "name": "Amul",
+    "aliases": [],
+    "category": "dining",
+    "description": "Ice cream stand."
+  },
+  {
+    "slug": "car-park",
+    "name": "Car Park",
+    "aliases": [
+      "Parking",
+      "Alliance University Car Parking"
+    ],
+    "category": "facility",
+    "description": "Open-air car park near the gate.",
+    "position": {
+      "lat": 12.7310691,
+      "lng": 77.7069213,
+      "source": "osm",
+      "osmId": "node/1813727203"
+    },
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Parking"
+  },
+  {
+    "slug": "atm",
+    "name": "ATM",
+    "aliases": [
+      "Bank",
+      "Cash"
+    ],
+    "category": "facility",
+    "description": "Near the Food Court.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=ATM"
+  },
+  {
+    "slug": "temple",
+    "name": "Temple",
+    "aliases": [],
+    "category": "facility",
+    "description": "Campus temple.",
+    "tourUrl": "https://www.immersivetourz.com/allianceuniversity/index.html#media-name=Temple"
+  },
+  {
+    "slug": "auditorium",
+    "name": "Auditorium",
+    "aliases": [],
+    "category": "facility",
+    "description": "Venue for large events."
+  },
+  {
+    "slug": "department-store",
+    "name": "Department Store",
+    "aliases": [
+      "Dept. Store",
+      "Shop"
+    ],
+    "category": "facility",
+    "description": "Daily essentials and snacks near the hostels."
+  }
+]
