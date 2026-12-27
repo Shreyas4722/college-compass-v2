@@ -29,7 +29,7 @@ export default function AboutPage() {
       <section>
         <h2>Why we built it</h2>
         <p>
-          We wanted our design project to solve a problem we could see around us and that people could actually use.
+          We wanted our project to solve a problem we could see around us and that people could actually use.
           Our goals were to help new students settle in faster, help visitors reach the right building, and make
           schools and faculty easier to look up. It also gave us a chance to work as a team on a complete
           application, from collecting data to designing screens and putting it online.
