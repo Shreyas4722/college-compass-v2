@@ -6,7 +6,6 @@ import Photo from '../components/Photo'
 const team = [
   { name: 'Abhishek Maurya', photo: '/team/abhishek.jpg' },
   { name: 'Shreyas S U', photo: '/team/shreyas.jpg' },
-  { name: 'Animesh Sharma', photo: '/team/animesh.jpg' },
 ]
 
 export default function AboutPage() {
@@ -15,7 +14,7 @@ export default function AboutPage() {
       <h1>About College Compass</h1>
       <p className="about-lead">
         College Compass helps you find your way around Alliance University’s Central Campus in Anekal, Bengaluru:
-        its buildings, its schools and its people. We built it as a team for our Design Project 2.
+        its buildings, its schools and its people.
       </p>
 
       <section>
