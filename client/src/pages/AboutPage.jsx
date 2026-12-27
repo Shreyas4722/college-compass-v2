@@ -1,13 +1,12 @@
 import { Link } from 'react-router-dom'
-import HowItWorks from '../components/HowItWorks'
 import Photo from '../components/Photo'
 
 // To add a photo, put it in client/public/team/ with the file name used below.
 // Until then, the initials are shown.
 const team = [
-  { name: 'Abhishek Maurya', usn: '2023BCSE07AED024', photo: '/team/abhishek.jpg' },
-  { name: 'Shreyas S U', usn: '2023BCSE07AED045', photo: '/team/shreyas.jpg' },
-  { name: 'Animesh Sharma', usn: '2023BCSE07AED048', photo: '/team/animesh.jpg' },
+  { name: 'Abhishek Maurya', photo: '/team/abhishek.jpg' },
+  { name: 'Shreyas S U', photo: '/team/shreyas.jpg' },
+  { name: 'Animesh Sharma', photo: '/team/animesh.jpg' },
 ]
 
 export default function AboutPage() {
@@ -23,9 +22,8 @@ export default function AboutPage() {
         <h2>What inspired us</h2>
         <p>
           A new campus can be confusing. In the first weeks, you ask around to find a block, a department office
-          or a faculty member, and visitors and parents face the same problem. Much of this information exists,
-          but it is spread across the university website, the virtual tour and word of mouth. We wanted one place
-          that answers two simple questions: “Where is it?” and “Who do I meet there?”
+          or a faculty member, and visitors and parents face the same problem.
+          We wanted one place that answers two simple questions: “Where is it?” and “Who do I meet there?”
         </p>
       </section>
 
@@ -49,7 +47,14 @@ export default function AboutPage() {
         </ul>
       </section>
 
-      <HowItWorks />
+      <section>
+        <h2>How we built it</h2>
+        <p>
+          The website uses React and Vite, with Leaflet for the map. The server runs on Node.js and Express, with
+          MongoDB as the database. Map data comes from OpenStreetMap. The place list, schools and
+          faculty list stay readable offline after your first visit.
+        </p>
+      </section>
 
       <section>
         <h2>About Alliance University</h2>
@@ -66,10 +71,9 @@ export default function AboutPage() {
         <h2>Our team</h2>
         <ul className="team">
           {team.map((m) => (
-            <li key={m.usn}>
+            <li key={m.name}>
               <Photo name={m.name} url={m.photo} size={140} />
               <h3>{m.name}</h3>
-              <p>{m.usn}</p>
             </li>
           ))}
         </ul>
