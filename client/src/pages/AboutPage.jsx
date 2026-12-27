@@ -4,8 +4,8 @@ import Photo from '../components/Photo'
 // To add a photo, put it in client/public/team/ with the file name used below.
 // Until then, the initials are shown.
 const team = [
-  { name: 'Abhishek Maurya', photo: '/team/abhishek.jpg' },
   { name: 'Shreyas S U', photo: '/team/shreyas.jpg' },
+  { name: 'Abhishek Maurya', photo: '/team/abhishek.jpg' },
 ]
 
 export default function AboutPage() {
