@@ -37,7 +37,7 @@ export default function App() {
     <div className="app">
       <Header />
       <Suspense fallback={<p className="notice page">Loading…</p>}>
-        <Routes>
+          <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/map" element={<MapPage />} />
           <Route path="/tour" element={<TourPage />} />
