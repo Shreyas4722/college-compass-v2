@@ -7,8 +7,8 @@ import ScrollReveal from '../components/ScrollReveal'
 // To add a photo, put it in client/public/team/ with the file name used below.
 // Until then, the initials are shown.
 const team = [
-  { name: 'Shreyas S U', usn: , photo: '/team/shreyas.jpg' },
-  { name: 'Abhishek Maurya', usn:, photo: '/team/abhishek.jpg' }
+  { name: 'Shreyas S U', photo: '/team/shreyas.jpg' },
+  { name: 'Abhishek Maurya', photo: '/team/abhishek.jpg' }
 ]
 
 const techBadges = ['React', 'Vite', 'Leaflet', 'Node.js', 'Express', 'MongoDB', 'OpenStreetMap']
