@@ -32,7 +32,7 @@ ul, ol { list-style: none; padding: 0; }
 .topbar { background: var(--maroon); color: #fff; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0 1.25rem; height: 56px; flex: none; }
 .topbar a { color: #fff; text-decoration: none; }
 .brand { display: flex; align-items: center; gap: 0.5rem; font-family: var(--display); font-weight: 700; font-size: 1.4rem; white-space: nowrap; }
-.brand img { border: 1px solid rgb(255 255 255 / 0.35); border-radius: 6px; }
+.brand img { border-radius: 6px; }
 .topbar nav { display: flex; height: 100%; }
 .topbar nav a { display: flex; align-items: center; padding: 3px 0.9rem 0; border-bottom: 3px solid transparent; font-weight: 600; }
 .topbar nav a:hover { background: var(--maroon-deep); }
