@@ -7,9 +7,8 @@ import ScrollReveal from '../components/ScrollReveal'
 // To add a photo, put it in client/public/team/ with the file name used below.
 // Until then, the initials are shown.
 const team = [
-  { name: 'Abhishek Maurya', usn: '2023BCSE07AED024', photo: '/team/abhishek.jpg' },
-  { name: 'Shreyas S U', usn: '2023BCSE07AED045', photo: '/team/shreyas.jpg' },
-  { name: 'Animesh Sharma', usn: '2023BCSE07AED048', photo: '/team/animesh.jpg' },
+  { name: 'Shreyas S U', usn: , photo: '/team/shreyas.jpg' },
+  { name: 'Abhishek Maurya', usn:, photo: '/team/abhishek.jpg' }
 ]
 
 const techBadges = ['React', 'Vite', 'Leaflet', 'Node.js', 'Express', 'MongoDB', 'OpenStreetMap']
@@ -40,7 +39,7 @@ export default function AboutPage() {
           <h1>About College Compass</h1>
           <p className="about-lead">
             College Compass helps you find your way around Alliance University's Central Campus in Anekal, Bengaluru:
-            its buildings, its schools and its people. We built it as a team for our Design Project 2.
+            its buildings, its schools and its people. 
           </p>
         </div>
       </header>
@@ -52,8 +51,7 @@ export default function AboutPage() {
             <h2>What inspired us</h2>
             <p>
               A new campus can be confusing. In the first weeks, you ask around to find a block, a department office
-              or a faculty member, and visitors and parents face the same problem. Much of this information exists,
-              but it is spread across the university website, the virtual tour and word of mouth. We wanted one place
+              or a faculty member, and visitors and parents face the same problem. We wanted one place
               that answers two simple questions: “Where is it?” and “Who do I meet there?”
             </p>
           </div>
@@ -62,7 +60,7 @@ export default function AboutPage() {
           <div className="about-card">
             <h2>Why we built it</h2>
             <p>
-              We wanted our design project to solve a problem we could see around us and that people could actually use.
+              We wanted our project to solve a problem we could see around us and that people could actually use.
               Our goals were to help new students settle in faster, help visitors reach the right building, and make
               schools and faculty easier to look up. It also gave us a chance to work as a team on a complete
               application, from collecting data to designing screens and putting it online.
