@@ -7,8 +7,8 @@ import ScrollReveal from '../components/ScrollReveal'
 // To add a photo, put it in client/public/team/ with the file name used below.
 // Until then, the initials are shown.
 const team = [
-  { name: 'Shreyas S U', usn: , photo: '/team/shreyas.jpg' },
-  { name: 'Abhishek Maurya', usn:, photo: '/team/abhishek.jpg' }
+  { name: 'Shreyas S U', photo: '/team/shreyas.jpg' },
+  { name: 'Abhishek Maurya', photo: '/team/abhishek.jpg' }
 ]
 
 const techBadges = ['React', 'Vite', 'Leaflet', 'Node.js', 'Express', 'MongoDB', 'OpenStreetMap']
@@ -97,8 +97,7 @@ export default function AboutPage() {
             <h2>How we built it</h2>
             <p>
               The website uses React and Vite, with Leaflet for the map. The server runs on Node.js and Express, with
-              MongoDB as the database. Map data comes from OpenStreetMap, the 360° tour is the university's own, and
-              school and faculty details come from the university's public web pages. The place list, schools and
+              MongoDB as the database. Map data comes from OpenStreetMap. The place list, schools and
               faculty list stay readable offline after your first visit.
             </p>
             <div className="about-badges">
@@ -140,10 +139,9 @@ export default function AboutPage() {
           <h2>Our team</h2>
           <ul className="team">
             {team.map((m) => (
-              <li key={m.usn} className="team-card">
+              <li key={m.name} className="team-card">
                 <Photo name={m.name} url={m.photo} size={140} />
                 <h3>{m.name}</h3>
-                <p>{m.usn}</p>
               </li>
             ))}
           </ul>
