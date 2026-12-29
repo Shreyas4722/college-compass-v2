@@ -106,7 +106,7 @@ function FacultyCard({ person, view }) {
         </Link>
 
         <div className="faculty-card-body">
-          <h3 className="faculty-card-name">{person.name}</h3>
+          <h3 className="faculty-card-name"><Link to={`/faculty/${person.slug}`}>{person.name}</Link></h3>
           {person.role && <p className="faculty-card-role">{person.role}</p>}
           <p className="faculty-card-qual clamp">
             {[person.degree, person.university].filter(Boolean).join(', ')}
