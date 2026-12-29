@@ -106,7 +106,7 @@ function SchoolCard({ school, view }) {
             <h3 className="school-card-title">{school.name}</h3>
           </Link>
           <div className="school-card-stats">
-            {school.people && (
+            {school.people > 0 && (
               <div className="stat-tile" title={`${school.people} people`}>
                 <Users size={16} strokeWidth={2} />
                 <span>{school.people}</span>
@@ -118,7 +118,7 @@ function SchoolCard({ school, view }) {
                 <span>{school.departments.length}</span>
               </div>
             )}
-            {school.programs && school.programs > 0 && (
+            {school.programs > 0 && (
               <div className="stat-tile" title={`${school.programs} programmes`}>
                 <GraduationCap size={16} strokeWidth={2} />
                 <span>{school.programs}</span>
