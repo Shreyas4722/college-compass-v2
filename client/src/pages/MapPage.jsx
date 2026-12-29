@@ -1,6 +1,9 @@
 import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { ArrowLeft, ArrowUp, ArrowUpDown, CornerUpLeft, CornerUpRight, ExternalLink, Flag, LocateFixed, Navigation, Rotate3d, Search, Undo2 } from 'lucide-react'
+import {
+  ArrowLeft, ArrowUp, ArrowUpDown, ArrowRight, CornerUpLeft, CornerUpRight, ExternalLink, Flag,
+  LocateFixed, Navigation, Rotate3d, Search, Undo2, X,
+} from 'lucide-react'
 import { useApi } from '../api'
 import { CATEGORIES } from '../categories'
 import { locate } from '../geolocation'
@@ -8,6 +11,7 @@ import { tourPath } from '../tour'
 import CampusMap from '../components/CampusMap'
 import Sign from '../components/Sign'
 import Status from '../components/Status'
+import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 
 const ME = 'me'
 
@@ -66,48 +70,131 @@ export default function MapPage() {
         ) : selected ? (
           <PlaceDetails place={selected} onBack={() => go({})} onDirections={() => go({ from: '', to: selected.slug })} />
         ) : (
-          <PlaceList places={list} onSelect={(slug) => go({ place: slug })} />
+          <PlaceList places={list} selected={selected} onSelect={(slug) => go({ place: slug })} />
         ))}
       </section>
     </main>
   )
 }
 
-function PlaceList({ places, onSelect }) {
+function PlaceList({ places, selected, onSelect }) {
   const [q, setQ] = useState('')
   const [category, setCategory] = useState(null)
+  const reduced = useReducedMotion()
+  const needle = q.trim().toLowerCase()
+
+  const categoryCounts = useMemo(() => {
+    const counts = {}
+    Object.keys(CATEGORIES).forEach((k) => { counts[k] = 0 })
+    places.forEach((p) => {
+      const text = [p.name, p.building, p.description, ...(p.aliases || [])].join(' ').toLowerCase()
+      if (text.includes(needle)) {
+        counts[p.category] = (counts[p.category] || 0) + 1
+      }
+    })
+    return counts
+  }, [places, needle])
+
   const shown = useMemo(() => {
-    const needle = q.trim().toLowerCase()
-    return places.filter((p) =>
-      (!category || p.category === category) &&
-      [p.name, p.building, p.description, ...(p.aliases || [])].join(' ').toLowerCase().includes(needle))
+    return places
+      .filter((p) =>
+        (!category || p.category === category) &&
+        [p.name, p.building, p.description, ...(p.aliases || [])].join(' ').toLowerCase().includes(needle))
       .sort((a, b) => Boolean(b.position) - Boolean(a.position))
   }, [places, q, category])
 
+  const clear = () => setQ('')
+
   return (
     <>
-      <h1>Where to?</h1>
-      <label className="search">
+      <header className="panel-header">
+        <h1>Where to?</h1>
+        <span className="result-count">{shown.length} {shown.length === 1 ? 'place' : 'places'}</span>
+      </header>
+
+      <div className="search-wrap">
         <Search size={20} aria-hidden="true" />
-        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Block, food, facility…" aria-label="Search places" />
-      </label>
-      <div className="chips" role="group" aria-label="Filter by type">
-        {Object.entries(CATEGORIES).filter(([key]) => places.some((p) => p.category === key)).map(([key, c]) => (
-          <button key={key} className="chip" aria-pressed={category === key} onClick={() => setCategory(category === key ? null : key)}>{c.label}</button>
-        ))}
+        <input
+          type="search"
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+          placeholder="Block, food, facility…"
+          aria-label="Search places"
+        />
+        {q.length > 0 && (
+          <button type="button" className="clear-btn" onClick={clear} aria-label="Clear search">
+            <X size={16} aria-hidden="true" />
+          </button>
+        )}
       </div>
-      <ul className="place-list">
-        {shown.map((p) => (
-          <li key={p.slug}>
-            <button onClick={() => onSelect(p.slug)}>
-              <Sign category={p.category} />
-              <span><strong>{p.name}</strong><small>{p.position ? (p.building ? `In ${p.building}` : p.description) : 'Not on the map yet'}</small></span>
+
+      <div className="chip-row" role="group" aria-label="Filter by type">
+        {Object.entries(CATEGORIES).filter(([key]) => places.some((p) => p.category === key)).map(([key, c]) => {
+          const active = category === key
+          const Icon = c.icon
+          const count = categoryCounts[key] || 0
+          return (
+            <button
+              key={key}
+              className={`chip ${active ? 'chip-active' : ''}`}
+              aria-pressed={active}
+              onClick={() => setCategory(category === key ? null : key)}
+            >
+              <span className="chip-icon" style={{ background: c.color }}><Icon size={14} strokeWidth={2} /></span>
+              {c.label}
+              <span className="chip-count">{count}</span>
             </button>
-          </li>
+          )
+        })}
+      </div>
+
+      <motion.ul className="place-list" layout>
+        <AnimatePresence mode="wait">
+          {shown.map((p) => (
+            <motion.div
+            key={p.slug}
+            className={`place-card${selected?.slug === p.slug ? ' place-card-selected' : ''}`}
+            layout
+            initial={{ opacity: 0, y: 8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: 8 }}
+            transition={{ duration: reduced ? 0 : 0.3 }}
+          >
+            <button
+              type="button"
+              className="place-card-button"
+              onClick={() => onSelect(p.slug)}
+              aria-pressed={selected?.slug === p.slug}
+            >
+              <div className="place-icon-wrap">
+                <Sign category={p.category} size={44} />
+              </div>
+              <div className="place-info">
+                <strong>{p.name}</strong>
+                <span className="place-desc">
+                  {p.position
+                    ? (p.building ? `In ${p.building}` : p.description)
+                    : 'Not on the map yet'}
+                </span>
+              </div>
+              <span className="place-arrow" aria-hidden="true"><ArrowRight size={16} /></span>
+            </button>
+          </motion.div>
         ))}
-      </ul>
+        </AnimatePresence>
+      </motion.ul>
+
+      {shown.length === 0 && (
+        <div className="empty-state">
+          <p>No places match. Try a shorter word or clear the filter.</p>
+          {(q.length > 0 || category !== null) && (
+            <button type="button" className="btn btn-main" onClick={() => { setQ(''); setCategory(null) }}>
+              Reset filters
+            </button>
+          )}
+        </div>
+      )}
       <Link className="btn" to="/tour"><Rotate3d size={18} /> 360° campus tour</Link>
-      {!shown.length && <p className="notice">No places match. Try a shorter word or clear the filter.</p>}
     </>
   )
 }
@@ -118,8 +205,13 @@ function PlaceDetails({ place, onBack, onDirections }) {
     <>
       <button className="link" onClick={onBack}><ArrowLeft size={18} /> All places</button>
       <div className="place-head">
-        <Sign category={place.category} size={52} />
-        <div><h1>{place.name}</h1><p>{where || CATEGORIES[place.category].label}</p></div>
+        <div className="place-icon-wrap big">
+          <Sign category={place.category} size={64} />
+        </div>
+        <div>
+          <h1>{place.name}</h1>
+          <p className="place-kicker">{where || CATEGORIES[place.category].label}</p>
+        </div>
       </div>
       <p>{place.description}</p>
       {place.position
@@ -151,14 +243,16 @@ function Directions({ places, from, to, me, meError, route, onChange, onLocate, 
       <button className="link" onClick={onBack}><ArrowLeft size={18} /> Back</button>
       <h1>Directions</h1>
       <div className="trip">
-        <label>From
+        <label>
+          From
           <select value={from} onChange={(e) => (e.target.value === ME ? onLocate() : onChange({ from: e.target.value, to }))}>
             <option value="">Choose a starting place</option>
             <option value={ME}>My location</option>
             {options}
           </select>
         </label>
-        <label>To
+        <label>
+          To
           <select value={to} onChange={(e) => onChange({ from, to: e.target.value })}>
             <option value="">Choose a destination</option>
             {target && !target.position && <option value={to}>{target.name}</option>}

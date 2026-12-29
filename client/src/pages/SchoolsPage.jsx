@@ -1,28 +1,221 @@
-import { Link } from 'react-router-dom'
+import { useCallback, useEffect, useMemo, useState } from 'react'
+import { Link, useSearchParams } from 'react-router-dom'
+import { ArrowRight, Building2, GraduationCap, Users, Search, X } from 'lucide-react'
+import { motion, useReducedMotion } from 'motion/react'
 import { useApi } from '../api'
 import Status from '../components/Status'
 import { schoolPhoto } from '../schoolPhotos'
+import ScrollReveal from '../components/ScrollReveal'
 
-const count = (n, one, many) => (n ? `${n} ${n === 1 ? one : many}` : null)
+const STAT_ICONS = {
+  people: Users,
+  departments: Building2,
+  programmes: GraduationCap,
+}
+
+function CountUp({ value: target, label }) {
+  const [displayValue, setDisplayValue] = useState(0)
+  const reduced = useReducedMotion()
+
+  useEffect(() => {
+    if (reduced || target === 0) {
+      setDisplayValue(target)
+      return
+    }
+    let start = 0
+    const duration = 900
+    const tick = () => {
+      const now = Date.now()
+      if (!start) start = now
+      const progress = Math.min((now - start) / duration, 1)
+      setDisplayValue(Math.floor(progress * target))
+      if (progress < 1) {
+        const id = setTimeout(tick, 16)
+        return () => clearTimeout(id)
+      }
+    }
+    tick()
+  }, [target, reduced])
+
+  return (
+    <div className="schools-total">
+      <span className="schools-count">{displayValue}</span>
+      <span className="schools-total-label">{label}</span>
+    </div>
+  )
+}
+
+function SchoolCard({ school, view }) {
+  const reduced = useReducedMotion()
+
+  const photo = schoolPhoto(school.slug)
+
+  return (
+    <motion.article
+      layout
+      className={`school-card ${view === 'list' ? 'school-card--list' : ''}`}
+      whileHover={reduced ? undefined : { y: -6 }}
+      transition={{ duration: 0.2 }}
+    >
+      <div className="school-card-light" />
+
+      <div className="school-card-inner">
+        <div className="school-card-media">
+          {photo ? (
+            <img
+              src={photo}
+              alt=""
+              className="school-card-photo"
+              loading="lazy"
+            />
+          ) : (
+            <div className="school-card-placeholder" aria-hidden="true" />
+          )}
+          <Link
+            to={`/schools/${school.slug}`}
+            className="school-card-explore"
+            onClick={(e) => e.stopPropagation()}
+          >
+            Explore school <ArrowRight size={16} aria-hidden="true" />
+          </Link>
+        </div>
+
+        <div className="school-card-body">
+          <Link to={`/schools/${school.slug}`} className="school-card-title-link">
+            <h3 className="school-card-title">{school.name}</h3>
+          </Link>
+          <div className="school-card-stats">
+            {school.people > 0 && (
+              <div className="stat-tile" title={`${school.people} people`}>
+                <Users size={16} strokeWidth={2} />
+                <span>{school.people}</span>
+              </div>
+            )}
+            {school.departments?.length > 0 && (
+              <div className="stat-tile" title={`${school.departments.length} departments`}>
+                <Building2 size={16} strokeWidth={2} />
+                <span>{school.departments.length}</span>
+              </div>
+            )}
+            {school.programs > 0 && (
+              <div className="stat-tile" title={`${school.programs} programmes`}>
+                <GraduationCap size={16} strokeWidth={2} />
+                <span>{school.programs}</span>
+              </div>
+            )}
+          </div>
+          {school.summary && (
+            <p className="school-card-summary clamp">{school.summary}</p>
+          )}
+        </div>
+      </div>
+    </motion.article>
+  )
+}
 
 export default function SchoolsPage() {
+  const [params, setParams] = useSearchParams()
+  const [q, setQ] = useState('')
+  const [view, setView] = useState('grid')
   const schools = useApi('/schools')
+  const reduced = useReducedMotion()
+
+  const needle = q.trim().toLowerCase()
+
+  const allSchools = schools.data || []
+  const totalSchools = allSchools.length
+  const totalPeople = useMemo(
+    () => allSchools.reduce((sum, s) => sum + (s.people || 0), 0),
+    [allSchools]
+  )
+  const totalDepartments = useMemo(
+    () => allSchools.reduce((sum, s) => sum + (s.departments?.length || 0), 0),
+    [allSchools]
+  )
+  const totalProgrammes = useMemo(
+    () => allSchools.reduce((sum, s) => sum + (s.programs || 0), 0),
+    [allSchools]
+  )
+
+  const shown = useMemo(() => {
+    return allSchools.filter((s) => {
+      const deptNames = (s.departments || []).map((d) => d.name).join(' ')
+      return `${s.name} ${s.summary || ''} ${deptNames}`.toLowerCase().includes(needle)
+    })
+  }, [allSchools, needle])
+
+  const clear = useCallback(() => setQ(''), [])
+
   return (
-    <main className="page">
-      <h1>Schools and departments</h1>
+    <main className="schools-page">
+      <header className="schools-hero">
+        <div className="schools-hero-grid" />
+        <div className="schools-hero-glow" />
+        <div className="schools-hero-content">
+          <h1>Schools and departments</h1>
+          <div className="schools-totals">
+            <CountUp value={totalSchools} label="schools" />
+            <CountUp value={totalPeople} label="people" />
+            <CountUp value={totalDepartments} label="departments" />
+            <CountUp value={totalProgrammes} label="programmes" />
+          </div>
+        </div>
+      </header>
+
       <Status request={schools} what="schools" />
-      <ul className="school-list">
-        {(schools.data || []).map((s) => (
-          <li key={s.slug}>
-            {schoolPhoto(s.slug) ? <img src={schoolPhoto(s.slug)} alt="" loading="lazy" /> : <span className="no-photo" aria-hidden="true" />}
-            <div>
-              <h2><Link to={`/schools/${s.slug}`}>{s.name}</Link></h2>
-              <p className="muted">{[count(s.people, 'person', 'people'), count(s.departments.length, 'department', 'departments'), count(s.programs, 'programme', 'programmes')].filter(Boolean).join(', ')}</p>
-              {s.summary && <p className="clamp">{s.summary}</p>}
-            </div>
-          </li>
-        ))}
-      </ul>
+
+      <div className="schools-controls">
+        <div className="schools-search">
+          <Search size={20} aria-hidden="true" />
+          <input
+            type="search"
+            value={q}
+            onChange={(e) => setQ(e.target.value)}
+            placeholder="School, department or programme…"
+            aria-label="Search schools"
+          />
+          {q.length > 0 && (
+            <button type="button" className="schools-clear" onClick={clear} aria-label="Clear search">
+              <X size={16} aria-hidden="true" />
+            </button>
+          )}
+        </div>
+        <div className="schools-view-toggle" role="group" aria-label="View mode">
+          <button
+            className={`schools-view-btn ${view === 'grid' ? 'schools-view-active' : ''}`}
+            aria-pressed={view === 'grid'}
+            onClick={() => setView('grid')}
+          >
+            Grid
+          </button>
+          <button
+            className={`schools-view-btn ${view === 'list' ? 'schools-view-active' : ''}`}
+            aria-pressed={view === 'list'}
+            onClick={() => setView('list')}
+          >
+            List
+          </button>
+        </div>
+      </div>
+
+      {shown.length > 0 ? (
+        <div className={`schools-grid ${view}`}>
+          {shown.map((school, i) => (
+            <ScrollReveal key={school.slug} delay={i * 0.04} once={!reduced}>
+              <SchoolCard school={school} view={view} />
+            </ScrollReveal>
+          ))}
+        </div>
+      ) : (
+        <div className="schools-empty">
+          <p>No schools match. Try a shorter word or clear the filter.</p>
+          {q.length > 0 && (
+            <button type="button" className="schools-reset-btn" onClick={clear}>
+              Reset filters
+            </button>
+          )}
+        </div>
+      )}
     </main>
   )
 }

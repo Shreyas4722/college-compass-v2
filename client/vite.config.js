@@ -15,7 +15,7 @@ export default defineConfig({
         short_name: 'Compass',
         description: 'Find your way around Alliance University',
         theme_color: '#7b0c0c',
-        background_color: '#ffffff',
+        background_color: '#F5EEDC',
         display: 'standalone',
         icons: [{ src: '/icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' }],
       },
