@@ -1406,8 +1406,6 @@ dd { margin: 0; color: var(--muted); }
 .school-card-inner {
   position: relative;
   z-index: 2;
-  transform-origin: center;
-  transform-style: preserve-3d;
 }
 
 .school-card-light {
@@ -1618,11 +1616,8 @@ dd { margin: 0; color: var(--muted); }
   outline-offset: 2px;
 }
 
-/* Mobile: no tilt, one column */
+/* Mobile: one column */
 @media (max-width: 780px) {
-  .school-card-inner {
-    transform: none !important;
-  }
   .school-card-light { display: none !important; }
   .schools-hero {
     margin: 16px 1rem 1.5rem;
@@ -1978,8 +1973,6 @@ dd { margin: 0; color: var(--muted); }
 .faculty-card-inner {
   position: relative;
   z-index: 2;
-  transform-origin: center;
-  transform-style: preserve-3d;
 }
 
 .faculty-card-light {
@@ -2002,6 +1995,7 @@ dd { margin: 0; color: var(--muted); }
 
 .faculty-card-media {
   position: relative;
+  overflow: hidden;
   width: 100%;
   aspect-ratio: 4 / 5;
   background: linear-gradient(135deg, var(--cream) 0%, var(--wash) 100%);
@@ -2014,7 +2008,11 @@ dd { margin: 0; color: var(--muted); }
   height: 100%;
   object-fit: contain;
   object-position: center bottom;
+  transform-origin: center bottom;
+  transition: transform 0.4s ease;
 }
+
+.faculty-card:hover .faculty-card-photo { transform: scale(1.04); }
 
 .faculty-card-placeholder {
   width: 100%;
@@ -2171,9 +2169,8 @@ dd { margin: 0; color: var(--muted); }
 
 .faculty-top:focus-visible { outline: 3px solid #1a73e8; outline-offset: 2px; }
 
-/* Mobile: no tilt, one column */
+/* Mobile: one column */
 @media (max-width: 780px) {
-  .faculty-card-inner { transform: none !important; }
   .faculty-card-light { display: none !important; }
   .faculty-hero {
     margin: 16px 1rem 1.5rem;
@@ -2196,7 +2193,6 @@ dd { margin: 0; color: var(--muted); }
 
 @media (prefers-reduced-motion: reduce) {
   .faculty-hero-grid, .faculty-hero-glow { animation: none !important; }
-  .faculty-card-inner { transform: none !important; }
   .faculty-card-light { display: none !important; }
   .faculty-card-photo { transform: none !important; transition: none !important; }
   .faculty-card-view { transform: none !important; transition: none !important; }

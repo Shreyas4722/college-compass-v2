@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { ArrowRight, Building2, GraduationCap, Users, Search, X } from 'lucide-react'
 import { motion, useReducedMotion } from 'motion/react'
@@ -46,41 +46,20 @@ function CountUp({ value: target, label }) {
 }
 
 function SchoolCard({ school, view }) {
-  const cardRef = useRef(null)
-  const [mousePos, setMousePos] = useState({ x: 0.5, y: 0.5 })
-  const [isHovered, setIsHovered] = useState(false)
   const reduced = useReducedMotion()
 
-  const handleMouseMove = useCallback((e) => {
-    const rect = cardRef.current.getBoundingClientRect()
-    setMousePos({
-      x: (e.clientX - rect.left) / rect.width,
-      y: (e.clientY - rect.top) / rect.height,
-    })
-  }, [])
-
   const photo = schoolPhoto(school.slug)
-  const rotateX = reduced ? 0 : (mousePos.y - 0.5) * -12
-  const rotateY = reduced ? 0 : (mousePos.x - 0.5) * 12
 
   return (
     <motion.article
       layout
       className={`school-card ${view === 'list' ? 'school-card--list' : ''}`}
-      ref={cardRef}
-      onMouseMove={handleMouseMove}
-      onMouseEnter={() => setIsHovered(true)}
-      onMouseLeave={() => setIsHovered(false)}
+      whileHover={reduced ? undefined : { y: -6 }}
+      transition={{ duration: 0.2 }}
     >
-      <div className="school-card-light" style={{
-        opacity: isHovered ? 1 : 0,
-      }} />
+      <div className="school-card-light" />
 
-      <div className="school-card-inner" style={{
-        transform: reduced
-          ? 'none'
-          : `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`,
-      }}>
+      <div className="school-card-inner">
         <div className="school-card-media">
           {photo ? (
             <img

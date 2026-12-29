@@ -1,5 +1,5 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { useSearchParams } from 'react-router-dom'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { Link, useSearchParams } from 'react-router-dom'
 import { Search, User, ChevronDown, X, ArrowRight, LayoutGrid, List } from 'lucide-react'
 import { motion, useReducedMotion } from 'motion/react'
 import { useApi } from '../api'
@@ -68,24 +68,10 @@ function initialsOf(name) {
     .toUpperCase()
 }
 
-/** One faculty card: gallery or list. Self-contained tilt + glow state. */
+/** One faculty card: gallery or list. It rests flat and lifts a little on hover. */
 function FacultyCard({ person, view }) {
-  const cardRef = useRef(null)
-  const [mousePos, setMousePos] = useState({ x: -1, y: -1 })
   const [photoFailed, setPhotoFailed] = useState(false)
   const reduced = useReducedMotion()
-
-  const rotateX = reduced ? 0 : (mousePos.y - 0.5) * -8
-  const rotateY = reduced ? 0 : (mousePos.x - 0.5) * 8
-  const isHovered = mousePos.x >= 0 && mousePos.y >= 0
-
-  const handleMouseMove = useCallback((e) => {
-    const rect = cardRef.current.getBoundingClientRect()
-    setMousePos({
-      x: (e.clientX - rect.left) / rect.width,
-      y: (e.clientY - rect.top) / rect.height,
-    })
-  }, [])
 
   const photo = person.photoUrl
   const showInitials = photoFailed || !photo
@@ -94,17 +80,12 @@ function FacultyCard({ person, view }) {
     <motion.article
       layout
       className={`faculty-card ${view === 'list' ? 'faculty-card--list' : ''}`}
-      ref={cardRef}
-      onMouseMove={!reduced ? handleMouseMove : undefined}
-      onMouseLeave={() => setMousePos({ x: -1, y: -1 })}
+      whileHover={reduced ? undefined : { y: -6 }}
+      transition={{ duration: 0.2 }}
     >
-      <div className="faculty-card-light" style={{ opacity: isHovered ? 1 : 0 }} />
+      <div className="faculty-card-light" />
 
-      <div className="faculty-card-inner" style={{
-        transform: reduced
-          ? 'none'
-          : `perspective(700px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`,
-      }}>
+      <div className="faculty-card-inner">
         <div className="faculty-card-media">
           {showInitials ? (
             <div className="faculty-card-placeholder" aria-hidden="true">
@@ -120,14 +101,9 @@ function FacultyCard({ person, view }) {
             />
           )}
         </div>
-        <a
-          href={person.profileUrl}
-          className="faculty-card-view"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <Link to={`/faculty/${person.slug}`} className="faculty-card-view">
           View profile <ArrowRight size={14} aria-hidden="true" />
-        </a>
+        </Link>
 
         <div className="faculty-card-body">
           <h3 className="faculty-card-name">{person.name}</h3>
