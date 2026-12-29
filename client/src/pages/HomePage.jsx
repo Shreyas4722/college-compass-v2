@@ -178,7 +178,7 @@ export default function HomePage() {
       )}
 
       <footer className="site-footer">
-        <p>A student project, not an official university service. School and faculty details and photos are from <a href="https://www.alliance.edu.in/">alliance.edu.in</a>. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
+        <p>A student project, not an official university service. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
       </footer>
     </main>
   )
