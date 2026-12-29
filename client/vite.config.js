@@ -1,4 +1,5 @@
 import { defineConfig } from 'vite'
+import { sharePages } from './sharePages.js'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 
@@ -8,8 +9,10 @@ const proxy = { '/api': { target: api, changeOrigin: true } }
 export default defineConfig({
   plugins: [
     react(),
+    sharePages(),
     VitePWA({
       registerType: 'autoUpdate',
+      injectRegister: null, // main.jsx does it
       manifest: {
         name: 'College Compass',
         short_name: 'Compass',
@@ -20,9 +23,14 @@ export default defineConfig({
         icons: [{ src: '/icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' }],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,woff2}'],
+        globPatterns: ['index.html', '**/*.{js,css,svg,woff2}'],
         navigateFallbackDenylist: [/^\/api\//],
         runtimeCaching: [
+          {
+            urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.startsWith('/photos/'),
+            handler: 'StaleWhileRevalidate',
+            options: { cacheName: 'campus-photos', expiration: { maxEntries: 60 } },
+          },
           {
             // Places, people, schools and the campus map stay readable offline after one visit.
             // Routes are left out: their URLs can hold the visitor's position.

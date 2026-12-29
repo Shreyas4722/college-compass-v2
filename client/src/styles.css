@@ -2207,3 +2207,46 @@ dd { margin: 0; color: var(--muted); }
   .faculty-card-view { transform: none !important; transition: none !important; }
   .faculty-top { transition: none !important; transform: none !important; }
 }
+
+/* Tour panel: heading above its text, and the scene count below the search box. */
+.tour-page .panel-header { display: block; margin-bottom: 0; }
+.tour-page .panel-header p { margin-top: 0.25rem; color: var(--muted); }
+.tour-page .search-wrap { margin-bottom: 0; }
+.scene-count, .close-match { font-size: 0.9rem; font-weight: 700; color: var(--muted); }
+.scene-count { margin-top: -0.4rem; }
+
+/*
+ * Tour start screen. At 800 by 600 the tour's Start button covers x 347 to 527 and y 362 to 414
+ * on computers, and x 415 to 540 and y 359 to 400 on phones and tablets. We use what both share,
+ * 112 by 38 around the point (471, 381), and enlarge it 1.75 times to 196 by 66.
+ */
+.tour-page .map { overflow: hidden; --start-x: 50%; --start-y: 68%; }
+.tour-page .map:not(.tour-open) iframe {
+  inset: auto; left: calc(var(--start-x) - 471px); top: calc(var(--start-y) - 381px);
+  width: 800px; height: 600px; max-width: none; z-index: 2;
+  transform: scale(1.75); transform-origin: 471px 381px;
+  clip-path: inset(362px 273px 200px 415px); opacity: 0; cursor: pointer;
+}
+.tour-page .map.tour-loading iframe { pointer-events: none; }
+.tour-start {
+  position: absolute; inset: 0; z-index: 1; color: #fff; text-align: center;
+  background: linear-gradient(rgb(40 6 6 / 0.55), rgb(40 6 6 / 0.8)), url('/photos/main-gate.webp') center / cover, var(--maroon-deep);
+}
+.tour-start-text { position: absolute; left: 50%; bottom: calc(32% + 60px); width: min(34rem, 100% - 2.5rem); transform: translateX(-50%); }
+.tour-start-text h2 { font-size: clamp(1.7rem, 4.5vw, 3rem); }
+.tour-start-text p { margin-top: 0.6rem; }
+.tour-start-btn { position: absolute; left: var(--start-x); top: var(--start-y); width: 196px; height: 66px; transform: translate(-50%, -50%); font-size: 1.1rem; }
+.tour-start-btn.waiting { background: rgb(255 255 255 / 0.85); border-color: transparent; }
+.tour-page .map iframe:hover ~ .tour-start .tour-start-btn { background: #dcbd68; }
+.tour-page .map iframe:focus-visible ~ .tour-start .tour-start-btn { outline: 3px solid #fff; outline-offset: 3px; }
+
+.not-found { text-align: center; display: grid; justify-items: center; align-content: start; gap: 1rem; padding-block: 3.5rem 24rem; }
+.not-found > svg { color: var(--maroon); }
+.not-found .site-search { max-width: 560px; text-align: left; }
+.not-found .actions { justify-content: center; }
+
+.person .prose h2 { font-size: 1.35rem; margin-top: 1rem; }
+.bullets .item-heading { list-style: none; font-weight: 700; margin-top: 0.75rem; }
+
+/* These boxes have their own clear button, so hide the browser's. */
+.search-wrap input::-webkit-search-cancel-button, .schools-search input::-webkit-search-cancel-button { display: none; }

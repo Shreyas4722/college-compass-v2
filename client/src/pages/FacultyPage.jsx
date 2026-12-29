@@ -3,6 +3,8 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { Search, User, ChevronDown, X, ArrowRight, LayoutGrid, List } from 'lucide-react'
 import { motion, useReducedMotion } from 'motion/react'
 import { useApi } from '../api'
+import { usePageTitle } from '../usePageTitle'
+import { search } from '../search'
 import Status from '../components/Status'
 import ScrollReveal from '../components/ScrollReveal'
 import { withoutTitle } from '../names'
@@ -118,6 +120,7 @@ function FacultyCard({ person, view }) {
 }
 
 export default function FacultyPage() {
+  usePageTitle('Faculty')
   const faculty = useApi('/faculty')
   const schools = useApi('/schools')
   const [params, setParams] = useSearchParams()
@@ -141,13 +144,10 @@ export default function FacultyPage() {
     , [schools.data])
   const groups = useMemo(() => [...new Set(all.map((f) => f.group).filter(Boolean))].map((g) => ({ value: g, label: g })), [all])
 
-  const needle = q.trim().toLowerCase()
-  const shown = useMemo(() => all.filter((f) => {
-    const blob = `${f.name} ${f.role || ''} ${f.university || ''} ${f.degree || ''}`.toLowerCase()
-    return (!school || (f.schools || []).includes(school)) &&
-      (!group || f.group === group) &&
-      (!needle || blob.includes(needle))
-  }), [all, school, group, needle])
+  const { items: shown, close } = useMemo(() => search(
+    all.filter((f) => (!school || (f.schools || []).includes(school)) && (!group || f.group === group)),
+    q, (f) => [f.name], (f) => [f.role, f.degree, f.university],
+  ), [all, school, group, q])
 
   const batch = useMemo(() => shown.slice(0, limit), [shown, limit])
 
@@ -257,6 +257,7 @@ export default function FacultyPage() {
       <p className="faculty-result-count" role="status" aria-live="polite">
         {shown.length} {shown.length === 1 ? 'person' : 'people'}
         {shown.length > batch.length && ` • showing ${batch.length}`}
+        {close && ` • no exact match for “${q.trim()}”, so these are the closest`}
       </p>
 
       {shown.length > 0 ? (

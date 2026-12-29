@@ -5,6 +5,8 @@ import {
   LocateFixed, Navigation, Rotate3d, Search, Undo2, X,
 } from 'lucide-react'
 import { useApi } from '../api'
+import { usePageTitle } from '../usePageTitle'
+import { search } from '../search'
 import { CATEGORIES } from '../categories'
 import { locate } from '../geolocation'
 import { tourPath } from '../tour'
@@ -32,6 +34,7 @@ export default function MapPage() {
   const to = params.get('to') || ''
   const directing = params.has('from') || params.has('to')
   const selected = list.find((p) => p.slug === (directing ? to : params.get('place')))
+  usePageTitle(selected ? (directing ? `Directions to ${selected.name}` : selected.name) : 'Campus map')
 
   const start = from === ME ? me && me.at.map((n) => n.toFixed(6)).join(',') : from
   const ready = directing && start && to && from !== to
@@ -81,27 +84,22 @@ function PlaceList({ places, selected, onSelect }) {
   const [q, setQ] = useState('')
   const [category, setCategory] = useState(null)
   const reduced = useReducedMotion()
-  const needle = q.trim().toLowerCase()
 
+  const { items: found, close } = useMemo(
+    () => search(places, q, (p) => [p.name, p.aliases], (p) => [p.building, p.description]),
+    [places, q],
+  )
   const categoryCounts = useMemo(() => {
     const counts = {}
-    Object.keys(CATEGORIES).forEach((k) => { counts[k] = 0 })
-    places.forEach((p) => {
-      const text = [p.name, p.building, p.description, ...(p.aliases || [])].join(' ').toLowerCase()
-      if (text.includes(needle)) {
-        counts[p.category] = (counts[p.category] || 0) + 1
-      }
-    })
+    found.forEach((p) => { counts[p.category] = (counts[p.category] || 0) + 1 })
     return counts
-  }, [places, needle])
+  }, [found])
 
   const shown = useMemo(() => {
-    return places
-      .filter((p) =>
-        (!category || p.category === category) &&
-        [p.name, p.building, p.description, ...(p.aliases || [])].join(' ').toLowerCase().includes(needle))
+    return found
+      .filter((p) => !category || p.category === category)
       .sort((a, b) => Boolean(b.position) - Boolean(a.position))
-  }, [places, q, category])
+  }, [found, category])
 
   const clear = () => setQ('')
 
@@ -127,6 +125,8 @@ function PlaceList({ places, selected, onSelect }) {
           </button>
         )}
       </div>
+
+      {close && <p className="close-match" role="status">No exact match for “{q.trim()}”. These are the closest.</p>}
 
       <div className="chip-row" role="group" aria-label="Filter by type">
         {Object.entries(CATEGORIES).filter(([key]) => places.some((p) => p.category === key)).map(([key, c]) => {
