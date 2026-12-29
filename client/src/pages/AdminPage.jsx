@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { usePageTitle } from '../usePageTitle'
 import { Check, LocateFixed } from 'lucide-react'
 import { api, useApi } from '../api'
 import { CATEGORIES } from '../categories'
@@ -10,6 +11,7 @@ import Status from '../components/Status'
 const KEY = 'compass-admin-token'
 
 export default function AdminPage() {
+  usePageTitle('Edit pins')
   const [token, setToken] = useState(() => sessionStorage.getItem(KEY) || '')
   if (!token) return <SignIn onDone={(t) => { sessionStorage.setItem(KEY, t); setToken(t) }} />
   return <PinEditor token={token} onSignOut={() => { sessionStorage.removeItem(KEY); setToken('') }} />

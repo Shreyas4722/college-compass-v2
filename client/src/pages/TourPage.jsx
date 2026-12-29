@@ -2,11 +2,18 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { ArrowLeft, ArrowRight, ExternalLink, MapPin, Maximize, RotateCcw, Search, X } from 'lucide-react'
 import { useApi } from '../api'
+import { usePageTitle } from '../usePageTitle'
+import { search } from '../search'
+import TourStart from '../components/TourStart'
 import { useNavigate } from 'react-router-dom'
 import { FIRST_SCENE, sceneUrl, TOUR, tourPath } from '../tour'
 import { useReducedMotion } from 'motion/react'
 
+/** The part of a tour address that says which scene it is at. */
+const mediaOf = (url) => decodeURIComponent(url.match(/#(media[^&]*)/)?.[1] || '')
+
 export default function TourPage() {
+  usePageTitle('360° tour')
   const [params, setParams] = useSearchParams()
   const [q, setQ] = useState('')
   const [category, setCategory] = useState('All')
@@ -16,30 +23,71 @@ export default function TourPage() {
   const navigate = useNavigate()
 
   const frame = useRef(null)
-  const [firstUrl] = useState(() => sceneUrl(scene))
-  const shown = useRef(scene)
+  const [stage, setStage] = useState('loading') // then ready, starting, perhaps again, and open
+  // The tour's Start button always goes to the main gate. So it waits at any other scene, and
+  // leaving that scene tells us it has started.
+  const [firstUrl] = useState(() => sceneUrl(scene === FIRST_SCENE ? 'Parking' : scene))
+  const known = useRef(new Set([mediaOf(firstUrl)])) // where the tour is if it hasn't started
+  const canMove = useRef(false)
+  const shown = useRef(FIRST_SCENE)
   // Changing only the #hash moves the running tour instead of reloading it, and replace()
   // keeps the browser's Back button working for our own pages.
   const open = (name) => {
+    if (!canMove.current) return
     shown.current = name
+    known.current.add(mediaOf(sceneUrl(name)))
     // The extra value makes the hash new even when returning to the scene picked last.
     frame.current?.contentWindow.location.replace(`${sceneUrl(name)}&visit=${Date.now()}`)
   }
-  useEffect(() => { if (shown.current !== scene) open(scene) }, [scene])
-
-  // The tour's own Start button always jumps to the main gate. We can't see inside the frame,
-  // but focus moving into it means the visitor has clicked there, so send the scene again once.
   const latest = useRef(scene)
-  useEffect(() => { latest.current = scene }, [scene])
   useEffect(() => {
-    let timer
-    const onBlur = () => {
-      if (document.activeElement !== frame.current) return
-      window.removeEventListener('blur', onBlur)
-      timer = setTimeout(() => latest.current !== FIRST_SCENE && open(latest.current), 1500)
+    latest.current = scene
+    if (shown.current !== scene) open(scene)
+  }, [scene])
+
+  useEffect(() => {
+    const timers = []
+    const after = (ms, run) => timers.push(setTimeout(run, ms))
+    let loaded = false
+    let running = false
+    const reveal = () => { canMove.current = true; setStage('open') }
+
+    // We can't see inside the frame, but the tour answers when asked where it is.
+    const ask = setInterval(() => {
+      if (loaded && !running) frame.current?.contentWindow.postMessage({ type: 'exportState' }, new URL(firstUrl).origin)
+    }, 400)
+    const onMessage = ({ source, data }) => {
+      if (source !== frame.current?.contentWindow) return
+      if (data === 'tourLoaded') {
+        loaded = true
+        setStage((now) => (now === 'loading' ? 'ready' : now))
+      }
+      const at = data?.state?.url && mediaOf(data.state.url)
+      if (!at || running || known.current.has(at)) return
+      running = true
+      reveal()
+      // Any sooner and the tour's own opening move to the main gate wins.
+      after(1800, () => latest.current !== FIRST_SCENE && open(latest.current))
     }
+    // Focus moving into the frame means a press. On iPhones the first press can go to the tour's
+    // question about motion sensors, so if the tour hasn't started we ask for another.
+    const onBlur = () => {
+      if (running || document.activeElement !== frame.current) return
+      window.removeEventListener('blur', onBlur)
+      setStage((now) => (now === 'open' ? now : 'starting'))
+      after(3500, () => setStage((now) => (now === 'starting' ? 'again' : now)))
+      after(15_000, () => !running && reveal())
+    }
+    // If the tour never says it has loaded, show it as it is rather than wait for ever.
+    after(45_000, () => setStage((now) => { if (now === 'loading') canMove.current = true; return now === 'loading' ? 'open' : now }))
     window.addEventListener('blur', onBlur)
-    return () => { window.removeEventListener('blur', onBlur); clearTimeout(timer) }
+    window.addEventListener('message', onMessage)
+    return () => {
+      window.removeEventListener('blur', onBlur)
+      window.removeEventListener('message', onMessage)
+      clearInterval(ask)
+      timers.forEach(clearTimeout)
+    }
   }, [])
 
   const pick = (name) => {
@@ -47,20 +95,15 @@ export default function TourPage() {
     else setParams({ scene: name }, { replace: true })
   }
 
-  const needle = q.trim().toLowerCase()
-
   // All scenes in order across groups, for Prev/Next navigation.
   const allScenes = TOUR.flatMap((g) => g.scenes.map((s) => ({ ...s, group: g.title })))
 
   // Filter groups by category and search.
+  const { items: found, close } = search(allScenes, q, (s) => [s.label, s.name, s.group])
+  const names = new Set(found.map((s) => s.name))
   const groups = TOUR
     .filter((g) => category === 'All' || g.title === category)
-    .map((g) => ({
-      ...g,
-      scenes: g.scenes.filter((s) =>
-        `${g.title} ${s.label} ${s.name}`.toLowerCase().includes(needle)
-      )
-    }))
+    .map((g) => ({ ...g, scenes: g.scenes.filter((s) => names.has(s.name)) }))
     .filter((g) => g.scenes.length)
 
   const home = TOUR.find((g) => g.scenes.some((s) => s.name === scene))
@@ -85,14 +128,15 @@ export default function TourPage() {
 
   return (
     <main className="map-page tour-page">
-      <div className="map">
+      <div className={`map tour-${stage}`}>
         {/* No fullscreen permission: Start would use it to cover the scene list. */}
         <iframe ref={frame} src={firstUrl} title="Alliance University 360° tour" allow="gyroscope; accelerometer" />
+        {stage !== 'open' && <TourStart stage={stage} />}
       </div>
       <section className="panel" aria-label="Tour scenes">
         <header className="panel-header">
           <h1>360° tour</h1>
-          <p>Press Start in the tour and close its help box, then drag to look around. Pick a scene here to jump to it.</p>
+          <p>Drag to look around. Pick a scene here to jump to it.</p>
         </header>
 
         <div className="now-viewing">
@@ -127,8 +171,10 @@ export default function TourPage() {
               <X size={16} aria-hidden="true" />
             </button>
           )}
-          <span className="result-count">{totalResults} {totalResults === 1 ? 'scene' : 'scenes'}</span>
         </div>
+        <p className="scene-count" role="status">
+          {close ? `No exact match for “${q.trim()}”. These are the closest.` : `${totalResults} ${totalResults === 1 ? 'scene' : 'scenes'}`}
+        </p>
 
         <div className="chip-row" role="group" aria-label="Filter by category">
           <button
@@ -153,7 +199,7 @@ export default function TourPage() {
         {groups.length > 0 ? (
           <div className="scene-groups">
             {groups.map((g) => (
-              <details key={g.title} className="scenes" open={Boolean(needle) || category !== 'All' || g.title === home?.title}>
+              <details key={g.title} className="scenes" open={Boolean(q.trim()) || category !== 'All' || g.title === home?.title}>
                 <summary>{g.title}<small>{g.scenes.length}</small></summary>
                 <ul>
                   {g.scenes.map((s) => (

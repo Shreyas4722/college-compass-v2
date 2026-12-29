@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { usePageTitle } from '../usePageTitle'
 import { ArrowRight, Building, Layers, MapPin, Users } from 'lucide-react'
 import { motion, useReducedMotion } from 'motion/react'
 import Photo from '../components/Photo'
@@ -29,6 +30,7 @@ const facts = [
 ]
 
 export default function AboutPage() {
+  usePageTitle('About')
   const reduced = useReducedMotion()
 
   return (

@@ -667,32 +667,6 @@
    {
     "slug": "doctoral-studies-applied-engineering",
     "name": "Doctoral Studies programs",
-    "about": [
-     "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum."
-    ],
-    "highlights": [
-     {
-      "title": "Lorem Ipsum is simply dummy text of the printing",
-      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
-     },
-     {
-      "title": "Lorem Ipsum is simply dummy text of the printing",
-      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
-     },
-     {
-      "title": "Lorem Ipsum is simply dummy text of the printing",
-      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
-     },
-     {
-      "title": "Lorem Ipsum is simply dummy text of the printing",
-      "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
-     }
-    ],
-    "vision": "Lorem Ipsum is simply dummy text Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
-    "mission": [
-     "Lorem Ipsum is simply dummy text",
-     "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum."
-    ],
     "programs": [
      {
       "name": "Ph. D. in Engineering and Technology",
@@ -1019,7 +993,7 @@
     "slug": "department-of-chemistry",
     "name": "Department of Chemistry",
     "about": [
-     "The department emphasizes analytical thinking, problem-solving skills, and computational proficiency. Faculty actively engage in research, innovation, and resarch collaborations. The department nurtures students for careers in higher education, and research."
+     "The department emphasizes analytical thinking, problem-solving skills, and computational proficiency. Faculty actively engage in research, innovation, and research collaborations. The department nurtures students for careers in higher education, and research."
     ],
     "highlights": [
      {
@@ -1167,7 +1141,7 @@
    "With excellence in teaching, research, and pedagogy, Alliance introduces the School of Liberal Arts to further its aim of providing a holistic education—to instill values, skills, and knowledge—to all its budding thinkers, scholars, problem-solvers, and leaders, allowing them to inspire in every walk of life and lead successful and meaningful lives.A liberating journey of knowledge awaits you at the renowned Alliance School of Liberal Arts-the hub of art and culture in South India. From Ivy League Faculty, a multi-disciplinary approach, and the opportunity to participate in Alliance Literary Festival-one of the nation&rsquo;s biggest literary, art and film festivals organized by students provides a remarkable opportunity for a close brush with renowned thought leaders of the world inspiring change and demonstrative action."
   ],
   "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/10/423A3406-scaled-1.webp",
-  "vision": "- Interdisciplinary Learning: Develop a rigorous interdisciplinary academic environment that encourages critical inquiry and integrative thinking across disciplines. - Student-Centric Pedagogy : Adopt student-centric and inquiry-driven pedagogies that foster creativity, collaboration, and problem-solving. - Experiential Learning: Integrate internships, fieldwork, and experiential learning to connect academic knowledge with real-world challenges. - Ethical and Civic Responsibility: Cultivate analytical, communicative, and ethical competencies that enable learners to contribute responsibly to society. - Leadership and Adaptability : Prepare graduates with intellectual agility and leadership capabilities to thrive in dynamic global environments.",
+  "vision": "- Interdisciplinary Learning: Develop a rigorous interdisciplinary academic environment that encourages critical inquiry and integrative thinking across disciplines. - Student-Centric Pedagogy: Adopt student-centric and inquiry-driven pedagogies that foster creativity, collaboration, and problem-solving. - Experiential Learning: Integrate internships, fieldwork, and experiential learning to connect academic knowledge with real-world challenges. - Ethical and Civic Responsibility: Cultivate analytical, communicative, and ethical competencies that enable learners to contribute responsibly to society. - Leadership and Adaptability: Prepare graduates with intellectual agility and leadership capabilities to thrive in dynamic global environments.",
   "mission": [
    "Alliance School of Liberal Arts enables students to pursue a genuinely multidisciplinary education that prepares them to become reflective leaders, critical thinkers, and innovative problem-solvers. Anchored by best-in-class international faculty, the School functions as a vibrant intellectual ecosystem where teaching, research, art, culture, and public discourse intersect, ensuring deeply immersive learning experiences both inside and beyond the classrooms.",
    "Key USPs of the School include a flexible curriculum that allows students to combine majors, minors, and electives across disciplines such as Psychology, Media Studies, Sociology, Mathematics, Sciences and so on. The School strongly emphasizes research-led teaching, undergraduate research opportunities, and experiential learning through fieldwork, creative projects, internships, community engagement, and industry collaborations.",
@@ -1268,7 +1242,6 @@
     ],
     "programs": [
      {
-      "name": "Lorem Ipsum",
       "url": "#"
      }
     ],
@@ -1355,7 +1328,7 @@
     "mission": [
      "To nurture critical, reflective and empirically grounded psychologists",
      "To promote interdisciplinary learning by creating academic intersections between psychology and allied disciplines",
-     "To engage with communities through outreach, fieldwork, and participatory research, addressing issues of mental health, social justice, well-being with contextually grounded and culurally-sensitive approaches",
+     "To engage with communities through outreach, fieldwork, and participatory research, addressing issues of mental health, social justice, well-being with contextually grounded and culturally-sensitive approaches",
      "To prepare socially responsible graduates who can contribute meaningfully in academic, clinical, educational, organizational and policy-making spaces",
      "To foster a culture of inquiry and innovation by encouraging students and faculty to undertake research that is rigorous, socially relevant, and responsive to the mental health needs of diverse and underrepresented populations"
     ],
@@ -1597,7 +1570,7 @@
    "message": [
     "It gives me great pleasure to welcome you to the School of Design — a vibrant space where creativity, innovation, and purpose converge. Here, design is not merely a discipline, but a way of seeing, questioning, and shaping the world around us. It is the language through which imagination transforms into innovation, and ideas evolve into experiences that impact lives.",
     "At the Alliance School of Design, we believe design holds the power to influence how people live, interact, and connect with the world. In an era defined by rapid change and complex challenges, design thinking becomes essential- enabling us to envision sustainable, inclusive, and meaningful futures.",
-    "Our programs are built on the foundation of interdisciplinary learning, research, and handson practice, encouraging students to explore, experiment, and engage deeply with realworld contexts. We strive to nurture designers who are dreamers and doers- individuals unafraid to challenge conventions, who design with empathy, creativity, and responsibility.",
+    "Our programs are built on the foundation of interdisciplinary learning, research, and hands-on practice, encouraging students to explore, experiment, and engage deeply with realworld contexts. We strive to nurture designers who are dreamers and doers- individuals unafraid to challenge conventions, who design with empathy, creativity, and responsibility.",
     "The School is a living laboratory of creativity — a hub of collaboration where students, faculty, industry, and communities come together to innovate and co-create. With state-ofthe-art infrastructure, expert faculty, and strong industry linkages, we prepare our learners to become not just skilled designers, but leaders, innovators, and changemakers.",
     "As you embark on this journey, remember: design is not about what exists, but about what can exist. The future is waiting to be imagined — and you are the ones who will give it form. Together, let us design a better tomorrow."
    ]
@@ -1967,10 +1940,6 @@
    "Our doctoral programmes are designed not only to share knowledge but to create it, encouraging scholars to challenge norms, question assumptions, and provide original insights within their areas of expertise. By emphasizing academic excellence, critical thinking, and societal relevance, we ensure our research scholars are well-prepared to make significant contributions in academia, public policy, industry, and entrepreneurship."
   ],
   "photoUrl": "https://www.alliance.edu.in/wp-content/uploads/2026/03/Rectangle-6151-1.png",
-  "vision": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.",
-  "mission": [
-   "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo."
-  ],
   "head": {
    "name": "Dr. Sheila Mahapatra",
    "title": "Associate Director - Research (Academics)",

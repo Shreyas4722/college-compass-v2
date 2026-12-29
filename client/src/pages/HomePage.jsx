@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, Footprints } from 'lucide-react'
 import { useApi } from '../api'
+import { usePageTitle } from '../usePageTitle'
 import CampusSketch from '../components/CampusSketch'
 import Photo from '../components/Photo'
 import SiteSearch from '../components/SiteSearch'
@@ -23,6 +24,7 @@ const FEATURED = ['advanced-computing', 'performing-arts', 'law', 'design', 'app
 const initials = (name) => withoutTitle(name).split(/\s+/).slice(0, 2).map((w) => w[0]).join('')
 
 export default function HomePage() {
+  usePageTitle()
   const places = useApi('/places')
   const campus = useApi('/map')
   const schools = useApi('/schools')

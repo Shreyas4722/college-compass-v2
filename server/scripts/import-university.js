@@ -6,6 +6,7 @@
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
+import { cleanPerson, cleanSchool } from '../src/lib/cleanText.js'
 import { parseCards, parseDepartment, parseProfile, parseSchool, SCHOOLS } from '../src/lib/universitySite.js'
 
 const SITE = 'https://www.alliance.edu.in'
@@ -95,6 +96,6 @@ const schools = await eachOf(SCHOOLS, async ({ filterId, page, ...school }) => {
 })
 
 const save = (name, data) => writeFileSync(new URL(`../data/${name}`, import.meta.url), `${JSON.stringify(data, null, 1)}\n`)
-save('faculty.json', faculty.sort((a, b) => a.slug.localeCompare(b.slug)))
-save('schools.json', schools)
+save('faculty.json', faculty.map(cleanPerson).sort((a, b) => a.slug.localeCompare(b.slug)))
+save('schools.json', schools.map((s) => cleanSchool(s)))
 console.log(`Saved ${faculty.length} people, ${schools.length} schools and ${schools.reduce((n, s) => n + s.departments.length, 0)} departments`)

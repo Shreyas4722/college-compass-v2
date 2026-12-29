@@ -3,6 +3,8 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { ArrowRight, Building2, GraduationCap, Users, Search, X } from 'lucide-react'
 import { motion, useReducedMotion } from 'motion/react'
 import { useApi } from '../api'
+import { usePageTitle } from '../usePageTitle'
+import { search } from '../search'
 import Status from '../components/Status'
 import { schoolPhoto } from '../schoolPhotos'
 import ScrollReveal from '../components/ScrollReveal'
@@ -114,13 +116,12 @@ function SchoolCard({ school, view }) {
 }
 
 export default function SchoolsPage() {
+  usePageTitle('Schools and departments')
   const [params, setParams] = useSearchParams()
   const [q, setQ] = useState('')
   const [view, setView] = useState('grid')
   const schools = useApi('/schools')
   const reduced = useReducedMotion()
-
-  const needle = q.trim().toLowerCase()
 
   const allSchools = schools.data || []
   const totalSchools = allSchools.length
@@ -137,12 +138,12 @@ export default function SchoolsPage() {
     [allSchools]
   )
 
-  const shown = useMemo(() => {
-    return allSchools.filter((s) => {
-      const deptNames = (s.departments || []).map((d) => d.name).join(' ')
-      return `${s.name} ${s.summary || ''} ${deptNames}`.toLowerCase().includes(needle)
-    })
-  }, [allSchools, needle])
+  const places = useApi('/places') // only for the schools' short names, so failures are quiet
+  const { items: shown, close } = useMemo(() => search(
+    allSchools, q,
+    (s) => [s.name, (s.departments || []).map((d) => d.name), places.data?.find((p) => p.slug === s.placeSlug)?.aliases],
+    (s) => [s.summary],
+  ), [schools.data, places.data, q])
 
   const clear = useCallback(() => setQ(''), [])
 
@@ -198,6 +199,7 @@ export default function SchoolsPage() {
         </div>
       </div>
 
+      {close && <p className="close-match schools-close" role="status">No exact match for “{q.trim()}”. These are the closest.</p>}
       {shown.length > 0 ? (
         <div className={`schools-grid ${view}`}>
           {shown.map((school, i) => (

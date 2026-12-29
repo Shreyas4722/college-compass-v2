@@ -18,7 +18,10 @@ export async function api(path, { token, ...options } = {}) {
   }
   if (res.status === 204) return null
   const body = await res.json().catch(() => null)
-  if (!res.ok) throw new Error(body?.details?.[0]?.message || body?.error || 'The server isn’t responding. Try again in a minute.')
+  if (!res.ok) {
+    const message = body?.details?.[0]?.message || body?.error || 'The server isn’t responding. Try again in a minute.'
+    throw Object.assign(new Error(message), { status: res.status })
+  }
   return body
 }
 

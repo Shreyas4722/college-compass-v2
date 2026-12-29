@@ -10,6 +10,7 @@ const SchoolPage = lazy(() => import('./pages/SchoolPage'))
 const FacultyPage = lazy(() => import('./pages/FacultyPage'))
 const PersonPage = lazy(() => import('./pages/PersonPage'))
 const AboutPage = lazy(() => import('./pages/AboutPage'))
+const NotFoundPage = lazy(() => import('./pages/NotFoundPage'))
 const AdminPage = lazy(() => import('./pages/AdminPage'))
 
 function Header() {
@@ -50,7 +51,7 @@ export default function App() {
           {/* v1 addresses, then anything unknown */}
           <Route path="/navigate" element={<Navigate to="/map" replace />} />
           <Route path="/search" element={<Navigate to="/map" replace />} />
-          <Route path="*" element={<Navigate to="/" replace />} />
+          <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </Suspense>
     </div>

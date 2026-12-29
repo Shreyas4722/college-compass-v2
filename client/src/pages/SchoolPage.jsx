@@ -1,6 +1,8 @@
 import { Link, useParams } from 'react-router-dom'
 import { ArrowLeft, MapPin } from 'lucide-react'
 import { useApi } from '../api'
+import { usePageTitle } from '../usePageTitle'
+import NotFoundPage from './NotFoundPage'
 import People from '../components/People'
 import Photo from '../components/Photo'
 import Status from '../components/Status'
@@ -42,7 +44,9 @@ export default function SchoolPage() {
   const school = useApi(`/schools/${slug}`)
   const people = useApi(`/faculty?school=${slug}`)
   const s = school.data
+  usePageTitle(s?.name)
   const photo = schoolPhoto(slug)
+  if (school.error?.status === 404) return <NotFoundPage />
   return (
     <main className="page">
       <Link className="link" to="/schools"><ArrowLeft size={18} /> All schools</Link>

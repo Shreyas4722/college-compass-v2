@@ -14,3 +14,11 @@ createRoot(document.getElementById('root')).render(
     </BrowserRouter>
   </StrictMode>,
 )
+
+// For offline use. Some browsers refuse it, such as in private windows or with strict
+// blocking on, and the site works the same without it, only not offline.
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('/sw.js').catch((err) => console.warn('Offline use is off in this browser:', err.message))
+  })
+}
